@@ -28,11 +28,11 @@ Checked 2026-12-31. **Approved by the owner 2026-12-31: all picks, Abyssal hexbl
 
 1. Nothing played or tested on the Deck. Times are estimates
 2. Boss tactics: each fight gets its own search for a recording before it is written; steps say when advice comes from numbers only
-3. Whether rematch statues repay souls: tested in the route on Vordt; without them Caimar's soul needs four playthroughs
+3. Whether rematch statues repay souls: settled 2027-01-01, they do (phase-notes/verify-retry.md)
 4. Unnumbered walls, fogs and doors: files can't show whether they block
 5. How Emma dies (whether the player strikes her)
 6. Whether achievements unlock with the mod loaded offline
-7. Nexus changelog blocked: relay/R01-changelog.prompt.md
+7. Nexus pages: closed, pasted by the owner 2027-01-01 (S013)
 8. Build stat plans are our own; summon limits, stamina and load curves not decoded
 9. Two item spots by Firelink after the first boss (Morion Greatsword, Sword Master): reachability to settle before phase 1
 

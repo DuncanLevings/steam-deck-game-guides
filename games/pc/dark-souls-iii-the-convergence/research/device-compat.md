@@ -1,6 +1,6 @@
 # Device compatibility: The Convergence 2.2.1 on Steam Deck
 
-Researched 2026-12-31. **Nothing here was tested on the owner's Deck.** Every Deck step stays `verify` until it is. Marks: DATA (owner's PC files, read only), WEB, CODE (mod loader source), INFERRED. Base-game findings (Proton, sleep, achievements, controls) are in `games/pc/dark-souls-iii/research/device-compat.md`; only differences are repeated.
+Researched 2026-12-31. **Nothing here was tested on the owner's Deck.** The steps that only a Deck can prove stay `verify` until it is (`to-confirm.md`). Marks: DATA (owner's PC files, read only), WEB, CODE (mod loader source), INFERRED. Base-game findings (Proton, sleep, achievements, controls) are in `games/pc/dark-souls-iii/research/device-compat.md`; only differences are repeated.
 
 ## 0. Recommendation
 
@@ -9,7 +9,7 @@ Researched 2026-12-31. **Nothing here was tested on the owner's Deck.** Every De
 | Loader | Mod Engine 1, the files already on the owner's PC | me3 (v0.14.0, 22 Dec 2026) |
 | Game exe | 1.15.0 | 1.15.0 first; 1.15.2 needs extra DLLs |
 | Why | Same as the owner's PC install; both Deck videos use it | Separate save by name, nothing added to the mod's loader slot, extras load as `natives` |
-| Weak point | One `dinput8.dll` slot; alternate save file name unverified | No Deck report with this mod; one Windows report of crashes |
+| Weak point | One `dinput8.dll` slot | No Deck report with this mod; one Windows report of crashes |
 
 ## 1. Game version
 
@@ -124,7 +124,7 @@ If startup names missing `msvcp140` or `vcruntime140` DLLs, that is a runtime ga
 
 - Saves: `.../steamapps/compatdata/374320/pfx/drive_c/users/steamuser/AppData/Roaming/DarkSoulsIII/<id>/` (INFERRED). No Steam Cloud.
 - The owner's PC has only `DS30000.sl2` (12 Apr 2024), written with `useAlternateSaveFile=0`: that is a Convergence save in the vanilla file (DATA). Never load it unmodded.
-- Route A: `useAlternateSaveFile=1`. The alternate file's name was not found (not in the DLL's readable text, no page). Check: after the first session a second save file should exist and `DS30000.sl2` should keep its old time.
+- Route A: `useAlternateSaveFile=1`. The alternate file is **`DS30000.sl3`** (CODE: github.com/katalash/ModEngine, LooseParams.cpp, same patch in the installed DLL). Check: after the first session it should exist and `DS30000.sl2` should keep its old time.
 - Route B: `savefile = "Convergence.sl2"`. If that file is absent, me3 **copies** the existing save into it (WEB, https://me3.help/en/latest/configuration-reference/). Vanilla file stays untouched; make a new character in the copy.
 - **Never load a modded save unmodded, above all online.** Stay offline: mod items and changed params are detected by the anti-cheat and soft-ban the account (mod page, Mod Engine ini comments). Keep `blockNetworkAccess=1` or `start_online = false`, **and** Play Offline in game. Seamless Co-op and private servers are out of scope.
 - Do not follow the FAQ's "go online" step.
@@ -212,7 +212,6 @@ So: **only Any Aspect Ratio is a sensible default**, and only if it passes a tes
 |---|---|
 | Any of this on the owner's Deck; OLED frame rate | two Deck videos; no ProtonDB-style text reports for the mod |
 | Frame rate on stock SteamOS by area; suspend/resume | searches; only one video with figures |
-| Mod Engine 1 alternate save file name | DLL strings, Nexus Mod Engine page, two web searches |
 | me3 + Convergence on a Deck, on 1.15.0 | searches; only a desktop Linux blog and Windows threads that disagree |
 | Any Aspect Ratio and DS3 Pause on 1.15.0 and with this mod | their pages, README; no report |
 | Improved Post-Processing's exact files | Nexus file preview would not load |

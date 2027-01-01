@@ -181,7 +181,7 @@ Mortician's (m31 Church of Sacrifices 43 m), Dreamchaser's (m33 Depths of the Sw
 - The gesture event (6099, 26 flags) is identical to the unmodded one.
 - Achievements granted by scripts: the same list as unmodded, with the same boss flags. Which boss now stands behind each flag is in gates.md.
 - **Estus Shard, 12**: m30_00 Lothric Castle (72 m); m31 Undead Settlement (91 m); m33 Sage's Ruins (75 m), Farron Keep (64 m); m34_01 Grand Archives (132 m); m35 Upper Cathedral (87 m); m37 chest near Anor Londo (108 m) and one enemy (c2120) once; m38 Catacombs of Carthus (27 m); m39 one enemy (c2120) once; m40 chest, Untended Graves (123 m); one scripted object in m30_00. m30_00 or m37 may hold one more than is needed.
-- **Undead Bone Shard, 12** (`avail.mjs item "Undead Bone Shard"`): m30_01, m31, m33 (2), m34_01, m35, m37, m38 (3), m40, and one scripted drop in m38.
+- **Undead Bone Shard, 12 in the files, 11 to be had** (the scripted drop in m38 needs an enemy that isn't placed; 10 are needed) (`avail.mjs item "Undead Bone Shard"`): m30_01, m31, m33 (2), m34_01, m35, m37, m38 (3), m40, and one scripted drop in m38.
 - **Divine Blade** (new weapon): needs 6 Divine Fragments, exactly the 6 that exist per playthrough, traded at the Forossan Sages altar in m31: High Wall, Archdragon Peak, Irithyll, Profaned Capital, Painted World, Filianore's Rest. So it needs both DLCs.
 - **Northern Regalia** (new weapon): the script gives it when the player holds both Demonbrandt and Soulbrandt, and neither has a source. Not obtainable as far as the files show.
 - **Kindled Cinders of the Lords** (Soul of Cinder's reward) also comes from two events in the Grand Archives.
@@ -199,9 +199,16 @@ Tested against lots, shops, dialogue, events and class gear. New names in bold.
 
 ## Added while writing gates.md
 
-- **Skeleton Key** opens every Irithyll Dungeon cell door that takes the Jailer's Key Ring, Jailbreaker's Key or Old Cell Key (second key field of ObjActParam, offset 24), not the Dungeon Bridge Key door.
+- **Skeleton Key** opens every Irithyll Dungeon cell door that takes the Jailer's Key Ring, Jailbreaker's Key or Old Cell Key (second key field of ObjActParam, offset 24), not the Dungeon Bridge Key door. **Correction 2026-12-31: no source, its carrier Hob is not placed on any map.**
 - **The Oceiros achievement (id 37) can't fire**: common/0 waits for flag 13010830, which nothing sets; the original waits for 13000830.
 - Fifth cinder: Pontiff Sulyvahn's (goods 2136, lot 2120).
+
+## Added with the last try at the open items (2027-01-01)
+
+- **Map layers**: the Ceremony table gives each map state its layer; a map part's 32-bit mask at +0x48 says in which layers it exists. Ordinary Irithyll is layer 0, the moonlit city layer 20.
+- **Who a collision part stops**: the first byte of its type data in the map file. 8 is an ordinary floor or wall. 9, 11, 13 to 17, 19 and 20 are for the camera, enemies, falls or the water surface: leave them out of a walk.
+- **Ground material**: in each `l*` or `h*` collision file, the list at +0xa8 of the mesh shape gives a shape key per triangle (key in the top bits, bit count at +0x12). The same triangle's entry in fsnpCustomMeshParameter (20 bytes) names a part record (56 bytes) with the HitMtrlParam row at +48. 23 is shallow poison mud, 24 and 25 deep.
+- **Coarse and fine files**: some stairs exist only in the `h*` file. Try both.
 
 ## Not settled
 

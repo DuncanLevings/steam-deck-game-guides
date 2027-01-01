@@ -1,4 +1,7511 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "ach-enkindle",
+      "name": "Enkindle",
+      "steps": [
+        "01-cemetery-bonfire"
+      ]
+    },
+    {
+      "id": "ach-embrace-the-flame",
+      "name": "Embrace the Flame",
+      "steps": [
+        "03-high-wall-1-ember"
+      ]
+    },
+    {
+      "id": "ach-iudex-gundyr",
+      "name": "Iudex Gundyr",
+      "steps": [
+        "01-cemetery-boss"
+      ]
+    },
+    {
+      "id": "ach-vordt-of-the-boreal-valley",
+      "name": "Vordt of the Boreal Valley",
+      "steps": [
+        "05-vordt-boss"
+      ]
+    },
+    {
+      "id": "ach-curse-rotted-greatwood",
+      "name": "Curse-rotted Greatwood",
+      "steps": [
+        "16-caimar-boss"
+      ]
+    },
+    {
+      "id": "ach-crystal-sage",
+      "name": "Crystal Sage",
+      "steps": [
+        "12-sage-boss"
+      ]
+    },
+    {
+      "id": "ach-deacons-of-the-deep",
+      "name": "Deacons of the Deep",
+      "steps": [
+        "19-deacons-boss"
+      ]
+    },
+    {
+      "id": "ach-high-lord-wolnir",
+      "name": "High Lord Wolnir",
+      "steps": [
+        "15-wolnir-boss"
+      ]
+    },
+    {
+      "id": "ach-old-demon-king",
+      "name": "Old Demon King",
+      "steps": [
+        "28-lake-3-boss"
+      ]
+    },
+    {
+      "id": "ach-pontiff-sulyvahn",
+      "name": "Pontiff Sulyvahn",
+      "steps": [
+        "53-pontiff-boss"
+      ]
+    },
+    {
+      "id": "ach-dancer-of-the-boreal-valley",
+      "name": "Dancer of the Boreal Valley",
+      "steps": [
+        "41-dancer-boss"
+      ]
+    },
+    {
+      "id": "ach-dragonslayer-armour",
+      "name": "Dragonslayer Armour",
+      "steps": [
+        "44-castle-2-boss"
+      ]
+    },
+    {
+      "id": "ach-champion-gundyr",
+      "name": "Champion Gundyr",
+      "steps": [
+        "45-untended-boss"
+      ]
+    },
+    {
+      "id": "ach-ancient-wyvern",
+      "name": "Ancient Wyvern",
+      "steps": [
+        "46-archdragon-1-boss"
+      ]
+    },
+    {
+      "id": "ach-the-nameless-king",
+      "name": "The Nameless King",
+      "steps": [
+        "47-archdragon-2-boss"
+      ]
+    },
+    {
+      "id": "ach-abyss-watchers",
+      "name": "Abyss Watchers",
+      "steps": [
+        "23-watchers-boss"
+      ]
+    },
+    {
+      "id": "ach-yhorm-the-giant",
+      "name": "Yhorm the Giant",
+      "steps": [
+        "37-yhorm-boss"
+      ]
+    },
+    {
+      "id": "ach-aldrich-devourer-of-gods",
+      "name": "Aldrich, Devourer of Gods",
+      "steps": [
+        "39-aldrich-boss"
+      ]
+    },
+    {
+      "id": "ach-lothric-younger-prince",
+      "name": "Lothric, Younger Prince",
+      "steps": [
+        "50-princes-boss"
+      ]
+    },
+    {
+      "id": "ach-untended-graves",
+      "name": "Untended Graves",
+      "steps": [
+        "45-untended-wall"
+      ]
+    },
+    {
+      "id": "ach-archdragon-peak",
+      "name": "Archdragon Peak",
+      "steps": [
+        "46-archdragon-1-portal"
+      ]
+    },
+    {
+      "id": "ach-covenant-warrior-of-sunlight",
+      "name": "Covenant: Warrior of Sunlight",
+      "steps": [
+        "22-farron-3-sunlight"
+      ]
+    },
+    {
+      "id": "ach-covenant-way-of-blue",
+      "name": "Covenant: Way of Blue",
+      "steps": [
+        "07-settlement-2-dead-drop"
+      ]
+    },
+    {
+      "id": "ach-covenant-blue-sentinels",
+      "name": "Covenant: Blue Sentinels",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "ach-covenant-blade-of-the-darkmoon",
+      "name": "Covenant: Blade of the Darkmoon",
+      "steps": [
+        "30-irithyll-2-covenant"
+      ]
+    },
+    {
+      "id": "ach-covenant-rosarias-fingers",
+      "name": "Covenant: Rosaria's Fingers",
+      "steps": [
+        "19-deacons-join"
+      ]
+    },
+    {
+      "id": "ach-covenant-mound-makers",
+      "name": "Covenant: Mound-makers",
+      "steps": [
+        "22-farron-3-mound"
+      ]
+    },
+    {
+      "id": "ach-covenant-watchdogs-of-farron",
+      "name": "Covenant: Watchdogs of Farron",
+      "steps": [
+        "22-farron-3-watchdogs"
+      ]
+    },
+    {
+      "id": "ach-covenant-aldrich-faithful",
+      "name": "Covenant: Aldrich Faithful",
+      "steps": [
+        "18-cathedral-2-join"
+      ]
+    },
+    {
+      "id": "ach-supreme-weapon-reinforcement",
+      "name": "Supreme Weapon Reinforcement",
+      "steps": [
+        "51-shrine-4-ten"
+      ]
+    },
+    {
+      "id": "ach-master-of-infusion",
+      "name": "Master of Infusion",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "ach-ultimate-bonfire",
+      "name": "Ultimate Bonfire",
+      "steps": [
+        "51-shrine-4-bonfire"
+      ]
+    },
+    {
+      "id": "ach-ultimate-estus",
+      "name": "Ultimate Estus",
+      "steps": [
+        "51-shrine-4-estus"
+      ]
+    },
+    {
+      "id": "ach-to-link-the-first-flame",
+      "name": "To Link the First Flame",
+      "steps": [
+        "92-r3-kiln-flame"
+      ]
+    },
+    {
+      "id": "ach-the-end-of-fire",
+      "name": "The End of Fire",
+      "steps": [
+        "86-r2-kiln-ending"
+      ]
+    },
+    {
+      "id": "ach-the-usurpation-of-fire",
+      "name": "The Usurpation of Fire",
+      "steps": [
+        "71-ending-1-dark"
+      ]
+    },
+    {
+      "id": "ach-oceiros-the-consumed-king",
+      "name": "Oceiros, the Consumed King",
+      "excluded": "The mod puts another king in his place, and nothing in its files triggers this achievement. Earn it in the unmodded game."
+    },
+    {
+      "id": "ach-master-of-rings",
+      "name": "Master of Rings",
+      "excluded": "The list asks for 71 rings this version no longer gives. Earn it in the unmodded game."
+    },
+    {
+      "id": "ach-master-of-sorceries",
+      "name": "Master of Sorceries",
+      "excluded": "Three sorceries on the list have no source in this version. Earn it in the unmodded game."
+    },
+    {
+      "id": "ach-master-of-pyromancies",
+      "name": "Master of Pyromancies",
+      "excluded": "One pyromancy on the list has no source in this version. Earn it in the unmodded game."
+    },
+    {
+      "id": "ach-master-of-miracles",
+      "name": "Master of Miracles",
+      "excluded": "One miracle on the list has no source in this version, and another entry is blank. Earn it in the unmodded game."
+    },
+    {
+      "id": "ach-master-of-expression",
+      "name": "Master of Expression",
+      "excluded": "Seven gestures on the list have no source in this version. Earn it in the unmodded game."
+    },
+    {
+      "id": "ach-the-dark-soul",
+      "name": "The Dark Soul",
+      "excluded": "Needs every other achievement, and six of them can only be earned in the unmodded game."
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "weapons-priscillas-dagger",
+      "name": "Priscilla's Dagger",
+      "group": "Weapons",
+      "steps": [
+        "57-friede-dagger"
+      ]
+    },
+    {
+      "id": "weapons-scholars-candlestick",
+      "name": "Scholar's Candlestick",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-candlestick"
+      ]
+    },
+    {
+      "id": "weapons-tailbone-short-sword",
+      "name": "Tailbone Short Sword",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-sages"
+      ]
+    },
+    {
+      "id": "weapons-handmaids-dagger",
+      "name": "Handmaid's Dagger",
+      "group": "Weapons",
+      "steps": [
+        "36-labyrinth-dagger"
+      ]
+    },
+    {
+      "id": "weapons-aquamarine-dagger",
+      "name": "Aquamarine Dagger",
+      "group": "Weapons",
+      "steps": [
+        "58-dreg-1-dagger"
+      ]
+    },
+    {
+      "id": "weapons-murky-hand-scythe",
+      "name": "Murky Hand Scythe",
+      "group": "Weapons",
+      "steps": [
+        "58-dreg-1-scythe"
+      ]
+    },
+    {
+      "id": "weapons-quickening-shank",
+      "name": "Quickening Shank",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-shank"
+      ]
+    },
+    {
+      "id": "weapons-molten-dagger",
+      "name": "Molten Dagger",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-molten"
+      ]
+    },
+    {
+      "id": "weapons-galvanic-quickblade",
+      "name": "Galvanic Quickblade",
+      "group": "Weapons",
+      "steps": [
+        "04-high-wall-2-quickblade"
+      ]
+    },
+    {
+      "id": "weapons-etched-spellblade",
+      "name": "Etched Spellblade",
+      "group": "Weapons",
+      "steps": [
+        "08-settlement-3-spellblade"
+      ]
+    },
+    {
+      "id": "weapons-arched-ebony-blade",
+      "name": "Arched Ebony Blade",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-arch"
+      ]
+    },
+    {
+      "id": "weapons-necromancers-dagger",
+      "name": "Necromancer's Dagger",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-tunnel"
+      ]
+    },
+    {
+      "id": "weapons-jade-dagger",
+      "name": "Jade Dagger",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-olek-weapons"
+      ]
+    },
+    {
+      "id": "weapons-infectious-dagger",
+      "name": "Infectious Dagger",
+      "group": "Weapons",
+      "steps": [
+        "34-dungeon-2-left-cell"
+      ]
+    },
+    {
+      "id": "weapons-irithyll-dagger",
+      "name": "Irithyll Dagger",
+      "group": "Weapons",
+      "steps": [
+        "41-dancer-dagger"
+      ]
+    },
+    {
+      "id": "weapons-broadsword",
+      "name": "Broadsword",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-house"
+      ]
+    },
+    {
+      "id": "weapons-broken-straight-sword",
+      "name": "Broken Straight Sword",
+      "group": "Weapons",
+      "steps": [
+        "01-cemetery-shrine"
+      ]
+    },
+    {
+      "id": "weapons-lothric-knight-sword",
+      "name": "Lothric Knight Sword",
+      "group": "Weapons",
+      "steps": [
+        "41-dancer-mimic"
+      ]
+    },
+    {
+      "id": "weapons-corvian-greatblade",
+      "name": "Corvian Greatblade",
+      "group": "Weapons",
+      "steps": [
+        "10-road-corvian"
+      ]
+    },
+    {
+      "id": "weapons-sunlight-straight-sword",
+      "name": "Sunlight Straight Sword",
+      "group": "Weapons",
+      "steps": [
+        "40-shrine-3-altar-sunlight"
+      ]
+    },
+    {
+      "id": "weapons-rotten-ghru-curved-sword",
+      "name": "Rotten Ghru Curved Sword",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-curved"
+      ]
+    },
+    {
+      "id": "weapons-sword-of-apocrypha",
+      "name": "Sword of Apocrypha",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-apocrypha"
+      ]
+    },
+    {
+      "id": "weapons-irithyll-straight-sword",
+      "name": "Irithyll Straight Sword",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-outrider"
+      ]
+    },
+    {
+      "id": "weapons-clerics-candlestick",
+      "name": "Cleric's Candlestick",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-candle"
+      ]
+    },
+    {
+      "id": "weapons-lothric-priest-sword",
+      "name": "Lothric Priest Sword",
+      "group": "Weapons",
+      "steps": [
+        "44-castle-2-priest"
+      ]
+    },
+    {
+      "id": "weapons-morion-blade",
+      "name": "Morion Blade",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-blade"
+      ]
+    },
+    {
+      "id": "weapons-sacrificial-blade",
+      "name": "Sacrificial Blade",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-blade"
+      ]
+    },
+    {
+      "id": "weapons-astora-straight-sword",
+      "name": "Astora Straight Sword",
+      "group": "Weapons",
+      "steps": [
+        "04-high-wall-2-room"
+      ]
+    },
+    {
+      "id": "weapons-executioners-greatsword",
+      "name": "Executioner's Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-yard"
+      ]
+    },
+    {
+      "id": "weapons-sword-of-the-evil-eye",
+      "name": "Sword of the Evil Eye",
+      "group": "Weapons",
+      "steps": [
+        "40-shrine-3-altar-wolf"
+      ]
+    },
+    {
+      "id": "weapons-onyx-blade",
+      "name": "Onyx Blade",
+      "group": "Weapons",
+      "steps": [
+        "55-ariandel-2-duelist"
+      ]
+    },
+    {
+      "id": "weapons-ringed-knight-straight-sword",
+      "name": "Ringed Knight Straight Sword",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-straight-sword"
+      ]
+    },
+    {
+      "id": "weapons-gaels-greatsword",
+      "name": "Gael's Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "64-gael-trade"
+      ]
+    },
+    {
+      "id": "weapons-blade-of-the-fallen-prince",
+      "name": "Blade of the Fallen Prince",
+      "group": "Weapons",
+      "steps": [
+        "28-lake-3-blade"
+      ]
+    },
+    {
+      "id": "weapons-royal-dark-sword",
+      "name": "Royal Dark Sword",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-trade"
+      ]
+    },
+    {
+      "id": "weapons-jade-sword",
+      "name": "Jade Sword",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-arch"
+      ]
+    },
+    {
+      "id": "weapons-blue-flame",
+      "name": "Blue Flame",
+      "group": "Weapons",
+      "steps": [
+        "31-irithyll-3-blue-flame"
+      ]
+    },
+    {
+      "id": "weapons-wolf-knights-sword",
+      "name": "Wolf Knight's Sword",
+      "group": "Weapons",
+      "steps": [
+        "23-watchers-trade"
+      ]
+    },
+    {
+      "id": "weapons-threaded-hexed-sword",
+      "name": "Threaded Hexed Sword",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-sword"
+      ]
+    },
+    {
+      "id": "weapons-moonlight-straight-sword",
+      "name": "Moonlight Straight Sword",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-straight"
+      ]
+    },
+    {
+      "id": "weapons-mail-breaker",
+      "name": "Mail Breaker",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-mail-breaker"
+      ]
+    },
+    {
+      "id": "weapons-crystal-sages-rapier",
+      "name": "Crystal Sage's Rapier",
+      "group": "Weapons",
+      "steps": [
+        "12-sage-weapons"
+      ]
+    },
+    {
+      "id": "weapons-irithyll-rapier",
+      "name": "Irithyll Rapier",
+      "group": "Weapons",
+      "steps": [
+        "48-archives-1-rapier"
+      ]
+    },
+    {
+      "id": "weapons-sidesword-of-the-crusader",
+      "name": "Sidesword of the Crusader",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-blind-room"
+      ]
+    },
+    {
+      "id": "weapons-bloodoath-rapier",
+      "name": "Bloodoath Rapier",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-rapier"
+      ]
+    },
+    {
+      "id": "weapons-silver-knight-sword",
+      "name": "Silver Knight Sword",
+      "group": "Weapons",
+      "steps": [
+        "31-irithyll-3-sword"
+      ]
+    },
+    {
+      "id": "weapons-storm-curved-sword",
+      "name": "Storm Curved Sword",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-sages"
+      ]
+    },
+    {
+      "id": "weapons-painting-guardians-curved-sword",
+      "name": "Painting Guardian's Curved Sword",
+      "group": "Weapons",
+      "steps": [
+        "30-irithyll-2-tower"
+      ]
+    },
+    {
+      "id": "weapons-crescent-moon-sword",
+      "name": "Crescent Moon Sword",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-crescent"
+      ]
+    },
+    {
+      "id": "weapons-demons-scar",
+      "name": "Demon's Scar",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-scar"
+      ]
+    },
+    {
+      "id": "weapons-threaded-falchion",
+      "name": "Threaded Falchion",
+      "group": "Weapons",
+      "steps": [
+        "04-high-wall-2-tower"
+      ]
+    },
+    {
+      "id": "weapons-gravelords-khopesh",
+      "name": "Gravelord's Khopesh",
+      "group": "Weapons",
+      "steps": [
+        "14-catacombs-swordsman"
+      ]
+    },
+    {
+      "id": "weapons-legionnaires-cutlass",
+      "name": "Legionnaire’s Cutlass",
+      "group": "Weapons",
+      "steps": [
+        "66-statues-1-watchdog-2"
+      ]
+    },
+    {
+      "id": "weapons-gravelord-sword",
+      "name": "Gravelord Sword",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-gravelord"
+      ]
+    },
+    {
+      "id": "weapons-harald-curved-sword",
+      "name": "Harald Curved Sword",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-bridge"
+      ]
+    },
+    {
+      "id": "weapons-forossan-scimitar",
+      "name": "Forossan Scimitar",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-eden"
+      ]
+    },
+    {
+      "id": "weapons-maelstrom-razor",
+      "name": "Maelstrom Razor",
+      "group": "Weapons",
+      "steps": [
+        "46-archdragon-1-razor"
+      ]
+    },
+    {
+      "id": "weapons-uchigatana",
+      "name": "Uchigatana",
+      "group": "Weapons",
+      "steps": [
+        "02-firelink-sword-master"
+      ]
+    },
+    {
+      "id": "weapons-chaos-blade",
+      "name": "Chaos Blade",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-chaos"
+      ]
+    },
+    {
+      "id": "weapons-black-blade",
+      "name": "Black Blade",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-black-blade"
+      ]
+    },
+    {
+      "id": "weapons-bloodlust",
+      "name": "Bloodlust",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-bloodlust"
+      ]
+    },
+    {
+      "id": "weapons-frayed-blade",
+      "name": "Frayed Blade",
+      "group": "Weapons",
+      "steps": [
+        "60-ringed-1-frayed-blade"
+      ]
+    },
+    {
+      "id": "weapons-white-mist",
+      "name": "White Mist",
+      "group": "Weapons",
+      "steps": [
+        "54-ariandel-1-white-mist"
+      ]
+    },
+    {
+      "id": "weapons-claymore",
+      "name": "Claymore",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-claymore"
+      ]
+    },
+    {
+      "id": "weapons-greatsword",
+      "name": "Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-greatsword"
+      ]
+    },
+    {
+      "id": "weapons-astora-greatsword",
+      "name": "Astora Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-astora"
+      ]
+    },
+    {
+      "id": "weapons-murakumo",
+      "name": "Murakumo",
+      "group": "Weapons",
+      "steps": [
+        "33-dungeon-1-murakumo"
+      ]
+    },
+    {
+      "id": "weapons-black-knight-greatsword",
+      "name": "Black Knight Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-knight-sword"
+      ]
+    },
+    {
+      "id": "weapons-exile-greatsword",
+      "name": "Exile Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-exiles"
+      ]
+    },
+    {
+      "id": "weapons-lothric-knight-greatsword",
+      "name": "Lothric Knight Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "04-high-wall-2-red-eyes"
+      ]
+    },
+    {
+      "id": "weapons-greatsword-of-judgment",
+      "name": "Greatsword of Judgment",
+      "group": "Weapons",
+      "steps": [
+        "31-irithyll-3-judgment"
+      ]
+    },
+    {
+      "id": "weapons-profaned-greatsword",
+      "name": "Profaned Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "36-labyrinth-profaned-greatsword"
+      ]
+    },
+    {
+      "id": "weapons-farron-greatsword",
+      "name": "Farron Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "66-statues-1-watchers-1"
+      ]
+    },
+    {
+      "id": "weapons-rekindled-farron-greatsword",
+      "name": "Rekindled Farron Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "70-rekindled-watcher"
+      ]
+    },
+    {
+      "id": "weapons-rekindled-yhorms-machete",
+      "name": "Rekindled Yhorm's Machete",
+      "group": "Weapons",
+      "steps": [
+        "70-rekindled-yhorm"
+      ]
+    },
+    {
+      "id": "weapons-yhorms-great-machete",
+      "name": "Yhorm's Great Machete",
+      "group": "Weapons",
+      "steps": [
+        "37-yhorm-trade"
+      ]
+    },
+    {
+      "id": "weapons-dark-sword",
+      "name": "Dark Sword",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-dark-sword"
+      ]
+    },
+    {
+      "id": "weapons-black-knight-sword",
+      "name": "Black Knight Sword",
+      "group": "Weapons",
+      "steps": [
+        "28-lake-3-black-sword"
+      ]
+    },
+    {
+      "id": "weapons-lorians-greatsword",
+      "name": "Lorian's Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "50-princes-trade"
+      ]
+    },
+    {
+      "id": "weapons-twin-princes-greatsword",
+      "name": "Twin Princes' Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "67-statues-2-forge"
+      ]
+    },
+    {
+      "id": "weapons-lothrics-holy-sword",
+      "name": "Lothric's Holy Sword",
+      "group": "Weapons",
+      "steps": [
+        "67-statues-2-princes"
+      ]
+    },
+    {
+      "id": "weapons-wolnirs-holy-sword",
+      "name": "Wolnir's Holy Sword",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-holy-sword"
+      ]
+    },
+    {
+      "id": "weapons-wolf-knights-greatsword",
+      "name": "Wolf Knight's Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "40-shrine-3-altar-wolf"
+      ]
+    },
+    {
+      "id": "weapons-hollowslayer-greatsword",
+      "name": "Hollowslayer Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "40-shrine-3-altar-wolf"
+      ]
+    },
+    {
+      "id": "weapons-moonlight-greatsword",
+      "name": "Moonlight Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "32-irithyll-4-moonlight"
+      ]
+    },
+    {
+      "id": "weapons-drakeblood-greatsword",
+      "name": "Drakeblood Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "47-archdragon-2-drakeblood"
+      ]
+    },
+    {
+      "id": "weapons-firelink-greatsword",
+      "name": "Firelink Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "72-r2-start-sword"
+      ]
+    },
+    {
+      "id": "weapons-fume-ultra-greatsword",
+      "name": "Fume Ultra Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-tsorig"
+      ]
+    },
+    {
+      "id": "weapons-old-wolf-curved-sword",
+      "name": "Old Wolf Curved Sword",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-wolf-altar"
+      ]
+    },
+    {
+      "id": "weapons-storm-ruler",
+      "name": "Storm Ruler",
+      "group": "Weapons",
+      "steps": [
+        "35-capital-storm-ruler"
+      ]
+    },
+    {
+      "id": "weapons-harald-curved-greatsword",
+      "name": "Harald Curved Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "40-shrine-3-altar-giants"
+      ]
+    },
+    {
+      "id": "weapons-black-lotus",
+      "name": "Black Lotus",
+      "group": "Weapons",
+      "steps": [
+        "68-farm-1-watchdogs"
+      ]
+    },
+    {
+      "id": "weapons-sword-of-guiding-light",
+      "name": "Sword of Guiding Light",
+      "group": "Weapons",
+      "steps": [
+        "40-shrine-3-altar-spears"
+      ]
+    },
+    {
+      "id": "weapons-divine-blade",
+      "name": "Divine Blade",
+      "group": "Weapons",
+      "steps": [
+        "64-gael-divine-blade"
+      ]
+    },
+    {
+      "id": "weapons-ringed-knight-greatsword",
+      "name": "Ringed Knight Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "60-ringed-1-greatsword"
+      ]
+    },
+    {
+      "id": "weapons-frigid-curved-greatsword",
+      "name": "Frigid Curved Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "38-anor-londo-trade"
+      ]
+    },
+    {
+      "id": "weapons-morion-greatsword",
+      "name": "Morion Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-roof"
+      ]
+    },
+    {
+      "id": "weapons-brigand-axe",
+      "name": "Brigand Axe",
+      "group": "Weapons",
+      "steps": [
+        "10-road-brigand"
+      ]
+    },
+    {
+      "id": "weapons-earthsplitter-hatchet",
+      "name": "Earthsplitter Hatchet",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-hatchet"
+      ]
+    },
+    {
+      "id": "weapons-axe-of-rust",
+      "name": "Axe of Rust",
+      "group": "Weapons",
+      "steps": [
+        "68-farm-1-giants"
+      ]
+    },
+    {
+      "id": "weapons-butcher-knife",
+      "name": "Butcher Knife",
+      "group": "Weapons",
+      "steps": [
+        "10-road-knife"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayers-axe",
+      "name": "Dragonslayer's Axe",
+      "group": "Weapons",
+      "steps": [
+        "29-irithyll-1-axe"
+      ]
+    },
+    {
+      "id": "weapons-evangelists-axe",
+      "name": "Evangelist's Axe",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-axe"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayer-greataxe",
+      "name": "Dragonslayer Greataxe",
+      "group": "Weapons",
+      "steps": [
+        "46-archdragon-1-trade"
+      ]
+    },
+    {
+      "id": "weapons-demons-greataxe",
+      "name": "Demon's Greataxe",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-greataxe"
+      ]
+    },
+    {
+      "id": "weapons-eleonora",
+      "name": "Eleonora",
+      "group": "Weapons",
+      "steps": [
+        "36-labyrinth-eleonora"
+      ]
+    },
+    {
+      "id": "weapons-toralads-axe",
+      "name": "Toralad’s Axe",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-axe"
+      ]
+    },
+    {
+      "id": "weapons-millwood-battle-axe",
+      "name": "Millwood Battle Axe",
+      "group": "Weapons",
+      "steps": [
+        "54-ariandel-1-axe"
+      ]
+    },
+    {
+      "id": "weapons-earth-seeker",
+      "name": "Earth Seeker",
+      "group": "Weapons",
+      "steps": [
+        "55-ariandel-2-seeker"
+      ]
+    },
+    {
+      "id": "weapons-lion-knight-axe",
+      "name": "Lion Knight Axe",
+      "group": "Weapons",
+      "steps": [
+        "46-archdragon-1-yard"
+      ]
+    },
+    {
+      "id": "weapons-leviathan-axe",
+      "name": "Leviathan Axe",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-snow"
+      ]
+    },
+    {
+      "id": "weapons-returning-axe",
+      "name": "Returning Axe",
+      "group": "Weapons",
+      "steps": [
+        "30-irithyll-2-returning-axe"
+      ]
+    },
+    {
+      "id": "weapons-bronze-axe",
+      "name": "Bronze Axe",
+      "group": "Weapons",
+      "steps": [
+        "10-road-axe"
+      ]
+    },
+    {
+      "id": "weapons-club",
+      "name": "Club",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-club"
+      ]
+    },
+    {
+      "id": "weapons-reinforced-club",
+      "name": "Reinforced Club",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-club"
+      ]
+    },
+    {
+      "id": "weapons-large-club",
+      "name": "Large Club",
+      "group": "Weapons",
+      "steps": [
+        "08-settlement-3-courtyard"
+      ]
+    },
+    {
+      "id": "weapons-great-club",
+      "name": "Great Club",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-exiles"
+      ]
+    },
+    {
+      "id": "weapons-maul-of-the-dead",
+      "name": "Maul of the Dead",
+      "group": "Weapons",
+      "steps": [
+        "08-settlement-3-maul"
+      ]
+    },
+    {
+      "id": "weapons-stone-hammer",
+      "name": "Stone Hammer",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-stone-hammer"
+      ]
+    },
+    {
+      "id": "weapons-gargoyle-flame-hammer",
+      "name": "Gargoyle Flame Hammer",
+      "group": "Weapons",
+      "steps": [
+        "42-garden-faraaz"
+      ]
+    },
+    {
+      "id": "weapons-vordts-great-hammer",
+      "name": "Vordt's Great Hammer",
+      "group": "Weapons",
+      "steps": [
+        "05-vordt-trade"
+      ]
+    },
+    {
+      "id": "weapons-old-kings-great-hammer",
+      "name": "Old King's Great Hammer",
+      "group": "Weapons",
+      "steps": [
+        "28-lake-3-trade-2"
+      ]
+    },
+    {
+      "id": "weapons-heysel-pick",
+      "name": "Heysel Pick",
+      "group": "Weapons",
+      "steps": [
+        "10-road-pick"
+      ]
+    },
+    {
+      "id": "weapons-hammer-of-the-great-swamp",
+      "name": "Hammer of the Great Swamp",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-hammer"
+      ]
+    },
+    {
+      "id": "weapons-pickaxe",
+      "name": "Pickaxe",
+      "group": "Weapons",
+      "steps": [
+        "34-dungeon-2-pickaxe"
+      ]
+    },
+    {
+      "id": "weapons-dragon-tooth",
+      "name": "Dragon Tooth",
+      "group": "Weapons",
+      "steps": [
+        "47-archdragon-2-havel"
+      ]
+    },
+    {
+      "id": "weapons-smoughs-great-hammer",
+      "name": "Smough's Great Hammer",
+      "group": "Weapons",
+      "steps": [
+        "68-farm-1-giants"
+      ]
+    },
+    {
+      "id": "weapons-blacksmith-hammer",
+      "name": "Blacksmith Hammer",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-giants"
+      ]
+    },
+    {
+      "id": "weapons-mornes-great-hammer",
+      "name": "Morne's Great Hammer",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-eygon-duel"
+      ]
+    },
+    {
+      "id": "weapons-quakestone-hammer",
+      "name": "Quakestone Hammer",
+      "group": "Weapons",
+      "steps": [
+        "57-friede-hammer"
+      ]
+    },
+    {
+      "id": "weapons-ledos-great-hammer",
+      "name": "Ledo's Great Hammer",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-bones"
+      ]
+    },
+    {
+      "id": "weapons-mallum-mortis",
+      "name": "Mallum Mortis",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-mallum"
+      ]
+    },
+    {
+      "id": "weapons-thorn-wrapped-cudgel",
+      "name": "Thorn-Wrapped Cudgel",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-olek-weapons"
+      ]
+    },
+    {
+      "id": "weapons-tail-of-the-darkeater",
+      "name": "Tail of the Darkeater",
+      "group": "Weapons",
+      "steps": [
+        "62-midir-trade"
+      ]
+    },
+    {
+      "id": "weapons-greatwood-hammer",
+      "name": "Greatwood Hammer",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-elder"
+      ]
+    },
+    {
+      "id": "weapons-iklwa",
+      "name": "Iklwa",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-main-street"
+      ]
+    },
+    {
+      "id": "weapons-partizan",
+      "name": "Partizan",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-roof"
+      ]
+    },
+    {
+      "id": "weapons-azure-spear",
+      "name": "Azure Spear",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-flooded"
+      ]
+    },
+    {
+      "id": "weapons-greatlance",
+      "name": "Greatlance",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-barracks"
+      ]
+    },
+    {
+      "id": "weapons-gargoyle-flame-spear",
+      "name": "Gargoyle Flame Spear",
+      "group": "Weapons",
+      "steps": [
+        "36-labyrinth-flame-spear"
+      ]
+    },
+    {
+      "id": "weapons-soldering-iron",
+      "name": "Soldering Iron",
+      "group": "Weapons",
+      "steps": [
+        "34-dungeon-2-hall"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayer-swordspear",
+      "name": "Dragonslayer Swordspear",
+      "group": "Weapons",
+      "excluded": "It answers only to the gesture Path of the Dragon, which nothing gives in this version."
+    },
+    {
+      "id": "weapons-arstors-spear",
+      "name": "Arstor's Spear",
+      "group": "Weapons",
+      "steps": [
+        "16-caimar-trade"
+      ]
+    },
+    {
+      "id": "weapons-saint-bident",
+      "name": "Saint Bident",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-bident"
+      ]
+    },
+    {
+      "id": "weapons-high-priestess-spear",
+      "name": "High Priestess' Spear",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-gate"
+      ]
+    },
+    {
+      "id": "weapons-silver-knight-spear",
+      "name": "Silver Knight Spear",
+      "group": "Weapons",
+      "steps": [
+        "31-irithyll-3-spear"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayer-spear",
+      "name": "Dragonslayer Spear",
+      "group": "Weapons",
+      "steps": [
+        "47-archdragon-2-spear"
+      ]
+    },
+    {
+      "id": "weapons-ringed-knight-spear",
+      "name": "Ringed Knight Spear",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-spear"
+      ]
+    },
+    {
+      "id": "weapons-lothric-war-banner",
+      "name": "Lothric War Banner",
+      "group": "Weapons",
+      "steps": [
+        "58-dreg-1-banner"
+      ]
+    },
+    {
+      "id": "weapons-arachnid-spear",
+      "name": "Arachnid Spear",
+      "group": "Weapons",
+      "steps": [
+        "31-irithyll-3-arachnid"
+      ]
+    },
+    {
+      "id": "weapons-morion-spear",
+      "name": "Morion Spear",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-shield"
+      ]
+    },
+    {
+      "id": "weapons-moonlight-swordspear",
+      "name": "Moonlight Swordspear",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-darkmoon"
+      ]
+    },
+    {
+      "id": "weapons-demons-spear",
+      "name": "Demon's Spear",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-spear"
+      ]
+    },
+    {
+      "id": "weapons-sarcophagal-swordspear",
+      "name": "Sarcophagal Swordspear",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-dead"
+      ]
+    },
+    {
+      "id": "weapons-great-scythe",
+      "name": "Great Scythe",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-scythe"
+      ]
+    },
+    {
+      "id": "weapons-lucerne",
+      "name": "Lucerne",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-house"
+      ]
+    },
+    {
+      "id": "weapons-glaive-of-antiquity",
+      "name": "Glaive of Antiquity",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-glaive"
+      ]
+    },
+    {
+      "id": "weapons-black-knight-greataxe",
+      "name": "Black Knight Greataxe",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-giants"
+      ]
+    },
+    {
+      "id": "weapons-pontiff-knight-great-scythe",
+      "name": "Pontiff Knight Great Scythe",
+      "group": "Weapons",
+      "steps": [
+        "52-moonlight-scythe"
+      ]
+    },
+    {
+      "id": "weapons-winged-knight-halberd",
+      "name": "Winged Knight Halberd",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-halberd"
+      ]
+    },
+    {
+      "id": "weapons-consumed-kings-halberd",
+      "name": "Consumed King's Halberd",
+      "group": "Weapons",
+      "steps": [
+        "42-garden-trade"
+      ]
+    },
+    {
+      "id": "weapons-black-knight-glaive",
+      "name": "Black Knight Glaive",
+      "group": "Weapons",
+      "steps": [
+        "41-dancer-glaive"
+      ]
+    },
+    {
+      "id": "weapons-star-of-despair",
+      "name": "Star of Despair",
+      "group": "Weapons",
+      "steps": [
+        "52-moonlight-star"
+      ]
+    },
+    {
+      "id": "weapons-splitleaf-greatsword",
+      "name": "Splitleaf Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "63-euclus-hag"
+      ]
+    },
+    {
+      "id": "weapons-friedes-great-scythe",
+      "name": "Friede's Great Scythe",
+      "group": "Weapons",
+      "steps": [
+        "57-friede-trade"
+      ]
+    },
+    {
+      "id": "weapons-torturers-catchpole",
+      "name": "Torturer's Catchpole",
+      "group": "Weapons",
+      "steps": [
+        "34-dungeon-2-catchpole"
+      ]
+    },
+    {
+      "id": "weapons-caimars-greatstaff",
+      "name": "Caimar's Greatstaff",
+      "group": "Weapons",
+      "steps": [
+        "66-statues-1-caimar-3"
+      ]
+    },
+    {
+      "id": "weapons-gravelords-scythe",
+      "name": "Gravelord's Scythe",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-dead"
+      ]
+    },
+    {
+      "id": "weapons-jagged-willow-staff",
+      "name": "Jagged Willow Staff",
+      "group": "Weapons",
+      "steps": [
+        "10-road-staff"
+      ]
+    },
+    {
+      "id": "weapons-living-crystal-bardiche",
+      "name": "Living Crystal Bardiche",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-tree"
+      ]
+    },
+    {
+      "id": "weapons-scythe-of-oolacile",
+      "name": "Scythe of Oolacile",
+      "group": "Weapons",
+      "steps": [
+        "63-euclus-trade"
+      ]
+    },
+    {
+      "id": "weapons-caestus",
+      "name": "Caestus",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-caestus"
+      ]
+    },
+    {
+      "id": "weapons-manikin-claws",
+      "name": "Manikin Claws",
+      "group": "Weapons",
+      "steps": [
+        "52-moonlight-claws"
+      ]
+    },
+    {
+      "id": "weapons-demons-fist",
+      "name": "Demon's Fist",
+      "group": "Weapons",
+      "steps": [
+        "23-watchers-fist"
+      ]
+    },
+    {
+      "id": "weapons-crow-talons",
+      "name": "Crow Talons",
+      "group": "Weapons",
+      "steps": [
+        "55-ariandel-2-talons"
+      ]
+    },
+    {
+      "id": "weapons-soul-fists",
+      "name": "Soul Fists",
+      "group": "Weapons",
+      "steps": [
+        "10-road-fists"
+      ]
+    },
+    {
+      "id": "weapons-dragon-fists",
+      "name": "Dragon Fists",
+      "group": "Weapons",
+      "steps": [
+        "46-archdragon-1-yard"
+      ]
+    },
+    {
+      "id": "weapons-witchs-locks",
+      "name": "Witch's Locks",
+      "group": "Weapons",
+      "steps": [
+        "48-archives-1-lever1"
+      ]
+    },
+    {
+      "id": "weapons-spotted-whip",
+      "name": "Spotted Whip",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-whip"
+      ]
+    },
+    {
+      "id": "weapons-rose-of-ariandel",
+      "name": "Rose of Ariandel",
+      "group": "Weapons",
+      "steps": [
+        "57-friede-rose"
+      ]
+    },
+    {
+      "id": "weapons-storytellers-staff",
+      "name": "Storyteller's Staff",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-storyteller"
+      ]
+    },
+    {
+      "id": "weapons-mendicants-staff",
+      "name": "Mendicant's Staff",
+      "group": "Weapons",
+      "steps": [
+        "47-archdragon-2-spear"
+      ]
+    },
+    {
+      "id": "weapons-man-grubs-staff",
+      "name": "Man-grub's Staff",
+      "group": "Weapons",
+      "steps": [
+        "29-irithyll-1-staff"
+      ]
+    },
+    {
+      "id": "weapons-archdeacons-great-staff",
+      "name": "Archdeacon's Great Staff",
+      "group": "Weapons",
+      "steps": [
+        "19-deacons-trade"
+      ]
+    },
+    {
+      "id": "weapons-yorshkas-chime",
+      "name": "Yorshka's Chime",
+      "group": "Weapons",
+      "steps": [
+        "30-irithyll-2-chime"
+      ]
+    },
+    {
+      "id": "weapons-sages-crystal-staff",
+      "name": "Sage's Crystal Staff",
+      "group": "Weapons",
+      "steps": [
+        "12-sage-weapons"
+      ]
+    },
+    {
+      "id": "weapons-court-sorcerers-staff",
+      "name": "Court Sorcerer's Staff",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-staff"
+      ]
+    },
+    {
+      "id": "weapons-witchtree-branch",
+      "name": "Witchtree Branch",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-branch"
+      ]
+    },
+    {
+      "id": "weapons-izalith-staff",
+      "name": "Izalith Staff",
+      "group": "Weapons",
+      "steps": [
+        "35-capital-floor"
+      ]
+    },
+    {
+      "id": "weapons-saint-tree-bellvine",
+      "name": "Saint-tree Bellvine",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-bellvine"
+      ]
+    },
+    {
+      "id": "weapons-caithas-chime",
+      "name": "Caitha's Chime",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-cellar"
+      ]
+    },
+    {
+      "id": "weapons-crystal-chime",
+      "name": "Crystal Chime",
+      "group": "Weapons",
+      "steps": [
+        "48-archives-1-wax"
+      ]
+    },
+    {
+      "id": "weapons-sunlight-talisman",
+      "name": "Sunlight Talisman",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-sun-talisman"
+      ]
+    },
+    {
+      "id": "weapons-sunless-talisman",
+      "name": "Sunless Talisman",
+      "group": "Weapons",
+      "steps": [
+        "30-irithyll-2-talisman"
+      ]
+    },
+    {
+      "id": "weapons-saints-talisman",
+      "name": "Saint's Talisman",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-saint"
+      ]
+    },
+    {
+      "id": "weapons-white-hair-talisman",
+      "name": "White Hair Talisman",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-talisman"
+      ]
+    },
+    {
+      "id": "weapons-vinheim-battlestaff",
+      "name": "Vinheim Battlestaff",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-hut"
+      ]
+    },
+    {
+      "id": "weapons-black-birch-wand",
+      "name": "Black Birch Wand",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-wand"
+      ]
+    },
+    {
+      "id": "weapons-pilgrims-crook",
+      "name": "Pilgrim's Crook",
+      "group": "Weapons",
+      "steps": [
+        "44-castle-2-tearstone"
+      ]
+    },
+    {
+      "id": "weapons-golden-censer",
+      "name": "Golden Censer",
+      "group": "Weapons",
+      "steps": [
+        "58-dreg-1-censer"
+      ]
+    },
+    {
+      "id": "weapons-bramble-horn",
+      "name": "Bramble Horn",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-parma"
+      ]
+    },
+    {
+      "id": "weapons-essence-bloom",
+      "name": "Essence Bloom",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-bloom"
+      ]
+    },
+    {
+      "id": "weapons-chime-of-gwyns-conquest",
+      "name": "Chime of Gwyn’s Conquest",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-cellar"
+      ]
+    },
+    {
+      "id": "weapons-miasmic-scepter",
+      "name": "Miasmic Scepter",
+      "group": "Weapons",
+      "steps": [
+        "42-garden-rings"
+      ]
+    },
+    {
+      "id": "weapons-pyromancers-parting-flame",
+      "name": "Pyromancer's Parting Flame",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-flame"
+      ]
+    },
+    {
+      "id": "weapons-murky-longstaff",
+      "name": "Murky Longstaff",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-mimic"
+      ]
+    },
+    {
+      "id": "weapons-sacred-chime-of-filianore",
+      "name": "Sacred Chime of Filianore",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-bloom"
+      ]
+    },
+    {
+      "id": "weapons-preachers-right-arm",
+      "name": "Preacher's Right Arm",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-arm"
+      ]
+    },
+    {
+      "id": "weapons-grave-soil-root",
+      "name": "Grave Soil Root",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-root"
+      ]
+    },
+    {
+      "id": "weapons-verdant-bough",
+      "name": "Verdant Bough",
+      "group": "Weapons",
+      "steps": [
+        "02-firelink-bough"
+      ]
+    },
+    {
+      "id": "weapons-sceptre-of-shadows",
+      "name": "Sceptre of Shadows",
+      "group": "Weapons",
+      "steps": [
+        "23-watchers-sceptre"
+      ]
+    },
+    {
+      "id": "weapons-chaos-flame",
+      "name": "Chaos Flame",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-chaos-flame"
+      ]
+    },
+    {
+      "id": "weapons-void-flame",
+      "name": "Void Flame",
+      "group": "Weapons",
+      "steps": [
+        "34-dungeon-2-void-flame"
+      ]
+    },
+    {
+      "id": "weapons-abyssal-flame",
+      "name": "Abyssal Flame",
+      "group": "Weapons",
+      "steps": [
+        "66-statues-1-darkwraith"
+      ]
+    },
+    {
+      "id": "weapons-entombed-flame",
+      "name": "Entombed Flame",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-entombed"
+      ]
+    },
+    {
+      "id": "weapons-ashen-flame",
+      "name": "Ashen Flame",
+      "group": "Weapons",
+      "steps": [
+        "59-dreg-2-ashen-flame"
+      ]
+    },
+    {
+      "id": "weapons-frozen-flame",
+      "name": "Frozen Flame",
+      "group": "Weapons",
+      "steps": [
+        "54-ariandel-1-frozen-flame"
+      ]
+    },
+    {
+      "id": "weapons-blood-talisman",
+      "name": "Blood Talisman",
+      "group": "Weapons",
+      "steps": [
+        "19-deacons-talisman"
+      ]
+    },
+    {
+      "id": "weapons-tempest-staff",
+      "name": "Tempest Staff",
+      "group": "Weapons",
+      "steps": [
+        "46-archdragon-1-steel"
+      ]
+    },
+    {
+      "id": "weapons-stifled-flame",
+      "name": "Stifled Flame",
+      "group": "Weapons",
+      "steps": [
+        "28-lake-3-stifled"
+      ]
+    },
+    {
+      "id": "weapons-forossan-drake-staff",
+      "name": "Forossan Drake Staff",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-eden"
+      ]
+    },
+    {
+      "id": "weapons-azals-staff",
+      "name": "Azal's Staff",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-azal"
+      ]
+    },
+    {
+      "id": "weapons-elementalist-flame",
+      "name": "Elementalist Flame",
+      "group": "Weapons",
+      "steps": [
+        "48-archives-1-estus"
+      ]
+    },
+    {
+      "id": "weapons-gold-leaf-wand",
+      "name": "Gold Leaf Wand",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-yard"
+      ]
+    },
+    {
+      "id": "weapons-living-flame",
+      "name": "Living Flame",
+      "group": "Weapons",
+      "steps": [
+        "42-garden-pool"
+      ]
+    },
+    {
+      "id": "weapons-necromancers-talisman",
+      "name": "Necromancer's Talisman",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-talisman"
+      ]
+    },
+    {
+      "id": "weapons-gravelords-talisman",
+      "name": "Gravelord's Talisman",
+      "group": "Weapons",
+      "steps": [
+        "14-catacombs-talisman"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayer-greatbow",
+      "name": "Dragonslayer Greatbow",
+      "group": "Weapons",
+      "steps": [
+        "32-irithyll-4-greatbow"
+      ]
+    },
+    {
+      "id": "weapons-arbalest",
+      "name": "Arbalest",
+      "group": "Weapons",
+      "steps": [
+        "19-deacons-arbalest"
+      ]
+    },
+    {
+      "id": "weapons-dragonrider-bow",
+      "name": "Dragonrider Bow",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-bow"
+      ]
+    },
+    {
+      "id": "weapons-avelyn",
+      "name": "Avelyn",
+      "group": "Weapons",
+      "steps": [
+        "48-archives-1-lever2"
+      ]
+    },
+    {
+      "id": "weapons-white-birch-bow",
+      "name": "White Birch Bow",
+      "group": "Weapons",
+      "steps": [
+        "68-farm-1-assassins"
+      ]
+    },
+    {
+      "id": "weapons-darkmoon-longbow",
+      "name": "Darkmoon Longbow",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-darkmoon"
+      ]
+    },
+    {
+      "id": "weapons-marrowstrike",
+      "name": "Marrowstrike",
+      "group": "Weapons",
+      "steps": [
+        "65-shrine-5-priestess"
+      ]
+    },
+    {
+      "id": "weapons-onislayer-greatbow",
+      "name": "Onislayer Greatbow",
+      "group": "Weapons",
+      "steps": [
+        "36-labyrinth-greatbow"
+      ]
+    },
+    {
+      "id": "weapons-black-bow-of-pharis",
+      "name": "Black Bow of Pharis",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-archer"
+      ]
+    },
+    {
+      "id": "weapons-sniper-crossbow",
+      "name": "Sniper Crossbow",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-under"
+      ]
+    },
+    {
+      "id": "weapons-millwood-greatbow",
+      "name": "Millwood Greatbow",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-snow"
+      ]
+    },
+    {
+      "id": "weapons-repeating-crossbow",
+      "name": "Repeating Crossbow",
+      "group": "Weapons",
+      "steps": [
+        "67-statues-2-gael"
+      ]
+    },
+    {
+      "id": "weapons-chaos-bow",
+      "name": "Chaos Bow",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-chaos"
+      ]
+    },
+    {
+      "id": "weapons-sanguine-bow",
+      "name": "Sanguine Bow",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-bow"
+      ]
+    },
+    {
+      "id": "weapons-bow-of-the-ancients",
+      "name": "Bow of the Ancients",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-bones"
+      ]
+    },
+    {
+      "id": "weapons-windswept-bow",
+      "name": "Windswept Bow",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-bow"
+      ]
+    },
+    {
+      "id": "weapons-crossbow-of-oolacile",
+      "name": "Crossbow of Oolacile",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-crossbow"
+      ]
+    },
+    {
+      "id": "weapons-bow-of-the-scaleless",
+      "name": "Bow of the Scaleless",
+      "group": "Weapons",
+      "steps": [
+        "48-archives-1-lever2"
+      ]
+    },
+    {
+      "id": "weapons-carthus-crossbow",
+      "name": "Carthus Crossbow",
+      "group": "Weapons",
+      "steps": [
+        "14-catacombs-crossbow"
+      ]
+    },
+    {
+      "id": "weapons-crossbow-of-the-conclave",
+      "name": "Crossbow of the Conclave",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-crossbow"
+      ]
+    },
+    {
+      "id": "weapons-giants-greatbow",
+      "name": "Giant's Greatbow",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-giants"
+      ]
+    },
+    {
+      "id": "weapons-sellsword-twinblades",
+      "name": "Sellsword Twinblades",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-twinblades"
+      ]
+    },
+    {
+      "id": "weapons-warden-twinblades",
+      "name": "Warden Twinblades",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-yard"
+      ]
+    },
+    {
+      "id": "weapons-winged-knight-twinaxes",
+      "name": "Winged Knight Twinaxes",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-cellar"
+      ]
+    },
+    {
+      "id": "weapons-dancers-enchanted-swords",
+      "name": "Dancer's Enchanted Swords",
+      "group": "Weapons",
+      "steps": [
+        "41-dancer-trade"
+      ]
+    },
+    {
+      "id": "weapons-brigand-twindaggers",
+      "name": "Brigand Twindaggers",
+      "group": "Weapons",
+      "steps": [
+        "10-road-brigand"
+      ]
+    },
+    {
+      "id": "weapons-gotthard-twinswords",
+      "name": "Gotthard Twinswords",
+      "group": "Weapons",
+      "steps": [
+        "44-castle-2-twins"
+      ]
+    },
+    {
+      "id": "weapons-man-serpent-twinaxes",
+      "name": "Man Serpent Twinaxes",
+      "group": "Weapons",
+      "steps": [
+        "46-archdragon-1-hornet"
+      ]
+    },
+    {
+      "id": "weapons-onikiri-and-ubadachi",
+      "name": "Onikiri and Ubadachi",
+      "group": "Weapons",
+      "steps": [
+        "49-archives-2-hunters"
+      ]
+    },
+    {
+      "id": "weapons-drang-twinspears",
+      "name": "Drang Twinspears",
+      "group": "Weapons",
+      "steps": [
+        "32-irithyll-4-twinspears"
+      ]
+    },
+    {
+      "id": "weapons-giant-berserkers-clubs",
+      "name": "Giant Berserker's Clubs",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-giants"
+      ]
+    },
+    {
+      "id": "weapons-giant-door-shield",
+      "name": "Giant Door Shield",
+      "group": "Weapons",
+      "steps": [
+        "59-dreg-2-door-shield"
+      ]
+    },
+    {
+      "id": "weapons-drang-hammers",
+      "name": "Drang Hammers",
+      "group": "Weapons",
+      "steps": [
+        "17-cathedral-1-bloom"
+      ]
+    },
+    {
+      "id": "weapons-valorheart",
+      "name": "Valorheart",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-zath"
+      ]
+    },
+    {
+      "id": "weapons-crow-quills",
+      "name": "Crow Quills",
+      "group": "Weapons",
+      "steps": [
+        "68-farm-1-assassins"
+      ]
+    },
+    {
+      "id": "weapons-ringed-knight-paired-greatswords",
+      "name": "Ringed Knight Paired Greatswords",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-paired"
+      ]
+    },
+    {
+      "id": "weapons-demonic-dual-swords",
+      "name": "Demonic Dual Swords",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-chaos"
+      ]
+    },
+    {
+      "id": "weapons-lions-fury",
+      "name": "Lion's Fury",
+      "group": "Weapons",
+      "steps": [
+        "88-r3-lords-1-fury"
+      ]
+    },
+    {
+      "id": "weapons-dragons-blood-blades",
+      "name": "Dragon's Blood Blades",
+      "group": "Weapons",
+      "steps": [
+        "68-farm-1-assassins"
+      ]
+    },
+    {
+      "id": "weapons-twin-tails-of-the-penitent",
+      "name": "Twin Tails of the Penitent",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-sun"
+      ]
+    },
+    {
+      "id": "weapons-capras-paired-machetes",
+      "name": "Capra's Paired Machetes",
+      "group": "Weapons",
+      "steps": [
+        "28-lake-3-machetes"
+      ]
+    },
+    {
+      "id": "weapons-alchemical-blades",
+      "name": "Alchemical Blades",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-alchemist"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayer-paired-greatswords",
+      "name": "Dragonslayer Paired Greatswords",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-sun"
+      ]
+    },
+    {
+      "id": "weapons-blades-of-the-tyrant",
+      "name": "Blades of the Tyrant",
+      "group": "Weapons",
+      "steps": [
+        "53-pontiff-trade"
+      ]
+    },
+    {
+      "id": "weapons-whirlwind-twinblades",
+      "name": "Whirlwind Twinblades",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-sages"
+      ]
+    },
+    {
+      "id": "weapons-hermits-buckler",
+      "name": "Hermit's Buckler",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-buckler"
+      ]
+    },
+    {
+      "id": "weapons-hawkwoods-shield",
+      "name": "Hawkwood's Shield",
+      "group": "Weapons",
+      "steps": [
+        "45-untended-shield"
+      ]
+    },
+    {
+      "id": "weapons-havels-greatshield",
+      "name": "Havel's Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "47-archdragon-2-havel"
+      ]
+    },
+    {
+      "id": "weapons-caduceus-round-shield",
+      "name": "Caduceus Round Shield",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-bridge"
+      ]
+    },
+    {
+      "id": "weapons-plank-shield",
+      "name": "Plank Shield",
+      "group": "Weapons",
+      "steps": [
+        "02-firelink-shield"
+      ]
+    },
+    {
+      "id": "weapons-llewellyn-shield",
+      "name": "Llewellyn Shield",
+      "group": "Weapons",
+      "steps": [
+        "14-catacombs-shield"
+      ]
+    },
+    {
+      "id": "weapons-golden-falcon-shield",
+      "name": "Golden Falcon Shield",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-falcon"
+      ]
+    },
+    {
+      "id": "weapons-sacred-bloom-shield",
+      "name": "Sacred Bloom Shield",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-bloom"
+      ]
+    },
+    {
+      "id": "weapons-dragonhead-shield",
+      "name": "Dragonhead Shield",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-dragonhead"
+      ]
+    },
+    {
+      "id": "weapons-lothric-knight-shield",
+      "name": "Lothric Knight Shield",
+      "group": "Weapons",
+      "steps": [
+        "41-dancer-mimic"
+      ]
+    },
+    {
+      "id": "weapons-black-knight-shield",
+      "name": "Black Knight Shield",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-giants"
+      ]
+    },
+    {
+      "id": "weapons-lorians-shield",
+      "name": "Lorian's Shield",
+      "group": "Weapons",
+      "steps": [
+        "50-princes-shield"
+      ]
+    },
+    {
+      "id": "weapons-silver-knight-shield",
+      "name": "Silver Knight Shield",
+      "group": "Weapons",
+      "steps": [
+        "31-irithyll-3-sword"
+      ]
+    },
+    {
+      "id": "weapons-sunlight-shield",
+      "name": "Sunlight Shield",
+      "group": "Weapons",
+      "steps": [
+        "44-castle-2-shield"
+      ]
+    },
+    {
+      "id": "weapons-crest-shield",
+      "name": "Crest Shield",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-crest"
+      ]
+    },
+    {
+      "id": "weapons-dragon-crest-shield",
+      "name": "Dragon Crest Shield",
+      "group": "Weapons",
+      "steps": [
+        "28-lake-3-crest"
+      ]
+    },
+    {
+      "id": "weapons-grass-crest-shield",
+      "name": "Grass Crest Shield",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-grass"
+      ]
+    },
+    {
+      "id": "weapons-sunset-shield",
+      "name": "Sunset Shield",
+      "group": "Weapons",
+      "steps": [
+        "50-princes-grave"
+      ]
+    },
+    {
+      "id": "weapons-golden-wing-crest-shield",
+      "name": "Golden Wing Crest Shield",
+      "group": "Weapons",
+      "steps": [
+        "49-archives-2-hunters"
+      ]
+    },
+    {
+      "id": "weapons-blue-wooden-shield",
+      "name": "Blue Wooden Shield",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-graves"
+      ]
+    },
+    {
+      "id": "weapons-silver-eagle-kite-shield",
+      "name": "Silver Eagle Kite Shield",
+      "group": "Weapons",
+      "steps": [
+        "03-high-wall-1-kite"
+      ]
+    },
+    {
+      "id": "weapons-stone-parma",
+      "name": "Stone Parma",
+      "group": "Weapons",
+      "steps": [
+        "21-farron-2-parma"
+      ]
+    },
+    {
+      "id": "weapons-spirit-tree-crest-shield",
+      "name": "Spirit Tree Crest Shield",
+      "group": "Weapons",
+      "steps": [
+        "44-castle-2-twins"
+      ]
+    },
+    {
+      "id": "weapons-shield-of-want",
+      "name": "Shield of Want",
+      "group": "Weapons",
+      "steps": [
+        "26-lake-1-want"
+      ]
+    },
+    {
+      "id": "weapons-wargod-wooden-shield",
+      "name": "Wargod Wooden Shield",
+      "group": "Weapons",
+      "steps": [
+        "06-settlement-1-blind-room"
+      ]
+    },
+    {
+      "id": "weapons-dragonhead-greatshield",
+      "name": "Dragonhead Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "61-ringed-2-greatshield"
+      ]
+    },
+    {
+      "id": "weapons-shield-of-alacrity",
+      "name": "Shield of Alacrity",
+      "group": "Weapons",
+      "steps": [
+        "20-farron-1-alacrity"
+      ]
+    },
+    {
+      "id": "weapons-paladins-aegis",
+      "name": "Paladin's Aegis",
+      "group": "Weapons",
+      "steps": [
+        "42-garden-tome"
+      ]
+    },
+    {
+      "id": "weapons-dragonslayer-greatshield",
+      "name": "Dragonslayer Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "67-statues-2-armour"
+      ]
+    },
+    {
+      "id": "weapons-moaning-shield",
+      "name": "Moaning Shield",
+      "group": "Weapons",
+      "steps": [
+        "07-settlement-2-eygon-duel"
+      ]
+    },
+    {
+      "id": "weapons-yhorms-greatshield",
+      "name": "Yhorm's Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "67-statues-2-yhorm-1"
+      ]
+    },
+    {
+      "id": "weapons-black-iron-greatshield",
+      "name": "Black Iron Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "27-lake-2-tsorig"
+      ]
+    },
+    {
+      "id": "weapons-wolf-knights-greatshield",
+      "name": "Wolf Knight's Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "22-farron-3-wolf-altar"
+      ]
+    },
+    {
+      "id": "weapons-twin-dragon-greatshield",
+      "name": "Twin Dragon Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "10-road-pick"
+      ]
+    },
+    {
+      "id": "weapons-greatshield-of-glory",
+      "name": "Greatshield of Glory",
+      "group": "Weapons",
+      "steps": [
+        "36-labyrinth-glory"
+      ]
+    },
+    {
+      "id": "weapons-curse-ward-greatshield",
+      "name": "Curse Ward Greatshield",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-tower"
+      ]
+    },
+    {
+      "id": "weapons-bonewheel-shield",
+      "name": "Bonewheel Shield",
+      "group": "Weapons",
+      "steps": [
+        "85-r2-farm-3-dead"
+      ]
+    },
+    {
+      "id": "weapons-follower-torch",
+      "name": "Follower Torch",
+      "group": "Weapons",
+      "steps": [
+        "55-ariandel-2-torch"
+      ]
+    },
+    {
+      "id": "weapons-corrupted-talisman",
+      "name": "Corrupted Talisman",
+      "group": "Weapons",
+      "steps": [
+        "11-woods-arch"
+      ]
+    },
+    {
+      "id": "weapons-temple-knights-crossbow",
+      "name": "Temple Knight's Crossbow",
+      "group": "Weapons",
+      "steps": [
+        "18-cathedral-2-evangelist"
+      ]
+    },
+    {
+      "id": "weapons-dark-flame",
+      "name": "Dark Flame",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-tools"
+      ]
+    },
+    {
+      "id": "weapons-soldiers-crossbow",
+      "name": "Soldier's Crossbow",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-tools"
+      ]
+    },
+    {
+      "id": "weapons-doused-flame",
+      "name": "Doused Flame",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-tools"
+      ]
+    },
+    {
+      "id": "weapons-pilgrim-staff",
+      "name": "Pilgrim Staff",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-tools"
+      ]
+    },
+    {
+      "id": "weapons-corrupted-priests-chime",
+      "name": "Corrupted Priest's Chime",
+      "group": "Weapons",
+      "steps": [
+        "24-shrine-2-tools"
+      ]
+    },
+    {
+      "id": "weapons-eagle-of-light",
+      "name": "Eagle of Light",
+      "group": "Weapons",
+      "steps": [
+        "43-castle-1-barracks"
+      ]
+    },
+    {
+      "id": "weapons-lothric-knight-ultra-greatsword",
+      "name": "Lothric Knight Ultra Greatsword",
+      "group": "Weapons",
+      "steps": [
+        "44-castle-2-gate"
+      ]
+    },
+    {
+      "id": "covenant-badges-darkmoon-faithful",
+      "name": "Darkmoon Faithful",
+      "group": "Covenant badges",
+      "steps": [
+        "30-irithyll-2-covenant"
+      ]
+    },
+    {
+      "id": "covenant-badges-watchdogs-of-farron",
+      "name": "Watchdogs of Farron",
+      "group": "Covenant badges",
+      "steps": [
+        "22-farron-3-watchdogs"
+      ]
+    },
+    {
+      "id": "covenant-badges-aldrich-faithful",
+      "name": "Aldrich Faithful",
+      "group": "Covenant badges",
+      "steps": [
+        "17-cathedral-1-light"
+      ]
+    },
+    {
+      "id": "covenant-badges-warrior-of-sunlight",
+      "name": "Warrior of Sunlight",
+      "group": "Covenant badges",
+      "steps": [
+        "22-farron-3-sunlight"
+      ]
+    },
+    {
+      "id": "covenant-badges-mound-makers",
+      "name": "Mound-makers",
+      "group": "Covenant badges",
+      "steps": [
+        "22-farron-3-mound"
+      ]
+    },
+    {
+      "id": "covenant-badges-assassins-brotherhood",
+      "name": "Assassin's Brotherhood",
+      "group": "Covenant badges",
+      "steps": [
+        "07-settlement-2-dead-drop"
+      ]
+    },
+    {
+      "id": "covenant-badges-followers-of-flame",
+      "name": "Followers of Flame",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-rosarias-fingers",
+      "name": "Rosaria's Fingers",
+      "group": "Covenant badges",
+      "steps": [
+        "19-deacons-join"
+      ]
+    },
+    {
+      "id": "covenant-badges-spears-of-the-church",
+      "name": "Spears of the Church",
+      "group": "Covenant badges",
+      "steps": [
+        "20-farron-1-spears"
+      ]
+    },
+    {
+      "id": "covenant-badges-students-of-the-dragon",
+      "name": "Students of the Dragon",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-children-of-velka",
+      "name": "Children of Velka",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-way-of-white",
+      "name": "Way of White",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-way-of-blue",
+      "name": "Way of Blue",
+      "group": "Covenant badges",
+      "steps": [
+        "04-high-wall-2-emma"
+      ]
+    },
+    {
+      "id": "covenant-badges-forossan-sages",
+      "name": "Forossan Sages",
+      "group": "Covenant badges",
+      "steps": [
+        "07-settlement-2-giant"
+      ]
+    },
+    {
+      "id": "covenant-badges-forlorn-dissenters",
+      "name": "Forlorn Dissenters",
+      "group": "Covenant badges",
+      "steps": [
+        "54-ariandel-1-badge"
+      ]
+    },
+    {
+      "id": "covenant-badges-izalith-disciples",
+      "name": "Izalith Disciples",
+      "group": "Covenant badges",
+      "steps": [
+        "28-lake-3-disciples"
+      ]
+    },
+    {
+      "id": "covenant-badges-lloyds-devout",
+      "name": "Lloyd's Devout",
+      "group": "Covenant badges",
+      "steps": [
+        "17-cathedral-1-devout"
+      ]
+    },
+    {
+      "id": "covenant-badges-unkindled-warriors",
+      "name": "Unkindled Warriors",
+      "group": "Covenant badges",
+      "steps": [
+        "25-patches-badge"
+      ]
+    },
+    {
+      "id": "covenant-badges-stray-wanderers",
+      "name": "Stray Wanderers",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-forossan-survivors",
+      "name": "Forossan Survivors",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-apprentice-alchemist",
+      "name": "Apprentice Alchemist",
+      "group": "Covenant badges",
+      "steps": [
+        "03-high-wall-1-alchemist"
+      ]
+    },
+    {
+      "id": "covenant-badges-journeyman-alchemist",
+      "name": "Journeyman Alchemist",
+      "group": "Covenant badges",
+      "steps": [
+        "35-capital-alchemist"
+      ]
+    },
+    {
+      "id": "covenant-badges-master-alchemist",
+      "name": "Master Alchemist",
+      "group": "Covenant badges",
+      "steps": [
+        "48-archives-1-badge"
+      ]
+    },
+    {
+      "id": "covenant-badges-oolacile-survivors",
+      "name": "Oolacile Survivors",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-the-conclave",
+      "name": "The Conclave",
+      "group": "Covenant badges",
+      "steps": [
+        "08-settlement-3-cage"
+      ]
+    },
+    {
+      "id": "covenant-badges-minions-of-the-gravelord",
+      "name": "Minions of the Gravelord",
+      "group": "Covenant badges",
+      "steps": [
+        "14-catacombs-covenant"
+      ]
+    },
+    {
+      "id": "covenant-badges-seekers-of-sunlight",
+      "name": "Seekers of Sunlight",
+      "group": "Covenant badges",
+      "steps": [
+        "02-firelink-badges"
+      ]
+    },
+    {
+      "id": "covenant-badges-clan-of-giants",
+      "name": "Clan of Giants",
+      "group": "Covenant badges",
+      "steps": [
+        "10-road-clan"
+      ]
+    },
+    {
+      "id": "rings-life-ring",
+      "name": "Life Ring",
+      "group": "Rings",
+      "steps": [
+        "65-shrine-5-handmaid"
+      ]
+    },
+    {
+      "id": "rings-life-ring-plus-1",
+      "name": "Life Ring+1",
+      "group": "Rings",
+      "steps": [
+        "72-r2-start-ring"
+      ]
+    },
+    {
+      "id": "rings-chloranthy-ring",
+      "name": "Chloranthy Ring",
+      "group": "Rings",
+      "steps": [
+        "11-woods-flooded"
+      ]
+    },
+    {
+      "id": "rings-chloranthy-ring-plus-3",
+      "name": "Chloranthy Ring+3",
+      "group": "Rings",
+      "steps": [
+        "62-midir-chloranthy"
+      ]
+    },
+    {
+      "id": "rings-havels-ring",
+      "name": "Havel's Ring",
+      "group": "Rings",
+      "steps": [
+        "44-castle-2-trade"
+      ]
+    },
+    {
+      "id": "rings-ring-of-favor",
+      "name": "Ring of Favor",
+      "group": "Rings",
+      "steps": [
+        "06-settlement-1-blind-room"
+      ]
+    },
+    {
+      "id": "rings-ring-of-steel-protection",
+      "name": "Ring of Steel Protection",
+      "group": "Rings",
+      "steps": [
+        "46-archdragon-1-steel"
+      ]
+    },
+    {
+      "id": "rings-ring-of-steel-protection-plus-1",
+      "name": "Ring of Steel Protection+1",
+      "group": "Rings",
+      "steps": [
+        "81-r2-castle-ring"
+      ]
+    },
+    {
+      "id": "rings-flame-stoneplate-ring",
+      "name": "Flame Stoneplate Ring",
+      "group": "Rings",
+      "steps": [
+        "07-settlement-2-stoneplate"
+      ]
+    },
+    {
+      "id": "rings-flame-stoneplate-ring-plus-1",
+      "name": "Flame Stoneplate Ring+1",
+      "group": "Rings",
+      "excluded": "Its chest was never placed in this version, and nobody sells or drops it."
+    },
+    {
+      "id": "rings-thunder-stoneplate-ring",
+      "name": "Thunder Stoneplate Ring",
+      "group": "Rings",
+      "steps": [
+        "46-archdragon-1-thunder"
+      ]
+    },
+    {
+      "id": "rings-magic-stoneplate-ring",
+      "name": "Magic Stoneplate Ring",
+      "group": "Rings",
+      "steps": [
+        "11-woods-tricky"
+      ]
+    },
+    {
+      "id": "rings-dark-stoneplate-ring",
+      "name": "Dark Stoneplate Ring",
+      "group": "Rings",
+      "steps": [
+        "32-irithyll-4-stoneplate"
+      ]
+    },
+    {
+      "id": "rings-speckled-stoneplate-ring",
+      "name": "Speckled Stoneplate Ring",
+      "group": "Rings",
+      "steps": [
+        "26-lake-1-speckled"
+      ]
+    },
+    {
+      "id": "rings-bloodbite-ring",
+      "name": "Bloodbite Ring",
+      "group": "Rings",
+      "steps": [
+        "07-settlement-2-rat"
+      ]
+    },
+    {
+      "id": "rings-poisonbite-ring",
+      "name": "Poisonbite Ring",
+      "group": "Rings",
+      "steps": [
+        "22-farron-3-poisonbite"
+      ]
+    },
+    {
+      "id": "rings-toxicbite-ring",
+      "name": "Toxicbite Ring",
+      "group": "Rings",
+      "steps": [
+        "35-capital-toxicbite"
+      ]
+    },
+    {
+      "id": "rings-cursebite-ring",
+      "name": "Cursebite Ring",
+      "group": "Rings",
+      "steps": [
+        "35-capital-loft"
+      ]
+    },
+    {
+      "id": "rings-fleshbite-ring",
+      "name": "Fleshbite Ring",
+      "group": "Rings",
+      "steps": [
+        "48-archives-1-badge"
+      ]
+    },
+    {
+      "id": "rings-wood-grain-ring",
+      "name": "Wood Grain Ring",
+      "group": "Rings",
+      "steps": [
+        "32-irithyll-4-wood-grain"
+      ]
+    },
+    {
+      "id": "rings-scholar-ring",
+      "name": "Scholar Ring",
+      "group": "Rings",
+      "steps": [
+        "48-archives-1-scholar"
+      ]
+    },
+    {
+      "id": "rings-priestess-ring",
+      "name": "Priestess Ring",
+      "group": "Rings",
+      "steps": [
+        "65-shrine-5-priestess"
+      ]
+    },
+    {
+      "id": "rings-red-tearstone-ring",
+      "name": "Red Tearstone Ring",
+      "group": "Rings",
+      "steps": [
+        "44-castle-2-tearstone"
+      ]
+    },
+    {
+      "id": "rings-blue-tearstone-ring",
+      "name": "Blue Tearstone Ring",
+      "group": "Rings",
+      "steps": [
+        "71-ending-1-tearstone"
+      ]
+    },
+    {
+      "id": "rings-wolf-ring",
+      "name": "Wolf Ring",
+      "group": "Rings",
+      "steps": [
+        "22-farron-3-wolf-altar"
+      ]
+    },
+    {
+      "id": "rings-leo-ring",
+      "name": "Leo Ring",
+      "group": "Rings",
+      "steps": [
+        "31-irithyll-3-leo"
+      ]
+    },
+    {
+      "id": "rings-ring-of-sacrifice",
+      "name": "Ring of Sacrifice",
+      "group": "Rings",
+      "steps": [
+        "42-garden-shard"
+      ]
+    },
+    {
+      "id": "rings-young-dragon-ring",
+      "name": "Young Dragon Ring",
+      "group": "Rings",
+      "steps": [
+        "11-woods-dragon"
+      ]
+    },
+    {
+      "id": "rings-great-swamp-ring",
+      "name": "Great Swamp Ring",
+      "group": "Rings",
+      "steps": [
+        "22-farron-3-crab"
+      ]
+    },
+    {
+      "id": "rings-mornes-ring",
+      "name": "Morne's Ring",
+      "group": "Rings",
+      "steps": [
+        "10-road-brigand"
+      ]
+    },
+    {
+      "id": "rings-lingering-dragoncrest-ring",
+      "name": "Lingering Dragoncrest Ring",
+      "group": "Rings",
+      "steps": [
+        "07-settlement-2-giant"
+      ]
+    },
+    {
+      "id": "rings-sage-ring",
+      "name": "Sage Ring",
+      "group": "Rings",
+      "steps": [
+        "06-settlement-1-blood-orb"
+      ]
+    },
+    {
+      "id": "rings-slumbering-dragoncrest-ring",
+      "name": "Slumbering Dragoncrest Ring",
+      "group": "Rings",
+      "steps": [
+        "42-garden-orbeck"
+      ]
+    },
+    {
+      "id": "rings-dusk-crown-ring",
+      "name": "Dusk Crown Ring",
+      "group": "Rings",
+      "steps": [
+        "36-labyrinth-immortal"
+      ]
+    },
+    {
+      "id": "rings-saints-ring",
+      "name": "Saint's Ring",
+      "group": "Rings",
+      "steps": [
+        "09-shrine-1-ring"
+      ]
+    },
+    {
+      "id": "rings-deep-ring",
+      "name": "Deep Ring",
+      "group": "Rings",
+      "steps": [
+        "19-deacons-deepring"
+      ]
+    },
+    {
+      "id": "rings-darkmoon-ring",
+      "name": "Darkmoon Ring",
+      "group": "Rings",
+      "steps": [
+        "30-irithyll-2-darkmoon-ring"
+      ]
+    },
+    {
+      "id": "rings-bellowing-dragoncrest-ring",
+      "name": "Bellowing Dragoncrest Ring",
+      "group": "Rings",
+      "steps": [
+        "33-dungeon-1-window"
+      ]
+    },
+    {
+      "id": "rings-witchs-ring",
+      "name": "Witch's Ring",
+      "group": "Rings",
+      "steps": [
+        "26-lake-1-witch"
+      ]
+    },
+    {
+      "id": "rings-ring-of-the-suns-first-born",
+      "name": "Ring of the Sun's First Born",
+      "group": "Rings",
+      "steps": [
+        "52-moonlight-sun-ring"
+      ]
+    },
+    {
+      "id": "rings-hawk-ring",
+      "name": "Hawk Ring",
+      "group": "Rings",
+      "steps": [
+        "08-settlement-3-hawk"
+      ]
+    },
+    {
+      "id": "rings-hornet-ring",
+      "name": "Hornet Ring",
+      "group": "Rings",
+      "steps": [
+        "46-archdragon-1-hornet"
+      ]
+    },
+    {
+      "id": "rings-covetous-gold-serpent-ring",
+      "name": "Covetous Gold Serpent Ring",
+      "group": "Rings",
+      "steps": [
+        "35-capital-loft"
+      ]
+    },
+    {
+      "id": "rings-covetous-silver-serpent-ring",
+      "name": "Covetous Silver Serpent Ring",
+      "group": "Rings",
+      "steps": [
+        "25-patches-serpent"
+      ]
+    },
+    {
+      "id": "rings-sun-princess-ring",
+      "name": "Sun Princess Ring",
+      "group": "Rings",
+      "steps": [
+        "39-aldrich-ring"
+      ]
+    },
+    {
+      "id": "rings-silvercat-ring",
+      "name": "Silvercat Ring",
+      "group": "Rings",
+      "steps": [
+        "10-road-silvercat"
+      ]
+    },
+    {
+      "id": "rings-stone-clutch-ring",
+      "name": "Stone Clutch Ring",
+      "group": "Rings",
+      "steps": [
+        "35-capital-clutch"
+      ]
+    },
+    {
+      "id": "rings-untrue-white-ring",
+      "name": "Untrue White Ring",
+      "group": "Rings",
+      "steps": [
+        "13-yoel-rings"
+      ]
+    },
+    {
+      "id": "rings-carthus-milkring",
+      "name": "Carthus Milkring",
+      "group": "Rings",
+      "steps": [
+        "14-catacombs-milkring"
+      ]
+    },
+    {
+      "id": "rings-knights-ring",
+      "name": "Knight's Ring",
+      "group": "Rings",
+      "steps": [
+        "43-castle-1-barracks"
+      ]
+    },
+    {
+      "id": "rings-hunters-ring",
+      "name": "Hunter's Ring",
+      "group": "Rings",
+      "steps": [
+        "07-settlement-2-birch"
+      ]
+    },
+    {
+      "id": "rings-knight-slayers-ring",
+      "name": "Knight Slayer's Ring",
+      "group": "Rings",
+      "steps": [
+        "27-lake-2-tsorig"
+      ]
+    },
+    {
+      "id": "rings-magic-clutch-ring",
+      "name": "Magic Clutch Ring",
+      "group": "Rings",
+      "steps": [
+        "30-irithyll-2-clutch-ring"
+      ]
+    },
+    {
+      "id": "rings-lightning-clutch-ring",
+      "name": "Lightning Clutch Ring",
+      "group": "Rings",
+      "steps": [
+        "35-capital-roof"
+      ]
+    },
+    {
+      "id": "rings-fire-clutch-ring",
+      "name": "Fire Clutch Ring",
+      "group": "Rings",
+      "steps": [
+        "28-lake-3-clutch"
+      ]
+    },
+    {
+      "id": "rings-dark-clutch-ring",
+      "name": "Dark Clutch Ring",
+      "group": "Rings",
+      "steps": [
+        "33-dungeon-1-two-chests"
+      ]
+    },
+    {
+      "id": "rings-flynns-ring",
+      "name": "Flynn's Ring",
+      "group": "Rings",
+      "steps": [
+        "08-settlement-3-flynn"
+      ]
+    },
+    {
+      "id": "rings-laggards-ring",
+      "name": "Laggard's Ring",
+      "group": "Rings",
+      "steps": [
+        "04-high-wall-2-tower"
+      ]
+    },
+    {
+      "id": "rings-prisoners-chain",
+      "name": "Prisoner's Chain",
+      "group": "Rings",
+      "steps": [
+        "67-statues-2-king"
+      ]
+    },
+    {
+      "id": "rings-untrue-dark-ring",
+      "name": "Untrue Dark Ring",
+      "group": "Rings",
+      "steps": [
+        "13-yoel-rings"
+      ]
+    },
+    {
+      "id": "rings-obscuring-ring",
+      "name": "Obscuring Ring",
+      "group": "Rings",
+      "steps": [
+        "42-garden-rings"
+      ]
+    },
+    {
+      "id": "rings-ring-of-the-evil-eye",
+      "name": "Ring of the Evil Eye",
+      "group": "Rings",
+      "steps": [
+        "34-dungeon-2-evil-eye"
+      ]
+    },
+    {
+      "id": "rings-calamity-ring",
+      "name": "Calamity Ring",
+      "group": "Rings",
+      "steps": [
+        "42-garden-rings"
+      ]
+    },
+    {
+      "id": "rings-farron-ring",
+      "name": "Farron Ring",
+      "group": "Rings",
+      "steps": [
+        "23-watchers-hawkwood"
+      ]
+    },
+    {
+      "id": "rings-aldrichs-ruby",
+      "name": "Aldrich's Ruby",
+      "group": "Rings",
+      "steps": [
+        "38-anor-londo-ruby"
+      ]
+    },
+    {
+      "id": "rings-aldrichs-sapphire",
+      "name": "Aldrich's Sapphire",
+      "group": "Rings",
+      "steps": [
+        "17-cathedral-1-chapel"
+      ]
+    },
+    {
+      "id": "rings-lloyds-sword-ring",
+      "name": "Lloyd's Sword Ring",
+      "group": "Rings",
+      "steps": [
+        "17-cathedral-1-ring"
+      ]
+    },
+    {
+      "id": "rings-lloyds-shield-ring",
+      "name": "Lloyd's Shield Ring",
+      "group": "Rings",
+      "steps": [
+        "65-shrine-5-handmaid"
+      ]
+    },
+    {
+      "id": "rings-estus-ring",
+      "name": "Estus Ring",
+      "group": "Rings",
+      "steps": [
+        "06-settlement-1-estus-ring"
+      ]
+    },
+    {
+      "id": "rings-ashen-estus-ring",
+      "name": "Ashen Estus Ring",
+      "group": "Rings",
+      "steps": [
+        "20-farron-1-ashen-ring"
+      ]
+    },
+    {
+      "id": "rings-horsehoof-ring",
+      "name": "Horsehoof Ring",
+      "group": "Rings",
+      "steps": [
+        "25-patches-horsehoof"
+      ]
+    },
+    {
+      "id": "rings-carthus-bloodring",
+      "name": "Carthus Bloodring",
+      "group": "Rings",
+      "steps": [
+        "14-catacombs-bloodring"
+      ]
+    },
+    {
+      "id": "rings-reversal-ring",
+      "name": "Reversal Ring",
+      "group": "Rings",
+      "steps": [
+        "32-irithyll-4-reversal"
+      ]
+    },
+    {
+      "id": "rings-pontiffs-right-eye",
+      "name": "Pontiff's Right Eye",
+      "group": "Rings",
+      "steps": [
+        "66-statues-1-held"
+      ]
+    },
+    {
+      "id": "rings-pontiffs-left-eye",
+      "name": "Pontiff's Left Eye",
+      "group": "Rings",
+      "steps": [
+        "66-statues-1-held"
+      ]
+    },
+    {
+      "id": "rings-dragonscale-ring",
+      "name": "Dragonscale Ring",
+      "group": "Rings",
+      "steps": [
+        "51-shrine-4-dragonscale"
+      ]
+    },
+    {
+      "id": "rings-chillbite-ring",
+      "name": "Chillbite Ring",
+      "group": "Rings",
+      "steps": [
+        "57-friede-ring"
+      ]
+    },
+    {
+      "id": "rings-ring-of-manus",
+      "name": "Ring of Manus",
+      "group": "Rings",
+      "steps": [
+        "30-irithyll-2-manus-ring"
+      ]
+    },
+    {
+      "id": "rings-shell-of-anse-syen",
+      "name": "Shell of Anse Syen",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-grazzt",
+      "name": "Shell of Graz'zt",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-orcus",
+      "name": "Shell of Orcus",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-gamosh-ra",
+      "name": "Shell of Gamosh-Ra",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-zuggtmoy",
+      "name": "Shell of Zuggtmoy",
+      "group": "Rings",
+      "steps": [
+        "51-shrine-4-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-polarri",
+      "name": "Shell of Polarri",
+      "group": "Rings",
+      "steps": [
+        "51-shrine-4-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-asmodeus",
+      "name": "Shell of Asmodeus",
+      "group": "Rings",
+      "steps": [
+        "51-shrine-4-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-focalor",
+      "name": "Shell of Focalor",
+      "group": "Rings",
+      "steps": [
+        "51-shrine-4-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-cathbad",
+      "name": "Shell of Cathbad",
+      "group": "Rings",
+      "steps": [
+        "65-shrine-5-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-radnoj",
+      "name": "Shell of Rad'Noj",
+      "group": "Rings",
+      "steps": [
+        "65-shrine-5-shells"
+      ]
+    },
+    {
+      "id": "rings-ring-of-valor",
+      "name": "Ring of Valor",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-altar-giants"
+      ]
+    },
+    {
+      "id": "rings-redeye-ring",
+      "name": "Redeye Ring",
+      "group": "Rings",
+      "steps": [
+        "21-farron-2-redeye"
+      ]
+    },
+    {
+      "id": "rings-dark-wood-grain-ring",
+      "name": "Dark Wood Grain Ring",
+      "group": "Rings",
+      "steps": [
+        "21-farron-2-wood-grain"
+      ]
+    },
+    {
+      "id": "rings-ring-of-the-lost",
+      "name": "Ring of the Lost",
+      "group": "Rings",
+      "steps": [
+        "30-irithyll-2-lost-ring"
+      ]
+    },
+    {
+      "id": "rings-band-of-quickening",
+      "name": "Band of Quickening",
+      "group": "Rings",
+      "steps": [
+        "46-archdragon-1-yard"
+      ]
+    },
+    {
+      "id": "rings-shell-of-sabnock",
+      "name": "Shell of Sabnock",
+      "group": "Rings",
+      "steps": [
+        "65-shrine-5-shells"
+      ]
+    },
+    {
+      "id": "rings-shell-of-abaddon",
+      "name": "Shell of Abaddon",
+      "group": "Rings",
+      "steps": [
+        "77-r2-farron-abaddon"
+      ]
+    },
+    {
+      "id": "rings-shell-of-malphas",
+      "name": "Shell of Malphas",
+      "group": "Rings",
+      "steps": [
+        "77-r2-farron-malphas"
+      ]
+    },
+    {
+      "id": "rings-shell-of-vepar",
+      "name": "Shell of Vepar",
+      "group": "Rings",
+      "steps": [
+        "77-r2-farron-vepar"
+      ]
+    },
+    {
+      "id": "rings-ring-of-devotion",
+      "name": "Ring of Devotion",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-altar-lloyd"
+      ]
+    },
+    {
+      "id": "rings-infiltrators-signet",
+      "name": "Infiltrator's Signet",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-altar-darkmoon"
+      ]
+    },
+    {
+      "id": "rings-assassins-insignia",
+      "name": "Assassin’s Insignia",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-altar-assassins"
+      ]
+    },
+    {
+      "id": "rings-loop-of-the-leech",
+      "name": "Loop of the Leech",
+      "group": "Rings",
+      "steps": [
+        "40-shrine-3-altar-rosaria"
+      ]
+    },
+    {
+      "id": "rings-telekinetic-band",
+      "name": "Telekinetic Band",
+      "group": "Rings",
+      "steps": [
+        "22-farron-3-band"
+      ]
+    },
+    {
+      "id": "rings-charred-band",
+      "name": "Charred Band",
+      "group": "Rings",
+      "steps": [
+        "06-settlement-1-roof"
+      ]
+    },
+    {
+      "id": "rings-nether-ring",
+      "name": "Nether Ring",
+      "group": "Rings",
+      "steps": [
+        "15-wolnir-nether"
+      ]
+    },
+    {
+      "id": "rings-static-ring",
+      "name": "Static Ring",
+      "group": "Rings",
+      "steps": [
+        "22-farron-3-static"
+      ]
+    },
+    {
+      "id": "rings-crystalline-loop",
+      "name": "Crystalline Loop",
+      "group": "Rings",
+      "steps": [
+        "21-farron-2-loop"
+      ]
+    },
+    {
+      "id": "rings-ring-of-manipulation",
+      "name": "Ring of Manipulation",
+      "group": "Rings",
+      "steps": [
+        "41-dancer-glaive"
+      ]
+    },
+    {
+      "id": "rings-battlemage-band",
+      "name": "Battlemage Band",
+      "group": "Rings",
+      "steps": [
+        "44-castle-2-altar"
+      ]
+    },
+    {
+      "id": "spells-farron-dart",
+      "name": "Farron Dart",
+      "group": "Spells",
+      "steps": [
+        "02-firelink-spells"
+      ]
+    },
+    {
+      "id": "spells-soul-arrow",
+      "name": "Soul Arrow",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-heavy-soul-arrow",
+      "name": "Heavy Soul Arrow",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-orbeck"
+      ]
+    },
+    {
+      "id": "spells-homing-soulmass",
+      "name": "Homing Soulmass",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-homing-crystal-soulmass",
+      "name": "Homing Crystal Soulmass",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-soul-spear",
+      "name": "Soul Spear",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-crystal-soul-spear",
+      "name": "Crystal Soul Spear",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-deep-soul",
+      "name": "Deep Soul",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-great-deep-soul",
+      "name": "Great Deep Soul",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-karla"
+      ]
+    },
+    {
+      "id": "spells-magic-weapon",
+      "name": "Magic Weapon",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-great-magic-weapon",
+      "name": "Great Magic Weapon",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-orbeck"
+      ]
+    },
+    {
+      "id": "spells-crystal-magic-weapon",
+      "name": "Crystal Magic Weapon",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-frozen-weapon",
+      "name": "Frozen Weapon",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-magic-shield",
+      "name": "Magic Shield",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-orbeck"
+      ]
+    },
+    {
+      "id": "spells-great-magic-shield",
+      "name": "Great Magic Shield",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-hidden-body",
+      "name": "Hidden Body",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-halflight"
+      ]
+    },
+    {
+      "id": "spells-cast-light",
+      "name": "Cast Light",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-repair",
+      "name": "Repair",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-halflight"
+      ]
+    },
+    {
+      "id": "spells-spook",
+      "name": "Spook",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-chameleon",
+      "name": "Chameleon",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-halflight"
+      ]
+    },
+    {
+      "id": "spells-aural-decoy",
+      "name": "Aural Decoy",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-white-dragon-breath",
+      "name": "White Dragon Breath",
+      "group": "Spells",
+      "steps": [
+        "17-cathedral-1-breath"
+      ]
+    },
+    {
+      "id": "spells-farron-hail",
+      "name": "Farron Hail",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-orbeck"
+      ]
+    },
+    {
+      "id": "spells-crystal-hail",
+      "name": "Crystal Hail",
+      "group": "Spells",
+      "steps": [
+        "12-sage-trade"
+      ]
+    },
+    {
+      "id": "spells-soul-greatsword",
+      "name": "Soul Greatsword",
+      "group": "Spells",
+      "steps": [
+        "20-farron-1-hut"
+      ]
+    },
+    {
+      "id": "spells-farron-flashsword",
+      "name": "Farron Flashsword",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-orbeck"
+      ]
+    },
+    {
+      "id": "spells-old-moonlight",
+      "name": "Old Moonlight",
+      "group": "Spells",
+      "steps": [
+        "67-statues-2-midir"
+      ]
+    },
+    {
+      "id": "spells-affinity",
+      "name": "Affinity",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-great-soul-dregs",
+      "name": "Great Soul Dregs",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-dark-edge",
+      "name": "Dark Edge",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-soul-stream",
+      "name": "Soul Stream",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-twisted-sphere-of-light",
+      "name": "Twisted Sphere of Light",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-halflight"
+      ]
+    },
+    {
+      "id": "spells-pestilent-mist",
+      "name": "Pestilent Mist",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-soul-blade",
+      "name": "Soul Blade",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-dreg-dart",
+      "name": "Dreg Dart",
+      "group": "Spells",
+      "steps": [
+        "02-firelink-spells"
+      ]
+    },
+    {
+      "id": "spells-dreg-swarm",
+      "name": "Dreg Swarm",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-dreg-bolt",
+      "name": "Dreg Bolt",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-gust",
+      "name": "Gust",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-air-blade",
+      "name": "Air Blade",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-vortex",
+      "name": "Vortex",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-faraams-fury",
+      "name": "Faraam's Fury",
+      "group": "Spells",
+      "steps": [
+        "47-archdragon-2-trade"
+      ]
+    },
+    {
+      "id": "spells-hurricane",
+      "name": "Hurricane",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-volaris"
+      ]
+    },
+    {
+      "id": "spells-cloud-form",
+      "name": "Cloud Form",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-storm-strike",
+      "name": "Storm Strike",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-volaris"
+      ]
+    },
+    {
+      "id": "spells-repulse",
+      "name": "Repulse",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-volaris"
+      ]
+    },
+    {
+      "id": "spells-cyclone-blast",
+      "name": "Cyclone Blast",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-volaris"
+      ]
+    },
+    {
+      "id": "spells-shadow-form",
+      "name": "Shadow Form",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-karla"
+      ]
+    },
+    {
+      "id": "spells-fire-breath",
+      "name": "Fire Breath",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-watchdog-1"
+      ]
+    },
+    {
+      "id": "spells-dark-affliction",
+      "name": "Dark Affliction",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-curse-of-the-abyss",
+      "name": "Curse of the Abyss",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-soul-instability",
+      "name": "Soul Instability",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-soul-burst",
+      "name": "Soul Burst",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-mind-corruption",
+      "name": "Mind Corruption",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-dreg-burst",
+      "name": "Dreg Burst",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-karla"
+      ]
+    },
+    {
+      "id": "spells-void",
+      "name": "Void",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-storm-of-swords",
+      "name": "Storm of Swords",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-sages"
+      ]
+    },
+    {
+      "id": "spells-counterspell",
+      "name": "Counterspell",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-orbeck"
+      ]
+    },
+    {
+      "id": "spells-asphyxiate",
+      "name": "Asphyxiate",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-volaris"
+      ]
+    },
+    {
+      "id": "spells-lion-knights-gambit",
+      "name": "Lion Knight's Gambit",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-volaris"
+      ]
+    },
+    {
+      "id": "spells-tornado",
+      "name": "Tornado",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-volaris"
+      ]
+    },
+    {
+      "id": "spells-dark-pact",
+      "name": "Dark Pact",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-aldrich"
+      ]
+    },
+    {
+      "id": "spells-forossan-windsword",
+      "name": "Forossan Windsword",
+      "group": "Spells",
+      "steps": [
+        "02-firelink-spells"
+      ]
+    },
+    {
+      "id": "spells-curse-of-mortality",
+      "name": "Curse of Mortality",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-soul-stability",
+      "name": "Soul Stability",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-orbeck"
+      ]
+    },
+    {
+      "id": "spells-flash",
+      "name": "Flash",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-sorcery"
+      ]
+    },
+    {
+      "id": "spells-coruscation",
+      "name": "Coruscation",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-light-beam",
+      "name": "Light Beam",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-final-flash",
+      "name": "Final Flash",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-homing-light-soulmass",
+      "name": "Homing Light Soulmass",
+      "group": "Spells",
+      "steps": [
+        "67-statues-2-euclus"
+      ]
+    },
+    {
+      "id": "spells-ritual-spears",
+      "name": "Ritual Spears",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-enfeeble",
+      "name": "Enfeeble",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-light-channel",
+      "name": "Light Channel",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-light-shell",
+      "name": "Light Shell",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-orbeck"
+      ]
+    },
+    {
+      "id": "spells-lightfall",
+      "name": "Lightfall",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-halflight"
+      ]
+    },
+    {
+      "id": "spells-teleport",
+      "name": "Teleport",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-light-sentry",
+      "name": "Light Sentry",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-spears"
+      ]
+    },
+    {
+      "id": "spells-luminous-blade",
+      "name": "Luminous Blade",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-halflight"
+      ]
+    },
+    {
+      "id": "spells-parallax-weapon",
+      "name": "Parallax Weapon",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-sorcery"
+      ]
+    },
+    {
+      "id": "spells-fireball",
+      "name": "Fireball",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-fire-orb",
+      "name": "Fire Orb",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-cornyx"
+      ]
+    },
+    {
+      "id": "spells-fire-surge",
+      "name": "Fire Surge",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-cornyx"
+      ]
+    },
+    {
+      "id": "spells-black-serpent",
+      "name": "Black Serpent",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-einar"
+      ]
+    },
+    {
+      "id": "spells-great-combustion",
+      "name": "Great Combustion",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-cornyx"
+      ]
+    },
+    {
+      "id": "spells-poison-mist",
+      "name": "Poison Mist",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-toxic-mist",
+      "name": "Toxic Mist",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-morax"
+      ]
+    },
+    {
+      "id": "spells-acid-surge",
+      "name": "Acid Surge",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-iron-flesh",
+      "name": "Iron Flesh",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-morax"
+      ]
+    },
+    {
+      "id": "spells-flash-sweat",
+      "name": "Flash Sweat",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-cornyx"
+      ]
+    },
+    {
+      "id": "spells-carthus-flame-arc",
+      "name": "Carthus Flame Arc",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-rapport",
+      "name": "Rapport",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-power-within",
+      "name": "Power Within",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-great-chaos-fire-orb",
+      "name": "Great Chaos Fire Orb",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-chaos-storm",
+      "name": "Chaos Storm",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-fire-whip",
+      "name": "Fire Whip",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-black-flame",
+      "name": "Black Flame",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-einar"
+      ]
+    },
+    {
+      "id": "spells-profaned-flame",
+      "name": "Profaned Flame",
+      "group": "Spells",
+      "steps": [
+        "34-dungeon-2-profaned-flame"
+      ]
+    },
+    {
+      "id": "spells-chaos-bed-vestiges",
+      "name": "Chaos Bed Vestiges",
+      "group": "Spells",
+      "steps": [
+        "67-statues-2-yhorm-2"
+      ]
+    },
+    {
+      "id": "spells-floating-chaos",
+      "name": "Floating Chaos",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-cornyx"
+      ]
+    },
+    {
+      "id": "spells-warmth",
+      "name": "Warmth",
+      "group": "Spells",
+      "steps": [
+        "28-lake-3-warmth"
+      ]
+    },
+    {
+      "id": "spells-profuse-sweat",
+      "name": "Profuse Sweat",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-black-fire-orb",
+      "name": "Black Fire Orb",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-bursting-fireball",
+      "name": "Bursting Fireball",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-cornyx"
+      ]
+    },
+    {
+      "id": "spells-boulder-heave",
+      "name": "Boulder Heave",
+      "group": "Spells",
+      "steps": [
+        "28-lake-3-trade"
+      ]
+    },
+    {
+      "id": "spells-sacred-flame",
+      "name": "Sacred Flame",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-cornyx"
+      ]
+    },
+    {
+      "id": "spells-carthus-beacon",
+      "name": "Carthus Beacon",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-cornyx"
+      ]
+    },
+    {
+      "id": "spells-seething-chaos",
+      "name": "Seething Chaos",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-cornyx"
+      ]
+    },
+    {
+      "id": "spells-bombardment",
+      "name": "Bombardment",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-morax"
+      ]
+    },
+    {
+      "id": "spells-stone-form",
+      "name": "Stone Form",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-morax"
+      ]
+    },
+    {
+      "id": "spells-flame-dash",
+      "name": "Flame Dash",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-frost-orb",
+      "name": "Frost Orb",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-dark-storm",
+      "name": "Dark Storm",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-single"
+      ]
+    },
+    {
+      "id": "spells-ice-rush",
+      "name": "Ice Rush",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-seething-frost",
+      "name": "Seething Frost",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-frost-form",
+      "name": "Frost Form",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-vordt"
+      ]
+    },
+    {
+      "id": "spells-demon-breath",
+      "name": "Demon Breath",
+      "group": "Spells",
+      "steps": [
+        "59-dreg-2-demon-breath"
+      ]
+    },
+    {
+      "id": "spells-frozen-memory",
+      "name": "Frozen Memory",
+      "group": "Spells",
+      "steps": [
+        "56-ariandel-3-trade"
+      ]
+    },
+    {
+      "id": "spells-boulder-throw",
+      "name": "Boulder Throw",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-morax"
+      ]
+    },
+    {
+      "id": "spells-gravel-spray",
+      "name": "Gravel Spray",
+      "group": "Spells",
+      "steps": [
+        "73-r2-settlement-trade"
+      ]
+    },
+    {
+      "id": "spells-flame-wisps",
+      "name": "Flame Wisps",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-erupting-flames",
+      "name": "Erupting Flames",
+      "group": "Spells",
+      "steps": [
+        "35-capital-floor"
+      ]
+    },
+    {
+      "id": "spells-ice-spear",
+      "name": "Ice Spear",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-earth-missile",
+      "name": "Earth Missile",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-flame-dart",
+      "name": "Flame Dart",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-black-ice-burst",
+      "name": "Black Ice Burst",
+      "group": "Spells",
+      "steps": [
+        "15-wolnir-trade"
+      ]
+    },
+    {
+      "id": "spells-ice-burst",
+      "name": "Ice Burst",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-einar"
+      ]
+    },
+    {
+      "id": "spells-black-flame-arc",
+      "name": "Black Flame Arc",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-einar"
+      ]
+    },
+    {
+      "id": "spells-frostfire-flowers",
+      "name": "Frostfire Flowers",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-mud-throw",
+      "name": "Mud Throw",
+      "group": "Spells",
+      "steps": [
+        "02-firelink-spells"
+      ]
+    },
+    {
+      "id": "spells-great-boulder-throw",
+      "name": "Great Boulder Throw",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-hoar-frost",
+      "name": "Hoar Frost",
+      "group": "Spells",
+      "steps": [
+        "78-r2-irithyll-trade"
+      ]
+    },
+    {
+      "id": "spells-dark-flare",
+      "name": "Dark Flare",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-flame-mortar",
+      "name": "Flame Mortar",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-cornyx"
+      ]
+    },
+    {
+      "id": "spells-poison-orb",
+      "name": "Poison Orb",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-noxious-swarm",
+      "name": "Noxious Swarm",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-morax"
+      ]
+    },
+    {
+      "id": "spells-meteor-shower",
+      "name": "Meteor Shower",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-demon-king"
+      ]
+    },
+    {
+      "id": "spells-priscillas-benediction",
+      "name": "Priscilla's Benediction",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-oblivion",
+      "name": "Oblivion",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-einar"
+      ]
+    },
+    {
+      "id": "spells-aspect-of-the-ancients",
+      "name": "Aspect of the Ancients",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-cornyx"
+      ]
+    },
+    {
+      "id": "spells-earthen-restoration",
+      "name": "Earthen Restoration",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-fire"
+      ]
+    },
+    {
+      "id": "spells-call-hound",
+      "name": "Call Hound",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-olek"
+      ]
+    },
+    {
+      "id": "spells-call-hound-rat",
+      "name": "Call Hound-Rat",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-olek"
+      ]
+    },
+    {
+      "id": "spells-call-giant-rat",
+      "name": "Call Giant Rat",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-olek"
+      ]
+    },
+    {
+      "id": "spells-call-giant-crab",
+      "name": "Call Giant Crab",
+      "group": "Spells",
+      "steps": [
+        "30-irithyll-2-olek"
+      ]
+    },
+    {
+      "id": "spells-call-sewer-centipede",
+      "name": "Call Sewer Centipede",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-call-rock-lizard",
+      "name": "Call Rock Lizard",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-call-ravenous-lizard",
+      "name": "Call Ravenous Lizard",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-conclave"
+      ]
+    },
+    {
+      "id": "spells-call-ghru",
+      "name": "Call Ghru",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-call-elder-ghru",
+      "name": "Call Elder Ghru",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-conclave"
+      ]
+    },
+    {
+      "id": "spells-essence-strike",
+      "name": "Essence Strike",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-olek"
+      ]
+    },
+    {
+      "id": "spells-virulent-strike",
+      "name": "Virulent Strike",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-water-dart",
+      "name": "Water Dart",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-regrowth",
+      "name": "Regrowth",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-carapace",
+      "name": "Carapace",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-verdant-rage",
+      "name": "Verdant Rage",
+      "group": "Spells",
+      "steps": [
+        "30-irithyll-2-olek"
+      ]
+    },
+    {
+      "id": "spells-life-force",
+      "name": "Life Force",
+      "group": "Spells",
+      "steps": [
+        "30-irithyll-2-olek"
+      ]
+    },
+    {
+      "id": "spells-water-orb",
+      "name": "Water Orb",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-water-surge",
+      "name": "Water Surge",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-conclave"
+      ]
+    },
+    {
+      "id": "spells-deluge",
+      "name": "Deluge",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-single"
+      ]
+    },
+    {
+      "id": "spells-living-flame-arc",
+      "name": "Living Flame Arc",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-call-wretch",
+      "name": "Call Wretch",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-nature"
+      ]
+    },
+    {
+      "id": "spells-call-outrider-knight",
+      "name": "Call Outrider Knight",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-dissenters"
+      ]
+    },
+    {
+      "id": "spells-essence-wisps",
+      "name": "Essence Wisps",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-caimar-1"
+      ]
+    },
+    {
+      "id": "spells-essence-storm",
+      "name": "Essence Storm",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-caimar-2"
+      ]
+    },
+    {
+      "id": "spells-waterspout",
+      "name": "Waterspout",
+      "group": "Spells",
+      "steps": [
+        "30-irithyll-2-olek"
+      ]
+    },
+    {
+      "id": "spells-heal-aid",
+      "name": "Heal Aid",
+      "group": "Spells",
+      "steps": [
+        "02-firelink-spells"
+      ]
+    },
+    {
+      "id": "spells-heal",
+      "name": "Heal",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-faith"
+      ]
+    },
+    {
+      "id": "spells-med-heal",
+      "name": "Med Heal",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-miracles"
+      ]
+    },
+    {
+      "id": "spells-great-heal",
+      "name": "Great Heal",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-heals"
+      ]
+    },
+    {
+      "id": "spells-soothing-sunlight",
+      "name": "Soothing Sunlight",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-replenishment",
+      "name": "Replenishment",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-faith"
+      ]
+    },
+    {
+      "id": "spells-bountiful-sunlight",
+      "name": "Bountiful Sunlight",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-bountiful-light",
+      "name": "Bountiful Light",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-heals"
+      ]
+    },
+    {
+      "id": "spells-caressing-tears",
+      "name": "Caressing Tears",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-irina"
+      ]
+    },
+    {
+      "id": "spells-lightning-arrow",
+      "name": "Lightning Arrow",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-miracles"
+      ]
+    },
+    {
+      "id": "spells-great-lightning-arrow",
+      "name": "Great Lightning Arrow",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-sunlight-arrow",
+      "name": "Sunlight Arrow",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-sunlight"
+      ]
+    },
+    {
+      "id": "spells-tears-of-denial",
+      "name": "Tears of Denial",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-heals"
+      ]
+    },
+    {
+      "id": "spells-homeward",
+      "name": "Homeward",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-irina"
+      ]
+    },
+    {
+      "id": "spells-force",
+      "name": "Force",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-faith"
+      ]
+    },
+    {
+      "id": "spells-wrath-of-the-gods",
+      "name": "Wrath of the Gods",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-emit-force",
+      "name": "Emit Force",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-lightning-spear",
+      "name": "Lightning Spear",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-miracles"
+      ]
+    },
+    {
+      "id": "spells-great-lightning-spear",
+      "name": "Great Lightning Spear",
+      "group": "Spells",
+      "steps": [
+        "22-farron-3-sun-spear"
+      ]
+    },
+    {
+      "id": "spells-sunlight-spear",
+      "name": "Sunlight Spear",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-lightning-storm",
+      "name": "Lightning Storm",
+      "group": "Spells",
+      "excluded": "It answers only to the gesture Path of the Dragon, which nothing gives in this version."
+    },
+    {
+      "id": "spells-gnaw",
+      "name": "Gnaw",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-dorhys-gnawing",
+      "name": "Dorhys' Gnawing",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-way-of-white-corona",
+      "name": "Way of White Corona",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-miracles"
+      ]
+    },
+    {
+      "id": "spells-projected-heal",
+      "name": "Projected Heal",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-heals"
+      ]
+    },
+    {
+      "id": "spells-magic-barrier",
+      "name": "Magic Barrier",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-miracles"
+      ]
+    },
+    {
+      "id": "spells-great-magic-barrier",
+      "name": "Great Magic Barrier",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-heals"
+      ]
+    },
+    {
+      "id": "spells-sacred-oath",
+      "name": "Sacred Oath",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-vow-of-silence",
+      "name": "Vow of Silence",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-lightning-blade",
+      "name": "Lightning Blade",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-darkmoon-blade",
+      "name": "Darkmoon Blade",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-darkmoon-blade"
+      ]
+    },
+    {
+      "id": "spells-blessed-weapon",
+      "name": "Blessed Weapon",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-divine"
+      ]
+    },
+    {
+      "id": "spells-blood-blade",
+      "name": "Blood Blade",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-lightning-stake",
+      "name": "Lightning Stake",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-single"
+      ]
+    },
+    {
+      "id": "spells-divine-pillars-of-light",
+      "name": "Divine Pillars of Light",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-divine"
+      ]
+    },
+    {
+      "id": "spells-lifehunt-scythe",
+      "name": "Lifehunt Scythe",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-deep-protection",
+      "name": "Deep Protection",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-atonement",
+      "name": "Atonement",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-vyasa"
+      ]
+    },
+    {
+      "id": "spells-bite",
+      "name": "Bite",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-fire-earth"
+      ]
+    },
+    {
+      "id": "spells-holy-arrow",
+      "name": "Holy Arrow",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-faith"
+      ]
+    },
+    {
+      "id": "spells-divine-spear",
+      "name": "Divine Spear",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-divine"
+      ]
+    },
+    {
+      "id": "spells-blood-feast",
+      "name": "Blood Feast",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-blood-orb",
+      "name": "Blood Orb",
+      "group": "Spells",
+      "steps": [
+        "06-settlement-1-blood-orb"
+      ]
+    },
+    {
+      "id": "spells-blood-mass",
+      "name": "Blood Mass",
+      "group": "Spells",
+      "steps": [
+        "07-settlement-2-birch"
+      ]
+    },
+    {
+      "id": "spells-wrathful-spirits",
+      "name": "Wrathful Spirits",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-blood-assault",
+      "name": "Blood Assault",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-vyasa"
+      ]
+    },
+    {
+      "id": "spells-vampirism",
+      "name": "Vampirism",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-smite",
+      "name": "Smite",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-irina"
+      ]
+    },
+    {
+      "id": "spells-filianores-reproach",
+      "name": "Filianore's Reproach",
+      "group": "Spells",
+      "steps": [
+        "58-dreg-1-reproach"
+      ]
+    },
+    {
+      "id": "spells-force-field",
+      "name": "Force Field",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-heals"
+      ]
+    },
+    {
+      "id": "spells-lloyds-favor",
+      "name": "Lloyd's Favor",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-miracles"
+      ]
+    },
+    {
+      "id": "spells-lightning-conduit",
+      "name": "Lightning Conduit",
+      "group": "Spells",
+      "steps": [
+        "67-statues-2-headless"
+      ]
+    },
+    {
+      "id": "spells-rise-again",
+      "name": "Rise Again",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-vyasa"
+      ]
+    },
+    {
+      "id": "spells-divine-hammer",
+      "name": "Divine Hammer",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-irina"
+      ]
+    },
+    {
+      "id": "spells-lightning-touch",
+      "name": "Lightning Touch",
+      "group": "Spells",
+      "steps": [
+        "09-shrine-1-faith"
+      ]
+    },
+    {
+      "id": "spells-ball-lightning",
+      "name": "Ball Lightning",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-edyrem"
+      ]
+    },
+    {
+      "id": "spells-static-charge",
+      "name": "Static Charge",
+      "group": "Spells",
+      "steps": [
+        "44-castle-2-altar"
+      ]
+    },
+    {
+      "id": "spells-siphon",
+      "name": "Siphon",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-watchers-2"
+      ]
+    },
+    {
+      "id": "spells-lloyds-wisdom",
+      "name": "Lloyd's Wisdom",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-divine"
+      ]
+    },
+    {
+      "id": "spells-lloyds-protection",
+      "name": "Lloyd's Protection",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-irina"
+      ]
+    },
+    {
+      "id": "spells-lloyds-pilgrimage",
+      "name": "Lloyd's Pilgrimage",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-irina"
+      ]
+    },
+    {
+      "id": "spells-lifehunt-blade",
+      "name": "Lifehunt Blade",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-vampiric-grasp",
+      "name": "Vampiric Grasp",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-vyasa"
+      ]
+    },
+    {
+      "id": "spells-divine-reprisal",
+      "name": "Divine Reprisal",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-irina"
+      ]
+    },
+    {
+      "id": "spells-sunlight-rift",
+      "name": "Sunlight Rift",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-sun"
+      ]
+    },
+    {
+      "id": "spells-angelic-reprieve",
+      "name": "Angelic Reprieve",
+      "group": "Spells",
+      "steps": [
+        "32-irithyll-4-divine"
+      ]
+    },
+    {
+      "id": "spells-divine-displacement",
+      "name": "Divine Displacement",
+      "group": "Spells",
+      "steps": [
+        "44-castle-2-displace"
+      ]
+    },
+    {
+      "id": "spells-vindicate",
+      "name": "Vindicate",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-lloyd"
+      ]
+    },
+    {
+      "id": "spells-sunlight-clash",
+      "name": "Sunlight Clash",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-sunlight"
+      ]
+    },
+    {
+      "id": "spells-divine-ascension",
+      "name": "Divine Ascension",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-lloyd"
+      ]
+    },
+    {
+      "id": "spells-gwyndolins-retribution",
+      "name": "Gwyndolin's Retribution",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-apocalyptic-flames",
+      "name": "Apocalyptic Flames",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-chaos"
+      ]
+    },
+    {
+      "id": "spells-seismic-crack",
+      "name": "Seismic Crack",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-mound"
+      ]
+    },
+    {
+      "id": "spells-forbidden-sun",
+      "name": "Forbidden Sun",
+      "group": "Spells",
+      "steps": [
+        "59-dreg-2-trade"
+      ]
+    },
+    {
+      "id": "spells-glacial-sphere",
+      "name": "Glacial Sphere",
+      "group": "Spells",
+      "steps": [
+        "54-ariandel-1-sphere"
+      ]
+    },
+    {
+      "id": "spells-moon-orb",
+      "name": "Moon Orb",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-moon-lance",
+      "name": "Moon Lance",
+      "group": "Spells",
+      "steps": [
+        "67-statues-2-pontiff"
+      ]
+    },
+    {
+      "id": "spells-moon-hail",
+      "name": "Moon Hail",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-detonation",
+      "name": "Detonation",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-chaos"
+      ]
+    },
+    {
+      "id": "spells-angelic-wrath",
+      "name": "Angelic Wrath",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-lloyd"
+      ]
+    },
+    {
+      "id": "spells-moon-wave",
+      "name": "Moon Wave",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-judgment-of-the-gods",
+      "name": "Judgment of the Gods",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-lloyd"
+      ]
+    },
+    {
+      "id": "spells-gwyns-vengeance",
+      "name": "Gwyn's Vengeance",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-sun"
+      ]
+    },
+    {
+      "id": "spells-tempest-lance",
+      "name": "Tempest Lance",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-sages"
+      ]
+    },
+    {
+      "id": "spells-abyssal-comet",
+      "name": "Abyssal Comet",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-snow"
+      ]
+    },
+    {
+      "id": "spells-umbral-bead",
+      "name": "Umbral Bead",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-dregs"
+      ]
+    },
+    {
+      "id": "spells-nightfall",
+      "name": "Nightfall",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-dregs"
+      ]
+    },
+    {
+      "id": "spells-abyssal-genesis",
+      "name": "Abyssal Genesis",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-aldrich"
+      ]
+    },
+    {
+      "id": "spells-blood-of-the-dark-soul",
+      "name": "Blood of the Dark Soul",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-rosaria"
+      ]
+    },
+    {
+      "id": "spells-lightning-strike",
+      "name": "Lightning Strike",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-sunlight"
+      ]
+    },
+    {
+      "id": "spells-rain-of-blood",
+      "name": "Rain of Blood",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-tongues"
+      ]
+    },
+    {
+      "id": "spells-stone-rain",
+      "name": "Stone Rain",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-mound"
+      ]
+    },
+    {
+      "id": "spells-avalanche",
+      "name": "Avalanche",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-dissenters"
+      ]
+    },
+    {
+      "id": "spells-orogeny",
+      "name": "Orogeny",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-mound"
+      ]
+    },
+    {
+      "id": "spells-exsanguinate",
+      "name": "Exsanguinate",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-rosaria"
+      ]
+    },
+    {
+      "id": "spells-storms-eye",
+      "name": "Storm's Eye",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-sages"
+      ]
+    },
+    {
+      "id": "spells-storm-front",
+      "name": "Storm Front",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-storm"
+      ]
+    },
+    {
+      "id": "spells-chaos-beam",
+      "name": "Chaos Beam",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-chaos"
+      ]
+    },
+    {
+      "id": "spells-entreat-the-light",
+      "name": "Entreat the Light",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-lloyd"
+      ]
+    },
+    {
+      "id": "spells-retribution",
+      "name": "Retribution",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-lloyd"
+      ]
+    },
+    {
+      "id": "spells-light-storm",
+      "name": "Light Storm",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-spears"
+      ]
+    },
+    {
+      "id": "spells-solar-zenith",
+      "name": "Solar Zenith",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-spears"
+      ]
+    },
+    {
+      "id": "spells-allfathers-blessing",
+      "name": "Allfather's Blessing",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-lloyd"
+      ]
+    },
+    {
+      "id": "spells-miasma",
+      "name": "Miasma",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-gravelord"
+      ]
+    },
+    {
+      "id": "spells-soul-devouring",
+      "name": "Soul Devouring",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-gravelord"
+      ]
+    },
+    {
+      "id": "spells-essence-shatter",
+      "name": "Essence Shatter",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-tree"
+      ]
+    },
+    {
+      "id": "spells-life-weaving",
+      "name": "Life Weaving",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-tree"
+      ]
+    },
+    {
+      "id": "spells-umbral-edge",
+      "name": "Umbral Edge",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-altar-aldrich"
+      ]
+    },
+    {
+      "id": "spells-sacrifice",
+      "name": "Sacrifice",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-dead"
+      ]
+    },
+    {
+      "id": "spells-homing-darkmoon-soulmass",
+      "name": "Homing Darkmoon Soulmass",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-crystal-moon-storm",
+      "name": "Crystal Moon Storm",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-moon-stream",
+      "name": "Moon Stream",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-moon-blast",
+      "name": "Moon Blast",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-darkmoon"
+      ]
+    },
+    {
+      "id": "spells-call-hollow-soldier",
+      "name": "Call Hollow Soldier",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-brazius"
+      ]
+    },
+    {
+      "id": "spells-call-skeleton",
+      "name": "Call Skeleton",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-brazius"
+      ]
+    },
+    {
+      "id": "spells-call-writhing-corpse",
+      "name": "Call Writhing Corpse",
+      "group": "Spells",
+      "steps": [
+        "33-dungeon-1-corpse"
+      ]
+    },
+    {
+      "id": "spells-call-lycanthrope",
+      "name": "Call Lycanthrope",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-call-thrall",
+      "name": "Call Thrall",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-call-warden-skeleton",
+      "name": "Call Warden Skeleton",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-call-darkwraith",
+      "name": "Call Darkwraith",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-call-pus-of-man",
+      "name": "Call Pus of Man",
+      "group": "Spells",
+      "steps": [
+        "84-r2-farm-2-dead"
+      ]
+    },
+    {
+      "id": "spells-call-deep-accursed",
+      "name": "Call Deep Accursed",
+      "group": "Spells",
+      "steps": [
+        "39-aldrich-trade"
+      ]
+    },
+    {
+      "id": "spells-skull-throw",
+      "name": "Skull Throw",
+      "group": "Spells",
+      "steps": [
+        "24-shrine-2-brazius"
+      ]
+    },
+    {
+      "id": "spells-gravelord-dance",
+      "name": "Gravelord Dance",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-wither",
+      "name": "Wither",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-creeping-rot",
+      "name": "Creeping Rot",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-turn-undead",
+      "name": "Turn Undead",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-bone-spike",
+      "name": "Bone Spike",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-lich-form",
+      "name": "Lich Form",
+      "group": "Spells",
+      "steps": [
+        "65-shrine-5-einar"
+      ]
+    },
+    {
+      "id": "spells-putrid-fumes",
+      "name": "Putrid Fumes",
+      "group": "Spells",
+      "steps": [
+        "40-shrine-3-dark"
+      ]
+    },
+    {
+      "id": "spells-call-bonewheel-skeleton",
+      "name": "Call Bonewheel Skeleton",
+      "group": "Spells",
+      "steps": [
+        "66-statues-1-wolnir"
+      ]
+    },
+    {
+      "id": "spells-putrefied-blade",
+      "name": "Putrefied Blade",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-call-hollow-manservant",
+      "name": "Call Hollow Manservant",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-plague-strike",
+      "name": "Plague Strike",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-living-death",
+      "name": "Living Death",
+      "group": "Spells",
+      "steps": [
+        "68-farm-1-gravelord"
+      ]
+    },
+    {
+      "id": "spells-weight-of-the-dead",
+      "name": "Weight of the Dead",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "spells-knit",
+      "name": "Knit",
+      "group": "Spells",
+      "steps": [
+        "51-shrine-4-brazius"
+      ]
+    },
+    {
+      "id": "bosses-watchdog-of-firelink",
+      "name": "Watchdog of Firelink",
+      "group": "Bosses",
+      "steps": [
+        "01-cemetery-boss"
+      ]
+    },
+    {
+      "id": "bosses-vordt-of-the-boreal-valley",
+      "name": "Vordt of the Boreal Valley",
+      "group": "Bosses",
+      "steps": [
+        "05-vordt-boss"
+      ]
+    },
+    {
+      "id": "bosses-crystal-sage",
+      "name": "Crystal Sage",
+      "group": "Bosses",
+      "steps": [
+        "12-sage-boss"
+      ]
+    },
+    {
+      "id": "bosses-high-lord-wolnir",
+      "name": "High Lord Wolnir",
+      "group": "Bosses",
+      "steps": [
+        "15-wolnir-boss"
+      ]
+    },
+    {
+      "id": "bosses-archdruid-caimar",
+      "name": "Archdruid Caimar",
+      "group": "Bosses",
+      "steps": [
+        "16-caimar-boss"
+      ]
+    },
+    {
+      "id": "bosses-deacons-of-the-deep",
+      "name": "Deacons of the Deep",
+      "group": "Bosses",
+      "steps": [
+        "19-deacons-boss"
+      ]
+    },
+    {
+      "id": "bosses-royal-darkwraith",
+      "name": "Royal Darkwraith",
+      "group": "Bosses",
+      "steps": [
+        "21-farron-2-knight"
+      ]
+    },
+    {
+      "id": "bosses-abyss-watchers",
+      "name": "Abyss Watchers",
+      "group": "Bosses",
+      "steps": [
+        "23-watchers-boss"
+      ]
+    },
+    {
+      "id": "bosses-old-demon-king",
+      "name": "Old Demon King",
+      "group": "Bosses",
+      "steps": [
+        "28-lake-3-boss"
+      ]
+    },
+    {
+      "id": "bosses-yhorm-the-giant",
+      "name": "Yhorm the Giant",
+      "group": "Bosses",
+      "steps": [
+        "37-yhorm-boss"
+      ]
+    },
+    {
+      "id": "bosses-aldrich-devourer-of-gods",
+      "name": "Aldrich, Devourer of Gods",
+      "group": "Bosses",
+      "steps": [
+        "39-aldrich-boss"
+      ]
+    },
+    {
+      "id": "bosses-dancer-of-the-boreal-valley",
+      "name": "Dancer of the Boreal Valley",
+      "group": "Bosses",
+      "steps": [
+        "41-dancer-boss"
+      ]
+    },
+    {
+      "id": "bosses-the-consumed-king",
+      "name": "The Consumed King",
+      "group": "Bosses",
+      "steps": [
+        "42-garden-boss"
+      ]
+    },
+    {
+      "id": "bosses-beheaded-knight",
+      "name": "Beheaded Knight",
+      "group": "Bosses",
+      "steps": [
+        "44-castle-2-boss"
+      ]
+    },
+    {
+      "id": "bosses-lilianne-and-the-vessel-of-kaathe",
+      "name": "Lilianne and the Vessel of Kaathe",
+      "group": "Bosses",
+      "steps": [
+        "45-untended-boss"
+      ]
+    },
+    {
+      "id": "bosses-dragonslayer-armour",
+      "name": "Dragonslayer Armour",
+      "group": "Bosses",
+      "steps": [
+        "46-archdragon-1-boss"
+      ]
+    },
+    {
+      "id": "bosses-king-of-the-storm-and-faraam",
+      "name": "King of the Storm and Faraam",
+      "group": "Bosses",
+      "steps": [
+        "47-archdragon-2-boss"
+      ]
+    },
+    {
+      "id": "bosses-lorian-and-lothric",
+      "name": "Lorian and Lothric",
+      "group": "Bosses",
+      "steps": [
+        "50-princes-boss"
+      ]
+    },
+    {
+      "id": "bosses-pontiff-sulyvahn",
+      "name": "Pontiff Sulyvahn",
+      "group": "Bosses",
+      "steps": [
+        "53-pontiff-boss"
+      ]
+    },
+    {
+      "id": "bosses-master-of-the-depths-and-greatwolf",
+      "name": "Master of the Depths and Greatwolf",
+      "group": "Bosses",
+      "steps": [
+        "56-ariandel-3-boss"
+      ]
+    },
+    {
+      "id": "bosses-sister-friede",
+      "name": "Sister Friede",
+      "group": "Bosses",
+      "steps": [
+        "57-friede-boss"
+      ]
+    },
+    {
+      "id": "bosses-demon-prince",
+      "name": "Demon Prince",
+      "group": "Bosses",
+      "steps": [
+        "59-dreg-2-boss"
+      ]
+    },
+    {
+      "id": "bosses-euclus-king-of-fallen-oolacile",
+      "name": "Euclus, King of Fallen Oolacile",
+      "group": "Bosses",
+      "steps": [
+        "63-euclus-boss"
+      ]
+    },
+    {
+      "id": "bosses-darkeater-midir",
+      "name": "Darkeater Midir",
+      "group": "Bosses",
+      "steps": [
+        "62-midir-boss"
+      ]
+    },
+    {
+      "id": "bosses-slave-knight-gael",
+      "name": "Slave Knight Gael",
+      "group": "Bosses",
+      "steps": [
+        "64-gael-boss"
+      ]
+    },
+    {
+      "id": "bosses-soul-of-cinder",
+      "name": "Soul of Cinder",
+      "group": "Bosses",
+      "steps": [
+        "69-kiln-boss"
+      ]
+    },
+    {
+      "id": "bosses-rekindled-abyss-watcher",
+      "name": "Rekindled Abyss Watcher",
+      "group": "Bosses",
+      "steps": [
+        "70-rekindled-watcher"
+      ]
+    },
+    {
+      "id": "bosses-rekindled-yhorm-the-giant",
+      "name": "Rekindled Yhorm the Giant",
+      "group": "Bosses",
+      "steps": [
+        "70-rekindled-yhorm"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-champion-outrider",
+      "name": "Champion Outrider",
+      "group": "Champions and beasts",
+      "steps": [
+        "44-castle-2-champion"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-pontiff-knight-champion",
+      "name": "Pontiff Knight champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "31-irithyll-3-pontiff-knight"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-silver-knight-champion",
+      "name": "Silver Knight champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "32-irithyll-4-silver-knight"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-elder-ghru-champion",
+      "name": "Elder Ghru champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "20-farron-1-elder"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-evangelist-champion",
+      "name": "Evangelist champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "18-cathedral-2-evangelist"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-fiery-black-knight",
+      "name": "Fiery Black Knight",
+      "group": "Champions and beasts",
+      "steps": [
+        "28-lake-3-fiery-knight"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-carthus-swordsman-champion",
+      "name": "Carthus Swordsman champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "14-catacombs-swordsman"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-gargoyle-champion",
+      "name": "Gargoyle champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "36-labyrinth-champion"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-dark-black-knight",
+      "name": "Dark Black Knight",
+      "group": "Champions and beasts",
+      "steps": [
+        "45-untended-roof"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-ringed-city-champion",
+      "name": "Ringed City champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "60-ringed-1-champion"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-untended-graves-champion",
+      "name": "Untended Graves champion",
+      "group": "Champions and beasts",
+      "steps": [
+        "45-untended-champion"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-stray-demon",
+      "name": "Stray Demon",
+      "group": "Champions and beasts",
+      "steps": [
+        "22-farron-3-demon"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-orcus-the-fire-demon",
+      "name": "Orcus, the Fire Demon",
+      "group": "Champions and beasts",
+      "steps": [
+        "26-lake-1-demon"
+      ]
+    },
+    {
+      "id": "champions-and-beasts-frigid-wyvern",
+      "name": "Frigid Wyvern",
+      "group": "Champions and beasts",
+      "steps": [
+        "38-anor-londo-wyvern"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-holy-tome-of-carim",
+      "name": "Holy Tome of Carim",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "07-settlement-2-graves"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-lordran-lightning-tome",
+      "name": "Lordran Lightning Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "52-moonlight-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-great-swamp-pyromancy-tome",
+      "name": "Great Swamp Pyromancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "20-farron-1-pyromancy-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-carthus-pyromancy-tome",
+      "name": "Carthus Pyromancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "14-catacombs-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-izalith-pyromancy-tome",
+      "name": "Izalith Pyromancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "27-lake-2-izalith"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-quelana-geomancy-tome",
+      "name": "Quelana Geomancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "27-lake-2-quelana"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-grave-warden-cryomancy-tome",
+      "name": "Grave Warden Cryomancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "15-wolnir-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-sages-scroll",
+      "name": "Sage's Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "11-woods-scroll"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-logans-scroll",
+      "name": "Logan's Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "31-irithyll-3-logan"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-crystal-scroll",
+      "name": "Crystal Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "49-archives-2-sage"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-golden-scroll",
+      "name": "Golden Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "20-farron-1-golden-scroll"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-dark-miracle-tome-of-the-deep",
+      "name": "Dark Miracle Tome of the Deep",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "30-irithyll-2-deep-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-dark-miracle-tome-of-londor",
+      "name": "Dark Miracle Tome of Londor",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "42-garden-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-forbidden-geomancy-tome",
+      "name": "Forbidden Geomancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "35-capital-geomancy"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-darkness",
+      "name": "Tome of Darkness",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "08-settlement-3-tomes"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-dregs",
+      "name": "Tome of Dregs",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "22-farron-3-dregs"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-manus",
+      "name": "Tome of Manus",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "36-labyrinth-manus"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-holy-tome-of-the-righteous",
+      "name": "Holy Tome of the Righteous",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "32-irithyll-4-righteous-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-blessed-lightning-tome",
+      "name": "Blessed Lightning Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "10-road-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-frozen-cryomancy-tome",
+      "name": "Frozen Cryomancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "56-ariandel-3-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-dark-miracle-tome-of-blood",
+      "name": "Dark Miracle Tome of Blood",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "19-deacons-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-forossan-scroll",
+      "name": "Forossan Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "07-settlement-2-scythe"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-holy-tome-of-mystery",
+      "name": "Holy Tome of Mystery",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "20-farron-1-holy-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-earthen-geomancy-tome",
+      "name": "Earthen Geomancy Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "08-settlement-3-tomes"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-oolacile-scroll",
+      "name": "Oolacile Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "26-lake-1-scroll"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-scroll-of-dusk",
+      "name": "Scroll of Dusk",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "58-dreg-1-scroll"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tempest-scroll",
+      "name": "Tempest Scroll",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "34-dungeon-2-tempest"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-the-conclave",
+      "name": "Tome of the Conclave",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "06-settlement-1-big-house"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-verdant-tome",
+      "name": "Verdant Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "18-cathedral-2-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-nature",
+      "name": "Tome of Nature",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "30-irithyll-2-nature-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-necromancers-tome",
+      "name": "Necromancer's Tome",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "06-settlement-1-tunnel"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-the-dead",
+      "name": "Tome of the Dead",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "26-lake-1-dead-tome"
+      ]
+    },
+    {
+      "id": "tomes-and-scrolls-tome-of-the-immortal",
+      "name": "Tome of the Immortal",
+      "group": "Tomes and scrolls",
+      "steps": [
+        "36-labyrinth-immortal"
+      ]
+    },
+    {
+      "id": "ashes-morticians-ashes",
+      "name": "Mortician's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "08-settlement-3-ashes"
+      ]
+    },
+    {
+      "id": "ashes-dreamchasers-ashes",
+      "name": "Dreamchaser's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "21-farron-2-ashes"
+      ]
+    },
+    {
+      "id": "ashes-paladins-ashes",
+      "name": "Paladin's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "17-cathedral-1-ashes"
+      ]
+    },
+    {
+      "id": "ashes-grave-wardens-ashes",
+      "name": "Grave Warden's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "14-catacombs-ashes"
+      ]
+    },
+    {
+      "id": "ashes-excrement-covered-ashes",
+      "name": "Excrement-covered Ashes",
+      "group": "Ashes",
+      "steps": [
+        "29-irithyll-1-ashes"
+      ]
+    },
+    {
+      "id": "ashes-prisoner-chiefs-ashes",
+      "name": "Prisoner Chief's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "36-labyrinth-chief"
+      ]
+    },
+    {
+      "id": "ashes-xanthous-ashes",
+      "name": "Xanthous Ashes",
+      "group": "Ashes",
+      "steps": [
+        "34-dungeon-2-left-cell"
+      ]
+    },
+    {
+      "id": "ashes-alchemists-ashes",
+      "name": "Alchemist's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "48-archives-1-alchemist"
+      ]
+    },
+    {
+      "id": "ashes-dragon-chasers-ashes",
+      "name": "Dragon Chaser's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "46-archdragon-1-ashes"
+      ]
+    },
+    {
+      "id": "ashes-easterners-ashes",
+      "name": "Easterner's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "32-irithyll-4-ashes"
+      ]
+    },
+    {
+      "id": "ashes-captains-ashes",
+      "name": "Captain's Ashes",
+      "group": "Ashes",
+      "steps": [
+        "54-ariandel-1-ashes"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-lothric-castle",
+      "name": "Estus Shard: Lothric Castle",
+      "group": "Estus Shards",
+      "steps": [
+        "42-garden-shard"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-undead-settlement",
+      "name": "Estus Shard: Undead Settlement",
+      "group": "Estus Shards",
+      "steps": [
+        "06-settlement-1-square"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-sages-ruins",
+      "name": "Estus Shard: Sage's Ruins",
+      "group": "Estus Shards",
+      "steps": [
+        "11-woods-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-farron-keep",
+      "name": "Estus Shard: Farron Keep",
+      "group": "Estus Shards",
+      "steps": [
+        "20-farron-1-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-grand-archives",
+      "name": "Estus Shard: Grand Archives",
+      "group": "Estus Shards",
+      "steps": [
+        "48-archives-1-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-upper-cathedral",
+      "name": "Estus Shard: Upper Cathedral",
+      "group": "Estus Shards",
+      "steps": [
+        "18-cathedral-2-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-anor-londo",
+      "name": "Estus Shard: Anor Londo",
+      "group": "Estus Shards",
+      "steps": [
+        "38-anor-londo-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-irithyll",
+      "name": "Estus Shard: Irithyll",
+      "group": "Estus Shards",
+      "steps": [
+        "31-irithyll-3-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-catacombs",
+      "name": "Estus Shard: Catacombs",
+      "group": "Estus Shards",
+      "steps": [
+        "14-catacombs-ashes"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-irithyll-dungeon",
+      "name": "Estus Shard: Irithyll Dungeon",
+      "group": "Estus Shards",
+      "steps": [
+        "33-dungeon-1-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-untended-graves",
+      "name": "Estus Shard: Untended Graves",
+      "group": "Estus Shards",
+      "steps": [
+        "01-cemetery-estus"
+      ]
+    },
+    {
+      "id": "estus-shards-estus-shard-high-wall",
+      "name": "Estus Shard: High Wall",
+      "group": "Estus Shards",
+      "steps": [
+        "04-high-wall-2-room"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-royal-treasure-room",
+      "name": "Undead Bone Shard: Royal Treasure Room",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "43-castle-1-bone"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-undead-settlement",
+      "name": "Undead Bone Shard: Undead Settlement",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "06-settlement-1-bridge"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-abyss-watchers",
+      "name": "Undead Bone Shard: Abyss Watchers",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "23-watchers-shard"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-sages-ruins",
+      "name": "Undead Bone Shard: Sage's Ruins",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "11-woods-bone"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-grand-archives",
+      "name": "Undead Bone Shard: Grand Archives",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "48-archives-1-bone"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-cathedral-of-the-deep",
+      "name": "Undead Bone Shard: Cathedral of the Deep",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "17-cathedral-1-lift"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-merchants-caravan",
+      "name": "Undead Bone Shard: Merchant's Caravan",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "30-irithyll-2-bone"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-high-lords-antechamber",
+      "name": "Undead Bone Shard: High Lord's Antechamber",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "15-wolnir-bone"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-demon-ruins",
+      "name": "Undead Bone Shard: Demon Ruins",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "28-lake-3-shard"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-chaos-citadel",
+      "name": "Undead Bone Shard: Chaos Citadel",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "26-lake-1-shard"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-untended-shrine",
+      "name": "Undead Bone Shard: Untended Shrine",
+      "group": "Undead Bone Shards",
+      "steps": [
+        "25-patches-shard"
+      ]
+    },
+    {
+      "id": "undead-bone-shards-undead-bone-shard-smouldering-lake",
+      "name": "Undead Bone Shard: Smouldering Lake",
+      "group": "Undead Bone Shards",
+      "excluded": "The enemy that should drop this shard isn't placed in this version. The other eleven are enough for the bonfire upgrade."
+    },
+    {
+      "id": "divine-fragments-divine-fragment-high-wall",
+      "name": "Divine Fragment: High Wall",
+      "group": "Divine Fragments",
+      "steps": [
+        "04-high-wall-2-plaza"
+      ]
+    },
+    {
+      "id": "divine-fragments-divine-fragment-irithyll",
+      "name": "Divine Fragment: Irithyll",
+      "group": "Divine Fragments",
+      "steps": [
+        "31-irithyll-3-fragment"
+      ]
+    },
+    {
+      "id": "divine-fragments-divine-fragment-profaned-capital",
+      "name": "Divine Fragment: Profaned Capital",
+      "group": "Divine Fragments",
+      "steps": [
+        "36-labyrinth-fragment"
+      ]
+    },
+    {
+      "id": "divine-fragments-divine-fragment-archdragon-peak",
+      "name": "Divine Fragment: Archdragon Peak",
+      "group": "Divine Fragments",
+      "steps": [
+        "47-archdragon-2-fragment"
+      ]
+    },
+    {
+      "id": "divine-fragments-divine-fragment-painted-world",
+      "name": "Divine Fragment: Painted World",
+      "group": "Divine Fragments",
+      "steps": [
+        "56-ariandel-3-fragment"
+      ]
+    },
+    {
+      "id": "divine-fragments-divine-fragment-filianores-rest",
+      "name": "Divine Fragment: Filianore's Rest",
+      "group": "Divine Fragments",
+      "steps": [
+        "64-gael-fragment"
+      ]
+    },
+    {
+      "id": "gestures-starting-gestures",
+      "name": "Starting gestures",
+      "group": "Gestures",
+      "steps": [
+        "01-cemetery-controls"
+      ]
+    },
+    {
+      "id": "gestures-collapse",
+      "name": "Collapse",
+      "group": "Gestures",
+      "steps": [
+        "02-firelink-people"
+      ]
+    },
+    {
+      "id": "gestures-applause",
+      "name": "Applause",
+      "group": "Gestures",
+      "excluded": "Leonhard teaches it only after an enemy that this version does not place has died."
+    },
+    {
+      "id": "gestures-beckon",
+      "name": "Beckon",
+      "group": "Gestures",
+      "steps": [
+        "06-settlement-1-gifts"
+      ]
+    },
+    {
+      "id": "gestures-dignified-bow",
+      "name": "Dignified Bow",
+      "group": "Gestures",
+      "steps": [
+        "13-yoel-yuria"
+      ]
+    },
+    {
+      "id": "gestures-darkmoon-loyalty",
+      "name": "Darkmoon Loyalty",
+      "group": "Gestures",
+      "steps": [
+        "24-shrine-2-sirris"
+      ]
+    },
+    {
+      "id": "gestures-proper-bow",
+      "name": "Proper Bow",
+      "group": "Gestures",
+      "excluded": "The summon sign that teaches it waits for a condition that nothing in this version can meet. No achievement you can still earn needs it."
+    },
+    {
+      "id": "gestures-duel-bow",
+      "name": "Duel Bow",
+      "group": "Gestures",
+      "steps": [
+        "23-watchers-shade"
+      ]
+    },
+    {
+      "id": "gestures-by-my-sword",
+      "name": "By My Sword",
+      "group": "Gestures",
+      "steps": [
+        "23-watchers-gotthard"
+      ]
+    },
+    {
+      "id": "gestures-silent-ally",
+      "name": "Silent Ally",
+      "group": "Gestures",
+      "steps": [
+        "42-garden-orbeck"
+      ]
+    },
+    {
+      "id": "gestures-prostration",
+      "name": "Prostration",
+      "group": "Gestures",
+      "steps": [
+        "25-patches-prostration"
+      ]
+    },
+    {
+      "id": "gestures-patches-squat",
+      "name": "Patches Squat",
+      "group": "Gestures",
+      "steps": [
+        "25-patches-squat"
+      ]
+    },
+    {
+      "id": "gestures-my-thanks",
+      "name": "My Thanks!",
+      "group": "Gestures",
+      "steps": [
+        "27-lake-2-tsorig"
+      ]
+    },
+    {
+      "id": "gestures-path-of-the-dragon",
+      "name": "Path of the Dragon",
+      "group": "Gestures",
+      "excluded": "The body that teaches it is out of reach under the floor in this version, and nothing else gives it."
+    },
+    {
+      "id": "infusions-heavy",
+      "name": "Heavy",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-sharp",
+      "name": "Sharp",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-refined",
+      "name": "Refined",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-air",
+      "name": "Air",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-crystal",
+      "name": "Crystal",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-light",
+      "name": "Light",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-chaos",
+      "name": "Chaos",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-lightning",
+      "name": "Lightning",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-essence",
+      "name": "Essence",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-dark",
+      "name": "Dark",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-luck",
+      "name": "Luck",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-raw",
+      "name": "Raw",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-stone",
+      "name": "Stone",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-divine",
+      "name": "Divine",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "infusions-grave",
+      "name": "Grave",
+      "group": "Infusions",
+      "steps": [
+        "51-shrine-4-infuse"
+      ]
+    },
+    {
+      "id": "endings-link-the-first-flame",
+      "name": "Link the First Flame",
+      "group": "Endings",
+      "steps": [
+        "92-r3-kiln-flame"
+      ]
+    },
+    {
+      "id": "endings-end-of-fire",
+      "name": "End of Fire",
+      "group": "Endings",
+      "steps": [
+        "86-r2-kiln-ending"
+      ]
+    },
+    {
+      "id": "endings-usurpation-of-fire",
+      "name": "Usurpation of Fire",
+      "group": "Endings",
+      "steps": [
+        "71-ending-1-dark"
+      ]
+    }
+  ]
 }

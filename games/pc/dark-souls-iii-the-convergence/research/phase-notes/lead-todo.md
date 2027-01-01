@@ -1,0 +1,25 @@
+# Lead's list, after all phase writers are done
+- Split 26+27 (107m + 103m) into three phases of about 70m: new id 27b slot, renumber with a script (ids aren't published). Update outline, skeleton, game.json, hb/db links.
+- 22-farron-3 is 93m: move one optional step to 23 (55m) or 21 (80m).
+- 51 and later boss steps: one more search for recordings of the fights in 20 to 27 (the writer found none).
+- Later shrine phases must expect unbought spells from 24 (income is below the 111,500 list).
+- 26 to 28: cutting the bridge in 26 closes the walk to Wolnir's hall, 28 starts from the Deacons' portal.
+- verify steps of 10 to 16 (5) and 20 to 27 (11): retry with another source.
+- verify steps of 39 to 49 (20): retry. Bone shards: 11 exist (Smouldering Lake's is excluded): check counts in 24, 38, 49, 63 and the handbook.
+- Irithyll Dagger (39) needs the Lift Chamber Key from an enemy near the Profaned Capital bonfire (43%): 33 must say so.
+- 49's list costs 445,000 souls: check the buying order against phase-notes/level-pace.md.
+- verify steps of 00 to 09: 11 need the Deck; 02 leonhard, 05 statue, 06 blind-room, 08 hawk, spellblade, cage: retry. No-path items in 03/04 (Club, 2 Arcane Crystals, Winged Knight Halberd, Divine Fragment, Sacred Idols): mark verify or find the path.
+- 64/65: rematch souls inferred; 68 Storm Ruler on the rekindled giant unknown (verify?). Watchdog's first soul must stay unspent from 01 to 64 (check 02 to 09, 24 and every build). Two repeat Caimar steps and the Watchdog steps don't say that no write-up was found.
+- Rekindled fights give weapons straight away, no souls: check 70 and the handbook.
+- 63 costs 388,000 souls.
+- Swap 60 and 61 (Midir before Euclus and the egg): the egg turns Shira hostile, and her slab for Midir is given peacefully only before. Remove the detour step in 60.
+- 59 is 95m: move one step to 58 or 60. 52 passes the painting scrap of 17: check 17 names it.
+- verify steps of 50 to 62 (6).
+- Split 30 (135m) after 30-irithyll-3-judgment (Irithyll Cathedral bonfire).
+- 50's items may already be taken in 30: wording "if you don't have it yet".
+- verify steps of 28 to 38 (5).
+- Beheaded Knight holds the only bridge to the Archives: correct stages.md. Farms 82/83 cost far more than 85m brings: say so in both, and check ifSkipped.
+- Run 3: the giant's-tower portal shortcut (note 85) untested: leave out.
+- verify steps of 80 to 90 (3) and 76 to 79: retry after the first round.
+- Blue Flame: which hand or button casts is unknown (to-confirm, build step tests it at the first bonfire).
+- Darkmoon Ring (30) before the greatsword: fine for the shared route; Moonlight knight's note overrides it.
