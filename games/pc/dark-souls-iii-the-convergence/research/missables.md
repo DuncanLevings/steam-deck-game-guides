@@ -13,7 +13,7 @@ PC, both DLCs, offline (the mod blocks the network). Written 2026-12-31. Nothing
 1. **Most travelling quests are gone.** Siegward, Anri, Horace, Irina's rescue, Cornyx's cage, Karla's cell, Orbeck's and Greirat's recruiting and the Londor wedding have no characters left in the world.
 2. **All 13 teachers and shopkeepers stand in Firelink from the first visit.** Nothing to recruit, no scroll deadline for Orbeck.
 3. **Five Cinders of a Lord**, not four: Abyss Watchers, Aldrich, Yhorm, Twin Princes and **Pontiff Sulyvahn** [9211-9214, 9216].
-4. **Usurpation is a new, simple ending**: carry the **Fragment of the Abyss** (Black Knight with greataxe by the first graves, m40) past Soul of Cinder. No sigils, no Anri.
+4. **Usurpation is a new, simple ending**: carry the **Fragment of the Abyss** (Black Knight with greataxe on the roof of the dark shrine, 33 m above its bonfire, entity 4000040, m40) past Soul of Cinder. No sigils, no Anri.
 5. **Yoel still dies when you first enter the Catacombs** [138]. Draw his five free levels before that, and before Abyss Watchers for one gesture.
 6. **Greirat's trips give nothing here.** All his stock is open from the start and he leaves no ashes. Refuse trip 2 and 3, or he's gone for the cycle.
 7. **Covenants can't be missed and don't exclude each other.** Badges are rings; swap freely. Gear from covenants is bought with souls and tokens, no ranks.
@@ -84,7 +84,7 @@ PC, both DLCs, offline (the mod blocks the network). Written 2026-12-31. Nothing
 1. After Road of Sacrifices is reached [133], talk in Firelink [74000750].
 2. Dreamchaser's Ashes (m33) to the Handmaid, talk [74000751]: Darkmoon Loyalty gesture.
 3. Her sign on the Irithyll bridge, now at 393,-258,-810: beat Creighton [8200]. Talk [74000752]. (Dialogue lots for the ring and mail breaker are gone; Silvercat Ring lies in m33.)
-4. Her sign in the Settlement pit: beat Hodrick [8220]. Talk and accept the vow [74000755].
+4. Her sign by the archdruid's courtyard (133,-181,-874), only once Caimar [9303] and Aldrich [9314] are dead (event 13100180); the fight is in the pit: beat Hodrick [8220]. The Sunset Shield needs it. Talk and accept the vow [74000755].
    - Hodrick can be done from step 2 on, but that **skips Creighton for good**.
    - **Hodrick's defeat gives the Mound-makers achievement flag** [13105721, lot 4210].
 5. Kill Twin Princes, load Firelink: she's dead and the Handmaid sells the Sunless set. The vow must be in before **Twin Princes**.
@@ -110,7 +110,7 @@ PC, both DLCs, offline (the mod blocks the network). Written 2026-12-31. Nothing
 ### Emma, Way of Blue and the Dancer
 - Talk for **Way of Blue** [62310] and three Healing Potions; it also drops from her. She has no banner to give.
 - **Basin of Vows is a fight now**: Emma dead, stand in her chapel, and 10 seconds later the **Spirit of the High Priestess** attacks. Beating it gives the Basin [52400].
-- So killing Emma opens the Dancer at any level, as unmodded. She is also moved to her dying scene once Aldrich and Yhorm are dead [711]; whether that old scene still hands anything over isn't needed.
+- So killing Emma opens the Dancer at any level, as unmodded. **She never dies by herself**: her dying scene needs flag 711, only common event 710 sets it, and the mod no longer starts 710 (the unmodded common event 0 does). She must be struck.
 
 ### Yorshka
 - Same tower spot. **No Darkmoon Loyalty check**: talk, say yes, badge [60600]. Killing her drops it but closes her shop for the cycle, the only seller of the Darkmoon gear.
@@ -144,7 +144,7 @@ PC, both DLCs, offline (the mod blocks the network). Written 2026-12-31. Nothing
 |---|---|---|
 | Link the First Flame | 1 | Touch the bonfire after Soul of Cinder |
 | End of Fire | 2 | Give the Fire Keeper her Eyes, use her sign, wait |
-| Usurpation | 3 | Hold the **Fragment of the Abyss** when Soul of Cinder is dead; use the prompt at the dark figure behind the arena (-127,1583,97). Takes the Fragment |
+| Usurpation | 3 | Hold the **Fragment of the Abyss** when Soul of Cinder is dead; use the prompt a few steps from the arena bonfire (-127,1583,97). Takes the Fragment |
 | Attack her in the End of Fire scene | none | As unmodded |
 
 - **Fragment**: kill the greataxe Black Knight (champion) at 272,-23,606 in m40. Dies once, drops it 100% [90080-90083]. After that Ludleth sells more for 50,000 souls, **until the Kiln opens**.

@@ -113,6 +113,14 @@ No fixed rate; materials follow normal progress. The slow parts:
 - **Budget** for the vanilla crafting list beyond what the route uses anyway: 1 to 2 h per biome from the Swamp on, more in Ashlands (69 items) and the Deep North (108).
 - Malicious Blood for extra Kall fights: 3 each. See `stages.md` for the source.
 
+### Bloodgold for the crafting lists
+
+- **Need (data):** 1,160 Bloodgold, 41 moulds and 26 essences (13 of each kind) to make every item on the list once. Each style needs two Nord weapons, because the lightning and frost versions each use one up. Upgrades to higher quality are extra.
+- **Credit (code):** a cast counts when it is made; the finished piece counts when the Frost Foundry completes it. So nothing is paid for twice (`CookingStation.RPC_SetCrafterStat`).
+- **Supply (data):** a petrified Gammeltroll breaks into 52 pieces. Each gives 2 or 3 drops, a third of them Petrified Tissue: about 43 a body. That is about 27 Gammeltrolls.
+- **Spawning (data):** checked every 25 minutes at 15%, one at a time per area, so keep moving to new ground.
+- **Budget:** 13 minutes each, about 6 h in all, part of it during the story phases.
+
 ## 7. Breeding for the young-animal kills
 
 - **Data:** the check runs every 30 s at 33%, and pregnancy lasts 60 s (Lox 120 s). A fed, happy pair first has to build up affection over several checks (3 points for a Boar).

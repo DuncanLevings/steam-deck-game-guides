@@ -1,5 +1,7 @@
 # Missables
 
+**Owner, 2026-12-31: seasonal pieces are out of scope,** so The Carpenter and Kings and Queens are excluded and section 1 no longer affects the route.
+
 Valheim 1.0.32, solo. Facts are from the decoded data and code (A1) unless marked. **(J)** judgment, **(U)** unsettled. Methods are in `achievement-methods.md`.
 
 ## The short answer

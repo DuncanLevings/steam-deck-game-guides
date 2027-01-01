@@ -16,7 +16,7 @@ How to read this file:
 - **One hit is enough for a creature.** The Hunter lists count a creature once you have damaged it and it dies, whoever finishes it.
 - **Rare drops have a guarantee.** For any drop of 30% or less the game keeps a counter instead of rolling each time. A 10% trophy arrives within about 20 kills, a 5% trophy within about 40, on average in half that. All 69 trophies together average about 700 kills, 1,400 at worst (J). The counter is saved with the character. It is an intended rule of the game, not a trick (`CharacterDrop.GenerateDropList`, `Player.Save`).
 - Starred creatures double the chance per star but use a separate counter, so mixing them with plain ones does not shorten the guarantee.
-- **Never** use the console, spawn commands, item spawners or the cheat bypass. They flag the character (D3, D4).
+- **Never** use the console, spawn commands, or item spawners. They flag the character (D3). The developers' bypass command is different: it only lifts the block and sets no flag (D4).
 
 ## 2. What shapes the route
 

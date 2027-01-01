@@ -28,7 +28,7 @@ Percent less damage taken; negative = weak.
 | Aldrich | 40 | 40 | -10 | **-15** | 0 |
 | Yhorm | **-20** | 0 | 60 | **-20** | 0 |
 | Dancer | **-20** | 30 | 30 | -10 | 10 |
-| Consumed King | 40 | 20 | 20 | 0 | 20 |
+| Consumed King | 40 | 20 | 0 | 0 | 20 |
 | Beheaded Knight | **-15** | -10 | -10 | 15 | 0 |
 | Dragonslayer Armour | 20 | **-15** | 0 | 20 | 40 |
 | King of the Storm / Faraam | 0 / **-15** | 0 / 0 | 50 / -10 | **-15** / 40 | 0 |

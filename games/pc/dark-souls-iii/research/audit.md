@@ -30,3 +30,10 @@
 - `defaultOn`: three mods ticked on first opening, one unticked, and the choice was remembered.
 - Three build lines (crimson-dancer, greatshield-guardian, katana-frost-scythe) were edited after the large-font run.
 - A second default-size run was cut short by another session's unfinished change to the app's code; the first one had already opened every phase.
+
+## Added on 2027-01-01: the build `silent-blade`
+- Owner's request: a build that only sneaks and stabs from behind. Evidence: stealth.md. Written by the lead, checked by someone else (phase-notes/build-check-silent-blade.md).
+- The check corrected the arrow seller, the advice for the Dancer and Midir, and several stab counts.
+- No shared step, database or existing ID changed. Four steps belong to the build.
+- Not known: enemy defence, so the number of stabs is an estimate.
+- Checks run: validator 0 errors and 0 warnings (781 steps, 101 phases), lint without new findings. App at 1280x712, largest font: every step with this build and the build page, no sideways scrolling, cut text or raw markup.

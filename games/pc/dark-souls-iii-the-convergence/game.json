@@ -5,7 +5,7 @@
   "series": "dark-souls",
   "platform": "pc",
   "edition": "The Convergence 2.2.1 on Dark Souls III (Steam), both DLCs required",
-  "status": "draft",
+  "status": "complete",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
@@ -29,13 +29,326 @@
     "summary": "A large overhaul: reworked areas and bosses, over 200 new spells, and covenants that shape your build.",
     "order": 1
   },
-  "mods": [],
+  "mods": [
+    {
+      "id": "aspect-ratio",
+      "name": "Any Aspect Ratio",
+      "url": "https://www.nexusmods.com/darksouls3/mods/2509",
+      "summary": "Fills the Deck's whole screen. Off until it passes the test in Setup.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-cemetery",
+    "02-firelink",
+    "03-high-wall-1",
+    "04-high-wall-2",
+    "05-vordt",
+    "06-settlement-1",
+    "07-settlement-2",
+    "08-settlement-3",
+    "09-shrine-1",
+    "10-road",
+    "11-woods",
+    "12-sage",
+    "13-yoel",
+    "14-catacombs",
+    "15-wolnir",
+    "16-caimar",
+    "17-cathedral-1",
+    "18-cathedral-2",
+    "19-deacons",
+    "20-farron-1",
+    "21-farron-2",
+    "22-farron-3",
+    "23-watchers",
+    "24-shrine-2",
+    "25-patches",
+    "26-lake-1",
+    "27-lake-2",
+    "28-lake-3",
+    "29-irithyll-1",
+    "30-irithyll-2",
+    "31-irithyll-3",
+    "32-irithyll-4",
+    "33-dungeon-1",
+    "34-dungeon-2",
+    "35-capital",
+    "36-labyrinth",
+    "37-yhorm",
+    "38-anor-londo",
+    "39-aldrich",
+    "40-shrine-3",
+    "41-dancer",
+    "42-garden",
+    "43-castle-1",
+    "44-castle-2",
+    "45-untended",
+    "46-archdragon-1",
+    "47-archdragon-2",
+    "48-archives-1",
+    "49-archives-2",
+    "50-princes",
+    "51-shrine-4",
+    "52-moonlight",
+    "53-pontiff",
+    "54-ariandel-1",
+    "55-ariandel-2",
+    "56-ariandel-3",
+    "57-friede",
+    "58-dreg-1",
+    "59-dreg-2",
+    "60-ringed-1",
+    "61-ringed-2",
+    "62-midir",
+    "63-euclus",
+    "64-gael",
+    "65-shrine-5",
+    "66-statues-1",
+    "67-statues-2",
+    "68-farm-1",
+    "69-kiln",
+    "70-rekindled",
+    "71-ending-1",
+    "72-r2-start",
+    "73-r2-settlement",
+    "74-r2-catacombs",
+    "75-r2-cathedral",
+    "76-r2-graves",
+    "77-r2-farron",
+    "78-r2-irithyll",
+    "79-r2-aldrich",
+    "80-r2-dungeon",
+    "81-r2-castle",
+    "82-r2-archives",
+    "83-r2-moonlight",
+    "84-r2-farm-2",
+    "85-r2-farm-3",
+    "86-r2-kiln",
+    "87-r3-start",
+    "88-r3-lords-1",
+    "89-r3-lords-2",
+    "90-r3-castle",
+    "91-r3-moonlight",
+    "92-r3-kiln"
   ],
   "handbook": [
-    "01-basics"
+    "01-whats-different",
+    "02-combat",
+    "03-stats",
+    "04-classes",
+    "05-magic-schools",
+    "06-upgrades",
+    "07-infusions",
+    "08-alchemy",
+    "09-elements",
+    "10-status",
+    "11-boss-souls",
+    "12-covenants",
+    "13-people",
+    "14-travel",
+    "15-runs-endings",
+    "16-collections"
   ],
-  "databases": [],
-  "glossary": {}
+  "databases": [
+    {
+      "id": "spells",
+      "title": "Spells",
+      "file": "data/spells.json",
+      "summaryFields": [
+        "school",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "school",
+        "effect",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "school",
+          "label": "School",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Stats to cast it",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Focus points per cast",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "title": "Rings and badges",
+      "file": "data/rings.json",
+      "summaryFields": [
+        "effect",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "effect",
+        "from"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "What it does",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "weapons",
+      "title": "Weapons of this mod",
+      "file": "data/weapons.json",
+      "summaryFields": [
+        "kind",
+        "from"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "about",
+        "from",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "about",
+          "label": "Why it is special",
+          "kind": "text"
+        },
+        {
+          "key": "from",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Needs",
+          "kind": "text"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": "Bosses",
+      "file": "data/bosses.json",
+      "summaryFields": [
+        "area",
+        "weak"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "weak",
+        "resist"
+      ],
+      "fields": [
+        {
+          "key": "area",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Takes more from",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Takes less from",
+          "kind": "text"
+        },
+        {
+          "key": "health",
+          "label": "Health, first playthrough",
+          "kind": "text"
+        },
+        {
+          "key": "health2",
+          "label": "Health, second playthrough",
+          "kind": "text"
+        },
+        {
+          "key": "souls",
+          "label": "Souls",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "characters": {
+    "builds": [
+      "abyssal-hexblade",
+      "frost-ronin",
+      "blue-flame-spellblade",
+      "moonlight-knight",
+      "oolacile-lightblade",
+      "storm-battlemage",
+      "blade-of-gwyn",
+      "gravelord",
+      "blood-guard",
+      "izalith-fire-dancer",
+      "druid-summoner",
+      "dreadnought",
+      "giants-strength",
+      "wolf-blood-warden",
+      "silent-blade"
+    ]
+  }
 }

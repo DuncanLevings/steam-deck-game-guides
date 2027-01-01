@@ -1,0 +1,1355 @@
+{
+ "id": "rings",
+ "entries": [
+  {
+   "id": "ring-followers-of-flame",
+   "name": "Followers of Flame",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "Conjurations cost 5% less FP; enemies can drop Smoldering Stones",
+   "from": "Cornyx in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-students-of-the-dragon",
+   "name": "Students of the Dragon",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "3% more max FP; enemies can drop Arcane Crystals",
+   "from": "Orbeck in Firelink Shrine, free. Or: Olek in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-children-of-velka",
+   "name": "Children of Velka",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "15 more casting speed; enemies can drop Murky Sediment",
+   "from": "Karla in Firelink Shrine, free. Or: Vyasa in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-way-of-white",
+   "name": "Way of White",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "Miracles cost 5% less FP; enemies can drop Glimmering Dust",
+   "from": "Irina in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-stray-wanderers",
+   "name": "Stray Wanderers",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "15 more casting speed; enemies can drop Glimmering Dust",
+   "from": "Morax in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-forossan-survivors",
+   "name": "Forossan Survivors",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "15 more casting speed; enemies can drop Glimmering Dust",
+   "from": "Volaris in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-oolacile-survivors",
+   "name": "Oolacile Survivors",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "5% more max FP; enemies can drop Sacred Idols",
+   "from": "Halflight in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-seekers-of-sunlight",
+   "name": "Seekers of Sunlight",
+   "firstSeen": "02-firelink",
+   "kind": "Covenant badge",
+   "effect": "15 more casting speed; enemies can drop Sacred Idols",
+   "from": "Edyrem in Firelink Shrine, free",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:02-firelink-badges)"
+  },
+  {
+   "id": "ring-apprentice-alchemist",
+   "name": "Apprentice Alchemist",
+   "firstSeen": "03-high-wall-1",
+   "kind": "Covenant badge",
+   "effect": "5 more luck; enemies can drop Alchemy Reagents",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire Fallen Wyvern",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:03-high-wall-1-alchemist)"
+  },
+  {
+   "id": "ring-laggards-ring",
+   "name": "Laggard's Ring",
+   "firstSeen": "04-high-wall-2",
+   "kind": "Ring",
+   "effect": "Your attack goes up the heavier your equip load is",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire Lothric Castle Courtyard",
+   "weight": 0.1,
+   "notes": "[Where it is on the route](step:04-high-wall-2-tower)"
+  },
+  {
+   "id": "ring-ring-of-favor",
+   "name": "Ring of Favor",
+   "firstSeen": "06-settlement-1",
+   "kind": "Ring",
+   "effect": "6% more max HP, stamina and equip load",
+   "from": "On the ground, Undead Settlement, nearest bonfire Undead Settlement. Or: A reward in Irithyll of the Boreal Valley",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:06-settlement-1-blind-room)"
+  },
+  {
+   "id": "ring-sage-ring",
+   "name": "Sage Ring",
+   "firstSeen": "06-settlement-1",
+   "kind": "Ring",
+   "effect": "You cast spells faster",
+   "from": "On the ground, Undead Settlement, nearest bonfire Foot of the High Wall",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:06-settlement-1-blood-orb)"
+  },
+  {
+   "id": "ring-flynns-ring",
+   "name": "Flynn's Ring",
+   "firstSeen": "08-settlement-3",
+   "kind": "Ring",
+   "effect": "Your attack goes up the lighter your equip load is",
+   "from": "On the ground, Undead Settlement, nearest bonfire Undead Settlement",
+   "weight": 0.1,
+   "notes": "[Where it is on the route](step:08-settlement-3-flynn)"
+  },
+  {
+   "id": "ring-estus-ring",
+   "name": "Estus Ring",
+   "firstSeen": "06-settlement-1",
+   "kind": "Ring",
+   "effect": "Estus Flask restores 50% more HP",
+   "from": "A reward in Undead Settlement",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:06-settlement-1-estus-ring)"
+  },
+  {
+   "id": "ring-charred-band",
+   "name": "Charred Band",
+   "firstSeen": "06-settlement-1",
+   "kind": "Ring",
+   "effect": "10% more fire damage",
+   "from": "On the ground, Undead Settlement, nearest bonfire Undead Settlement",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:06-settlement-1-roof)"
+  },
+  {
+   "id": "ring-assassins-brotherhood",
+   "name": "Assassin's Brotherhood",
+   "firstSeen": "07-settlement-2",
+   "kind": "Covenant badge",
+   "effect": "3% more weapon damage and faster stamina recovery; enemies can drop Bloody Coins",
+   "from": "On the ground, Undead Settlement, nearest bonfire Dilapidated Bridge",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:07-settlement-2-dead-drop)"
+  },
+  {
+   "id": "ring-flame-stoneplate-ring",
+   "name": "Flame Stoneplate Ring",
+   "firstSeen": "07-settlement-2",
+   "kind": "Ring",
+   "effect": "You take much less fire damage",
+   "from": "On the ground, Undead Settlement, nearest bonfire Dilapidated Bridge",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:07-settlement-2-stoneplate)"
+  },
+  {
+   "id": "ring-bloodbite-ring",
+   "name": "Bloodbite Ring",
+   "firstSeen": "07-settlement-2",
+   "kind": "Ring",
+   "effect": "You are immune to bleed",
+   "from": "A reward in Undead Settlement",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:07-settlement-2-rat)"
+  },
+  {
+   "id": "ring-hunters-ring",
+   "name": "Hunter's Ring",
+   "firstSeen": "07-settlement-2",
+   "kind": "Ring",
+   "effect": "5 more dexterity",
+   "from": "On the ground, Undead Settlement, nearest bonfire Dilapidated Bridge",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:07-settlement-2-birch)"
+  },
+  {
+   "id": "ring-forossan-sages",
+   "name": "Forossan Sages",
+   "firstSeen": "07-settlement-2",
+   "kind": "Covenant badge",
+   "effect": "20 more casting speed; enemies can drop Storm Debris",
+   "from": "On the ground, Undead Settlement, nearest bonfire Church of Sacrifices",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:07-settlement-2-giant)"
+  },
+  {
+   "id": "ring-the-conclave",
+   "name": "The Conclave",
+   "firstSeen": "08-settlement-3",
+   "kind": "Covenant badge",
+   "effect": "5% more max FP; enemies can drop Essence Shards",
+   "from": "On the ground, Undead Settlement, nearest bonfire Great Spirit-Tree",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:08-settlement-3-cage)"
+  },
+  {
+   "id": "ring-lingering-dragoncrest-ring",
+   "name": "Lingering Dragoncrest Ring",
+   "firstSeen": "07-settlement-2",
+   "kind": "Ring",
+   "effect": "Your spell effects last twice as long",
+   "from": "On the ground, Undead Settlement, nearest bonfire Church of Sacrifices. Or: A reward in Road of Sacrifices and Farron Keep",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:07-settlement-2-giant)"
+  },
+  {
+   "id": "ring-hawk-ring",
+   "name": "Hawk Ring",
+   "firstSeen": "08-settlement-3",
+   "kind": "Ring",
+   "effect": "Your arrows fly farther",
+   "from": "On the ground, Undead Settlement, nearest bonfire Church of Sacrifices",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:08-settlement-3-hawk)"
+  },
+  {
+   "id": "ring-saints-ring",
+   "name": "Saint's Ring",
+   "firstSeen": "09-shrine-1",
+   "kind": "Ring",
+   "effect": "You can attune more spells",
+   "from": "Edyrem in Firelink Shrine, 2,000 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:09-shrine-1-ring)"
+  },
+  {
+   "id": "ring-clan-of-giants",
+   "name": "Clan of Giants",
+   "firstSeen": "10-road",
+   "kind": "Covenant badge",
+   "effect": "5% more weapon attack; enemies can drop Broken Manacles",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Halfway Fortress",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:10-road-clan)"
+  },
+  {
+   "id": "ring-mornes-ring",
+   "name": "Morne's Ring",
+   "firstSeen": "10-road",
+   "kind": "Ring",
+   "effect": "5% more lightning damage",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Church of Sacrifices",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:10-road-brigand)"
+  },
+  {
+   "id": "ring-silvercat-ring",
+   "name": "Silvercat Ring",
+   "firstSeen": "10-road",
+   "kind": "Ring",
+   "effect": "Falls do not damage you",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Church of Sacrifices. Or: Dropped in Undead Settlement by Sirris of the Sunless Realms, once",
+   "weight": 0.3,
+   "notes": "[Where it is on the route](step:10-road-silvercat)"
+  },
+  {
+   "id": "ring-chloranthy-ring",
+   "name": "Chloranthy Ring",
+   "firstSeen": "11-woods",
+   "kind": "Ring",
+   "effect": "20 more stamina recovery speed",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Sage's Ruins",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:11-woods-flooded)"
+  },
+  {
+   "id": "ring-magic-stoneplate-ring",
+   "name": "Magic Stoneplate Ring",
+   "firstSeen": "11-woods",
+   "kind": "Ring",
+   "effect": "You take much less magic damage",
+   "from": "A reward in High Wall of Lothric. Or: A reward in Road of Sacrifices and Farron Keep",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:11-woods-tricky)"
+  },
+  {
+   "id": "ring-young-dragon-ring",
+   "name": "Young Dragon Ring",
+   "firstSeen": "11-woods",
+   "kind": "Ring",
+   "effect": "5% more magic damage",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Sage's Ruins",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:11-woods-dragon)"
+  },
+  {
+   "id": "ring-untrue-white-ring",
+   "name": "Untrue White Ring",
+   "firstSeen": "13-yoel",
+   "kind": "Ring",
+   "effect": "You look like a phantom",
+   "from": "Yuria in Firelink Shrine, 5,000 souls",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:13-yoel-rings)"
+  },
+  {
+   "id": "ring-untrue-dark-ring",
+   "name": "Untrue Dark Ring",
+   "firstSeen": "13-yoel",
+   "kind": "Ring",
+   "effect": "You keep a human look while Hollow",
+   "from": "Yuria in Firelink Shrine, 5,000 souls",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:13-yoel-rings)"
+  },
+  {
+   "id": "ring-minions-of-the-gravelord",
+   "name": "Minions of the Gravelord",
+   "firstSeen": "14-catacombs",
+   "kind": "Covenant badge",
+   "effect": "5% more max FP; enemies can drop Gravelord Relics",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire Catacombs of Carthus",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:14-catacombs-covenant)"
+  },
+  {
+   "id": "ring-carthus-milkring",
+   "name": "Carthus Milkring",
+   "firstSeen": "14-catacombs",
+   "kind": "Ring",
+   "effect": "3 more dexterity, and your rolls are harder to see",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire Catacombs of Carthus",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:14-catacombs-milkring)"
+  },
+  {
+   "id": "ring-carthus-bloodring",
+   "name": "Carthus Bloodring",
+   "firstSeen": "14-catacombs",
+   "kind": "Ring",
+   "effect": "Longer roll invincibility, but you take 30% more damage",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire Catacombs of Carthus",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:14-catacombs-bloodring)"
+  },
+  {
+   "id": "ring-nether-ring",
+   "name": "Nether Ring",
+   "firstSeen": "15-wolnir",
+   "kind": "Ring",
+   "effect": "10% more dark damage",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire High Lord's Antechamber",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:15-wolnir-nether)"
+  },
+  {
+   "id": "ring-aldrich-faithful",
+   "name": "Aldrich Faithful",
+   "firstSeen": "17-cathedral-1",
+   "kind": "Covenant badge",
+   "effect": "5% more dark damage; better odds of Human Dregs",
+   "from": "On the ground, Cathedral of the Deep, nearest bonfire Upper Cathedral. Or: In a chest, Cathedral of the Deep, nearest bonfire Sacrificial Chamber",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:17-cathedral-1-light)"
+  },
+  {
+   "id": "ring-lloyds-devout",
+   "name": "Lloyd's Devout",
+   "firstSeen": "17-cathedral-1",
+   "kind": "Covenant badge",
+   "effect": "20 more casting speed; enemies can drop divine relics",
+   "from": "On the ground, Cathedral of the Deep, nearest bonfire Upper Cathedral. Or: On the ground, Cathedral of the Deep, nearest bonfire Sacrificial Chamber",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:17-cathedral-1-devout)"
+  },
+  {
+   "id": "ring-lloyds-sword-ring",
+   "name": "Lloyd's Sword Ring",
+   "firstSeen": "17-cathedral-1",
+   "kind": "Ring",
+   "effect": "15% more attack while your HP is full",
+   "from": "On the ground, Cathedral of the Deep, nearest bonfire Sacrificial Chamber",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:17-cathedral-1-ring)"
+  },
+  {
+   "id": "ring-deep-ring",
+   "name": "Deep Ring",
+   "firstSeen": "19-deacons",
+   "kind": "Ring",
+   "effect": "5% more dark damage",
+   "from": "A reward in Cathedral of the Deep",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:19-deacons-deepring)"
+  },
+  {
+   "id": "ring-aldrichs-sapphire",
+   "name": "Aldrich's Sapphire",
+   "firstSeen": "17-cathedral-1",
+   "kind": "Ring",
+   "effect": "Landing attacks in a row gives back FP",
+   "from": "A reward in Cathedral of the Deep",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:17-cathedral-1-chapel)"
+  },
+  {
+   "id": "ring-rosarias-fingers",
+   "name": "Rosaria's Fingers",
+   "firstSeen": "19-deacons",
+   "kind": "Covenant badge",
+   "effect": "Your HP slowly regenerates by 2; enemies can drop Pale Tongues",
+   "from": "A gift from Rosaria, Mother of Rebirth",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:19-deacons-join)"
+  },
+  {
+   "id": "ring-spears-of-the-church",
+   "name": "Spears of the Church",
+   "firstSeen": "20-farron-1",
+   "kind": "Covenant badge",
+   "effect": "10% more max FP; enemies can drop Filianore Spear Ornaments",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Farron Keep",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:20-farron-1-spears)"
+  },
+  {
+   "id": "ring-poisonbite-ring",
+   "name": "Poisonbite Ring",
+   "firstSeen": "22-farron-3",
+   "kind": "Ring",
+   "effect": "You are immune to poison",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Farron Keep",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:22-farron-3-poisonbite)"
+  },
+  {
+   "id": "ring-ashen-estus-ring",
+   "name": "Ashen Estus Ring",
+   "firstSeen": "20-farron-1",
+   "kind": "Ring",
+   "effect": "Ashen Estus Flask restores 50% more FP",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Farron Keep",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:20-farron-1-ashen-ring)"
+  },
+  {
+   "id": "ring-redeye-ring",
+   "name": "Redeye Ring",
+   "firstSeen": "21-farron-2",
+   "kind": "Ring",
+   "effect": "Enemies notice you sooner and go for you first",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Depths of the Swamp",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:21-farron-2-redeye)"
+  },
+  {
+   "id": "ring-dark-wood-grain-ring",
+   "name": "Dark Wood Grain Ring",
+   "firstSeen": "21-farron-2",
+   "kind": "Ring",
+   "effect": "Backsteps make you invulnerable while your equip load is low",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Depths of the Swamp",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:21-farron-2-wood-grain)"
+  },
+  {
+   "id": "ring-watchdogs-of-farron",
+   "name": "Watchdogs of Farron",
+   "firstSeen": "22-farron-3",
+   "kind": "Covenant badge",
+   "effect": "Weapon swings cost 10% less stamina; enemies can drop Wolf's Blood Swordgrass",
+   "from": "A gift from Old Wolf of Farron",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:22-farron-3-watchdogs)"
+  },
+  {
+   "id": "ring-warrior-of-sunlight",
+   "name": "Warrior of Sunlight",
+   "firstSeen": "22-farron-3",
+   "kind": "Covenant badge",
+   "effect": "5% more lightning damage; better odds of Sunlight Medals",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Farron Keep Perimeter. Or: A gift from Altar of Sunlight",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:22-farron-3-sunlight)"
+  },
+  {
+   "id": "ring-mound-makers",
+   "name": "Mound-makers",
+   "firstSeen": "22-farron-3",
+   "kind": "Covenant badge",
+   "effect": "5% more physical damage; enemies can drop Vertebra Shackles",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire Farron Keep Perimeter. Or: A reward in Undead Settlement",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:22-farron-3-mound)"
+  },
+  {
+   "id": "ring-wolf-ring",
+   "name": "Wolf Ring",
+   "firstSeen": "22-farron-3",
+   "kind": "Ring",
+   "effect": "More poise",
+   "from": "Watchdogs of Farron, for 3 Wolf's Blood Swordgrass and 12,500 souls. Or: A gift from Old Wolf of Farron",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:22-farron-3-wolf-altar)"
+  },
+  {
+   "id": "ring-great-swamp-ring",
+   "name": "Great Swamp Ring",
+   "firstSeen": "22-farron-3",
+   "kind": "Ring",
+   "effect": "5% more fire damage",
+   "from": "A reward in Road of Sacrifices and Farron Keep",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:22-farron-3-crab)"
+  },
+  {
+   "id": "ring-telekinetic-band",
+   "name": "Telekinetic Band",
+   "firstSeen": "22-farron-3",
+   "kind": "Ring",
+   "effect": "10% more physical damage",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire The Great Bridge",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:22-farron-3-band)"
+  },
+  {
+   "id": "ring-static-ring",
+   "name": "Static Ring",
+   "firstSeen": "22-farron-3",
+   "kind": "Ring",
+   "effect": "10% more lightning damage",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire The Great Bridge",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:22-farron-3-static)"
+  },
+  {
+   "id": "ring-crystalline-loop",
+   "name": "Crystalline Loop",
+   "firstSeen": "21-farron-2",
+   "kind": "Ring",
+   "effect": "10% more magic damage",
+   "from": "On the ground, Road of Sacrifices and Farron Keep, nearest bonfire The Great Bridge",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:21-farron-2-loop)"
+  },
+  {
+   "id": "ring-farron-ring",
+   "name": "Farron Ring",
+   "firstSeen": "23-watchers",
+   "kind": "Ring",
+   "effect": "Weapon skills cost 25% less FP",
+   "from": "A gift from Hawkwood the Deserter",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:23-watchers-hawkwood)"
+  },
+  {
+   "id": "ring-unkindled-warriors",
+   "name": "Unkindled Warriors",
+   "firstSeen": "25-patches",
+   "kind": "Covenant badge",
+   "effect": "5% more physical weapon attack; enemies can drop titanite",
+   "from": "On the ground, Firelink Shrine and the Untended Graves, nearest bonfire Untended Shrine",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:25-patches-badge)"
+  },
+  {
+   "id": "ring-covetous-silver-serpent-ring",
+   "name": "Covetous Silver Serpent Ring",
+   "firstSeen": "25-patches",
+   "kind": "Ring",
+   "effect": "25% more souls from kills",
+   "from": "On the ground, Firelink Shrine and the Untended Graves, nearest bonfire Untended Shrine",
+   "weight": 0.7,
+   "notes": "[Where it is on the route](step:25-patches-serpent)"
+  },
+  {
+   "id": "ring-horsehoof-ring",
+   "name": "Horsehoof Ring",
+   "firstSeen": "25-patches",
+   "kind": "Ring",
+   "effect": "Your kick is 50% better at wearing down guards",
+   "from": "Patches in Firelink Shrine, 4,000 souls. Or: Dropped in Firelink Shrine and the Untended Graves by Unbreakable Patches, once",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:25-patches-horsehoof)"
+  },
+  {
+   "id": "ring-speckled-stoneplate-ring",
+   "name": "Speckled Stoneplate Ring",
+   "firstSeen": "26-lake-1",
+   "kind": "Ring",
+   "effect": "You take 20% less magic, fire, lightning and dark damage",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire High Lord's Antechamber",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:26-lake-1-speckled)"
+  },
+  {
+   "id": "ring-witchs-ring",
+   "name": "Witch's Ring",
+   "firstSeen": "26-lake-1",
+   "kind": "Ring",
+   "effect": "15% more fire damage",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire Smouldering Lake",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:26-lake-1-witch)"
+  },
+  {
+   "id": "ring-izalith-disciples",
+   "name": "Izalith Disciples",
+   "firstSeen": "28-lake-3",
+   "kind": "Covenant badge",
+   "effect": "5% more fire damage; enemies can drop Chaos Remnants",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire Demon Ruins",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:28-lake-3-disciples)"
+  },
+  {
+   "id": "ring-knight-slayers-ring",
+   "name": "Knight Slayer's Ring",
+   "firstSeen": "27-lake-2",
+   "kind": "Ring",
+   "effect": "Enemies lose 50% more stamina when they block you",
+   "from": "Dropped in Catacombs of Carthus and Smouldering Lake by Knight Slayer Tsorig, once",
+   "weight": 2,
+   "notes": "[Where it is on the route](step:27-lake-2-tsorig)"
+  },
+  {
+   "id": "ring-fire-clutch-ring",
+   "name": "Fire Clutch Ring",
+   "firstSeen": "28-lake-3",
+   "kind": "Ring",
+   "effect": "15% more fire damage, but you take 10% more damage",
+   "from": "On the ground, Catacombs of Carthus and Smouldering Lake, nearest bonfire Demon Ruins",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:28-lake-3-clutch)"
+  },
+  {
+   "id": "ring-darkmoon-faithful",
+   "name": "Darkmoon Faithful",
+   "firstSeen": "30-irithyll-2",
+   "kind": "Covenant badge",
+   "effect": "5% more magic damage; enemies can drop Proof of a Concord Kept",
+   "from": "A reward in Irithyll of the Boreal Valley. Or: A gift from Company Captain Yorshka",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:30-irithyll-2-covenant)"
+  },
+  {
+   "id": "ring-darkmoon-ring",
+   "name": "Darkmoon Ring",
+   "firstSeen": "30-irithyll-2",
+   "kind": "Ring",
+   "effect": "Three more attunement slots",
+   "from": "Darkmoon Faithful, for 5 Proof of a Concord Kept and 25,000 souls. Or: A gift from Company Captain Yorshka",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:30-irithyll-2-darkmoon-ring)"
+  },
+  {
+   "id": "ring-magic-clutch-ring",
+   "name": "Magic Clutch Ring",
+   "firstSeen": "30-irithyll-2",
+   "kind": "Ring",
+   "effect": "15% more magic damage, but you take 10% more damage",
+   "from": "On the ground, Irithyll of the Boreal Valley, nearest bonfire Merchant's Caravan",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:30-irithyll-2-clutch-ring)"
+  },
+  {
+   "id": "ring-ring-of-manus",
+   "name": "Ring of Manus",
+   "firstSeen": "30-irithyll-2",
+   "kind": "Ring",
+   "effect": "15% more dark damage",
+   "from": "On the ground, Irithyll of the Boreal Valley, nearest bonfire Merchant's Caravan",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:30-irithyll-2-manus-ring)"
+  },
+  {
+   "id": "ring-ring-of-the-lost",
+   "name": "Ring of the Lost",
+   "firstSeen": "30-irithyll-2",
+   "kind": "Ring",
+   "effect": "2 more strength, dexterity, intelligence, faith and luck",
+   "from": "Aedan, the travelling merchant, 75,000 souls",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:30-irithyll-2-lost-ring)"
+  },
+  {
+   "id": "ring-dark-stoneplate-ring",
+   "name": "Dark Stoneplate Ring",
+   "firstSeen": "32-irithyll-4",
+   "kind": "Ring",
+   "effect": "You take much less dark damage",
+   "from": "On the ground, Irithyll of the Boreal Valley, nearest bonfire Irithyll Cathedral",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:32-irithyll-4-stoneplate)"
+  },
+  {
+   "id": "ring-wood-grain-ring",
+   "name": "Wood Grain Ring",
+   "firstSeen": "32-irithyll-4",
+   "kind": "Ring",
+   "effect": "Your gear wears out more slowly",
+   "from": "Shrine Handmaid in Firelink Shrine, 15,000 souls, after you hand in the Easterner's Ashes",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:32-irithyll-4-wood-grain)"
+  },
+  {
+   "id": "ring-leo-ring",
+   "name": "Leo Ring",
+   "firstSeen": "31-irithyll-3",
+   "kind": "Ring",
+   "effect": "10% more damage on thrusting counter-attacks",
+   "from": "In a chest, Irithyll of the Boreal Valley, nearest bonfire Distant Manor",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:31-irithyll-3-leo)"
+  },
+  {
+   "id": "ring-reversal-ring",
+   "name": "Reversal Ring",
+   "firstSeen": "32-irithyll-4",
+   "kind": "Ring",
+   "effect": "Swaps your character's gestures and movements between male and female",
+   "from": "On the ground, Irithyll of the Boreal Valley, nearest bonfire Irithyll Cathedral",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:32-irithyll-4-reversal)"
+  },
+  {
+   "id": "ring-bellowing-dragoncrest-ring",
+   "name": "Bellowing Dragoncrest Ring",
+   "firstSeen": "33-dungeon-1",
+   "kind": "Ring",
+   "effect": "15% more magic damage",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Irithyll Dungeon",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:33-dungeon-1-window)"
+  },
+  {
+   "id": "ring-dark-clutch-ring",
+   "name": "Dark Clutch Ring",
+   "firstSeen": "33-dungeon-1",
+   "kind": "Ring",
+   "effect": "15% more dark damage, but you take 10% more damage",
+   "from": "Dropped in Irithyll Dungeon and Profaned Capital, once",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:33-dungeon-1-two-chests)"
+  },
+  {
+   "id": "ring-ring-of-the-evil-eye",
+   "name": "Ring of the Evil Eye",
+   "firstSeen": "34-dungeon-2",
+   "kind": "Ring",
+   "effect": "Each enemy you kill gives back some HP",
+   "from": "In a chest, Irithyll Dungeon and Profaned Capital, nearest bonfire Irithyll Dungeon. Or: A gift in Irithyll of the Boreal Valley",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:34-dungeon-2-evil-eye)"
+  },
+  {
+   "id": "ring-journeyman-alchemist",
+   "name": "Journeyman Alchemist",
+   "firstSeen": "35-capital",
+   "kind": "Covenant badge",
+   "effect": "5 more luck; enemies can drop Greater Alchemy Reagents",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Capital",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:35-capital-alchemist)"
+  },
+  {
+   "id": "ring-toxicbite-ring",
+   "name": "Toxicbite Ring",
+   "firstSeen": "35-capital",
+   "kind": "Ring",
+   "effect": "You are immune to toxic",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Capital",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:35-capital-toxicbite)"
+  },
+  {
+   "id": "ring-cursebite-ring",
+   "name": "Cursebite Ring",
+   "firstSeen": "35-capital",
+   "kind": "Ring",
+   "effect": "You are immune to curse",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Capital",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:35-capital-loft)"
+  },
+  {
+   "id": "ring-lightning-clutch-ring",
+   "name": "Lightning Clutch Ring",
+   "firstSeen": "35-capital",
+   "kind": "Ring",
+   "effect": "15% more lightning damage, but you take 10% more damage",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Capital",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:35-capital-roof)"
+  },
+  {
+   "id": "ring-dusk-crown-ring",
+   "name": "Dusk Crown Ring",
+   "firstSeen": "36-labyrinth",
+   "kind": "Ring",
+   "effect": "Spells cost 25% less FP, but you have 20% less max HP",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Labyrinth",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:36-labyrinth-immortal)"
+  },
+  {
+   "id": "ring-covetous-gold-serpent-ring",
+   "name": "Covetous Gold Serpent Ring",
+   "firstSeen": "35-capital",
+   "kind": "Ring",
+   "effect": "Enemies drop items more often",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Labyrinth",
+   "weight": 2,
+   "notes": "[Where it is on the route](step:35-capital-loft)"
+  },
+  {
+   "id": "ring-stone-clutch-ring",
+   "name": "Stone Clutch Ring",
+   "firstSeen": "35-capital",
+   "kind": "Ring",
+   "effect": "15% more physical damage, but you take 10% more damage",
+   "from": "On the ground, Irithyll Dungeon and Profaned Capital, nearest bonfire Profaned Labyrinth",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:35-capital-clutch)"
+  },
+  {
+   "id": "ring-aldrichs-ruby",
+   "name": "Aldrich's Ruby",
+   "firstSeen": "38-anor-londo",
+   "kind": "Ring",
+   "effect": "Landing attacks in a row gives back HP",
+   "from": "Dropped in Consumed King's Garden, 100% chance. Or: Dropped in Irithyll of the Boreal Valley, 100% chance",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:38-anor-londo-ruby)"
+  },
+  {
+   "id": "ring-sun-princess-ring",
+   "name": "Sun Princess Ring",
+   "firstSeen": "39-aldrich",
+   "kind": "Ring",
+   "effect": "Your HP slowly regenerates",
+   "from": "A reward in Irithyll of the Boreal Valley",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:39-aldrich-ring)"
+  },
+  {
+   "id": "ring-shell-of-anse-syen",
+   "name": "Shell of Anse Syen",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "10% more magic damage, FP regen, cheaper sorceries; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:40-shrine-3-shells)"
+  },
+  {
+   "id": "ring-shell-of-grazzt",
+   "name": "Shell of Graz'zt",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "10% more dark damage, attack builds while attacking, cheaper sorceries; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:40-shrine-3-shells)"
+  },
+  {
+   "id": "ring-shell-of-orcus",
+   "name": "Shell of Orcus",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "10% more fire damage, 5% more defences, cheaper conjurations; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:40-shrine-3-shells)"
+  },
+  {
+   "id": "ring-shell-of-gamosh-ra",
+   "name": "Shell of Gamosh-Ra",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "10% more lightning damage, faster stamina recovery, cheaper miracles; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:40-shrine-3-shells)"
+  },
+  {
+   "id": "ring-ring-of-valor",
+   "name": "Ring of Valor",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "7.5% more physical attack, 10 more poise and 10 more stamina recovery",
+   "from": "Clan of Giants, for 5 Broken Manacle and 10,000 souls",
+   "weight": 0.8,
+   "notes": "[Where it is on the route](step:40-shrine-3-altar-giants)"
+  },
+  {
+   "id": "ring-ring-of-devotion",
+   "name": "Ring of Devotion",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "HP regen, 10% more defence and an extra spell slot",
+   "from": "Lloyd's Devout, for 5 Divine Relic and 10,000 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:40-shrine-3-altar-lloyd)"
+  },
+  {
+   "id": "ring-infiltrators-signet",
+   "name": "Infiltrator's Signet",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "Stamina and FP regen, an extra spell slot and 5% more magic damage",
+   "from": "Darkmoon Faithful, for 5 Proof of a Concord Kept and 10,000 souls",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:40-shrine-3-altar-darkmoon)"
+  },
+  {
+   "id": "ring-assassins-insignia",
+   "name": "Assassin’s Insignia",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "Silent steps, softer falls, 10% more stamina and a lighter load",
+   "from": "Assassin's Brotherhood, for 10 Bloody Coin and 10,000 souls",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:40-shrine-3-altar-assassins)"
+  },
+  {
+   "id": "ring-loop-of-the-leech",
+   "name": "Loop of the Leech",
+   "firstSeen": "40-shrine-3",
+   "kind": "Ring",
+   "effect": "HP regen, plus healing when your weapon hits",
+   "from": "Rosaria's Fingers, for 5 Pale Tongue and 10,000 souls",
+   "weight": 0.6,
+   "notes": "[Where it is on the route](step:40-shrine-3-altar-rosaria)"
+  },
+  {
+   "id": "ring-way-of-blue",
+   "name": "Way of Blue",
+   "firstSeen": "04-high-wall-2",
+   "kind": "Covenant badge",
+   "effect": "5% more max HP; enemies can drop random consumables",
+   "from": "Dropped in High Wall of Lothric by High Priestess Emma, once. Or: A gift from High Priestess Emma",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:04-high-wall-2-emma)"
+  },
+  {
+   "id": "ring-ring-of-manipulation",
+   "name": "Ring of Manipulation",
+   "firstSeen": "41-dancer",
+   "kind": "Ring",
+   "effect": "5% more physical damage",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire Lothric Castle",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:41-dancer-glaive)"
+  },
+  {
+   "id": "ring-ring-of-sacrifice",
+   "name": "Ring of Sacrifice",
+   "firstSeen": "42-garden",
+   "kind": "Ring",
+   "effect": "Dying costs you nothing once, then the ring breaks",
+   "from": "Yoel in Firelink Shrine, 5,000 souls. Or: Shrine Handmaid in Firelink Shrine, 3,750 souls, after you hand in the Alchemist's Ashes",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:42-garden-shard)"
+  },
+  {
+   "id": "ring-slumbering-dragoncrest-ring",
+   "name": "Slumbering Dragoncrest Ring",
+   "firstSeen": "42-garden",
+   "kind": "Ring",
+   "effect": "Your movements make no sound",
+   "from": "Orbeck, for 5 Arcane Crystal and 9,000 souls. Or: A gift from Orbeck of Vinheim",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:42-garden-orbeck)"
+  },
+  {
+   "id": "ring-obscuring-ring",
+   "name": "Obscuring Ring",
+   "firstSeen": "42-garden",
+   "kind": "Ring",
+   "effect": "You are hard to see from far away",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire Lothric Castle. Or: A gift from Rosaria, Mother of Rebirth",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:42-garden-rings)"
+  },
+  {
+   "id": "ring-calamity-ring",
+   "name": "Calamity Ring",
+   "firstSeen": "42-garden",
+   "kind": "Ring",
+   "effect": "You take double damage",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire The Consumed King's Garden",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:42-garden-rings)"
+  },
+  {
+   "id": "ring-knights-ring",
+   "name": "Knight's Ring",
+   "firstSeen": "43-castle-1",
+   "kind": "Ring",
+   "effect": "5 more strength",
+   "from": "On the ground, Lothric Castle, nearest bonfire Lothric Castle",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:43-castle-1-barracks)"
+  },
+  {
+   "id": "ring-havels-ring",
+   "name": "Havel's Ring",
+   "firstSeen": "44-castle-2",
+   "kind": "Ring",
+   "effect": "35% more maximum equip load",
+   "from": "Ludleth, for Soul of the Beheaded Knight and 7,500 souls",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:44-castle-2-trade)"
+  },
+  {
+   "id": "ring-red-tearstone-ring",
+   "name": "Red Tearstone Ring",
+   "firstSeen": "44-castle-2",
+   "kind": "Ring",
+   "effect": "20% more attack while your HP is low",
+   "from": "On the ground, Lothric Castle, nearest bonfire Dragon Barracks",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:44-castle-2-tearstone)"
+  },
+  {
+   "id": "ring-battlemage-band",
+   "name": "Battlemage Band",
+   "firstSeen": "44-castle-2",
+   "kind": "Ring",
+   "effect": "15% more physical damage",
+   "from": "On the ground, Lothric Castle, nearest bonfire Dragon Barracks",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:44-castle-2-altar)"
+  },
+  {
+   "id": "ring-ring-of-steel-protection",
+   "name": "Ring of Steel Protection",
+   "firstSeen": "46-archdragon-1",
+   "kind": "Ring",
+   "effect": "You take 25% less physical damage",
+   "from": "On the ground, Archdragon Peak, nearest bonfire Archdragon Peak",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:46-archdragon-1-steel)"
+  },
+  {
+   "id": "ring-thunder-stoneplate-ring",
+   "name": "Thunder Stoneplate Ring",
+   "firstSeen": "46-archdragon-1",
+   "kind": "Ring",
+   "effect": "You take much less lightning damage",
+   "from": "On the ground, Archdragon Peak, nearest bonfire Archdragon Peak",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:46-archdragon-1-thunder)"
+  },
+  {
+   "id": "ring-hornet-ring",
+   "name": "Hornet Ring",
+   "firstSeen": "46-archdragon-1",
+   "kind": "Ring",
+   "effect": "Stronger critical hits",
+   "from": "On the ground, Archdragon Peak, nearest bonfire Archdragon Peak",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:46-archdragon-1-hornet)"
+  },
+  {
+   "id": "ring-band-of-quickening",
+   "name": "Band of Quickening",
+   "firstSeen": "46-archdragon-1",
+   "kind": "Ring",
+   "effect": "Much faster casting, but spells cost twice the FP",
+   "from": "On the ground, Archdragon Peak, nearest bonfire Archdragon Peak",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:46-archdragon-1-yard)"
+  },
+  {
+   "id": "ring-master-alchemist",
+   "name": "Master Alchemist",
+   "firstSeen": "48-archives-1",
+   "kind": "Covenant badge",
+   "effect": "5 more luck, 5% more item discovery; enemies can drop Master Alchemy Reagents",
+   "from": "On the ground, Grand Archives, nearest bonfire Grand Archives",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:48-archives-1-badge)"
+  },
+  {
+   "id": "ring-fleshbite-ring",
+   "name": "Fleshbite Ring",
+   "firstSeen": "48-archives-1",
+   "kind": "Ring",
+   "effect": "More poison, bleed, frost and curse resistance",
+   "from": "On the ground, Grand Archives, nearest bonfire Grand Archives",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:48-archives-1-badge)"
+  },
+  {
+   "id": "ring-scholar-ring",
+   "name": "Scholar Ring",
+   "firstSeen": "48-archives-1",
+   "kind": "Ring",
+   "effect": "More intelligence",
+   "from": "On the ground, Grand Archives, nearest bonfire Grand Archives",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:48-archives-1-scholar)"
+  },
+  {
+   "id": "ring-dragonscale-ring",
+   "name": "Dragonscale Ring",
+   "firstSeen": "51-shrine-4",
+   "kind": "Ring",
+   "effect": "You take 30% less damage from backstabs",
+   "from": "Shrine Handmaid in Firelink Shrine, 10,000 souls, after you hand in the Dragon Chaser's Ashes",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:51-shrine-4-dragonscale)"
+  },
+  {
+   "id": "ring-shell-of-zuggtmoy",
+   "name": "Shell of Zuggtmoy",
+   "firstSeen": "51-shrine-4",
+   "kind": "Ring",
+   "effect": "Blood resistance, 10% more dark damage, 3 luck, cheaper miracles; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:51-shrine-4-shells)"
+  },
+  {
+   "id": "ring-shell-of-polarri",
+   "name": "Shell of Polarri",
+   "firstSeen": "51-shrine-4",
+   "kind": "Ring",
+   "effect": "Frost resistance and attack, stamina damage, cheaper conjurations; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:51-shrine-4-shells)"
+  },
+  {
+   "id": "ring-shell-of-asmodeus",
+   "name": "Shell of Asmodeus",
+   "firstSeen": "51-shrine-4",
+   "kind": "Ring",
+   "effect": "12% more weapon damage and equip load, cheaper swings; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:51-shrine-4-shells)"
+  },
+  {
+   "id": "ring-shell-of-focalor",
+   "name": "Shell of Focalor",
+   "firstSeen": "51-shrine-4",
+   "kind": "Ring",
+   "effect": "10% lightning damage, some defence, better flasks, cheaper sorceries; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:51-shrine-4-shells)"
+  },
+  {
+   "id": "ring-ring-of-the-suns-first-born",
+   "name": "Ring of the Sun's First Born",
+   "firstSeen": "52-moonlight",
+   "kind": "Ring",
+   "effect": "15% more lightning damage",
+   "from": "On the ground, Irithyll of the Boreal Valley, nearest bonfire Realm of Moonlight",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:52-moonlight-sun-ring)"
+  },
+  {
+   "id": "ring-forlorn-dissenters",
+   "name": "Forlorn Dissenters",
+   "firstSeen": "54-ariandel-1",
+   "kind": "Covenant badge",
+   "effect": "5% more dark damage; enemies can drop frozen tears",
+   "from": "On the ground, Painted World of Ariandel, nearest bonfire Snowfield",
+   "weight": 0,
+   "notes": "[Where it is on the route](step:54-ariandel-1-badge)"
+  },
+  {
+   "id": "ring-chillbite-ring",
+   "name": "Chillbite Ring",
+   "firstSeen": "57-friede",
+   "kind": "Ring",
+   "effect": "You are immune to frost",
+   "from": "A reward in Painted World of Ariandel. Or: A gift in Painted World of Ariandel",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:57-friede-ring)"
+  },
+  {
+   "id": "ring-chloranthy-ring-plus-3",
+   "name": "Chloranthy Ring+3",
+   "firstSeen": "62-midir",
+   "kind": "Ring",
+   "effect": "50 more stamina recovery speed",
+   "from": "On the ground, The Ringed City, nearest bonfire Ringed Inner Wall. Or: A reward in The Ringed City",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:62-midir-chloranthy)"
+  },
+  {
+   "id": "ring-life-ring",
+   "name": "Life Ring",
+   "firstSeen": "65-shrine-5",
+   "kind": "Ring",
+   "effect": "10% more max HP",
+   "from": "Shrine Handmaid in Firelink Shrine, 10,000 souls, after you hand in the Dreamchaser Ashes",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:65-shrine-5-handmaid)"
+  },
+  {
+   "id": "ring-priestess-ring",
+   "name": "Priestess Ring",
+   "firstSeen": "65-shrine-5",
+   "kind": "Ring",
+   "effect": "More faith",
+   "from": "Shrine Handmaid in Firelink Shrine, 5,000 souls. Or: Dropped in Firelink Shrine and the Untended Graves by Shrine Handmaid, once",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:65-shrine-5-priestess)"
+  },
+  {
+   "id": "ring-lloyds-shield-ring",
+   "name": "Lloyd's Shield Ring",
+   "firstSeen": "65-shrine-5",
+   "kind": "Ring",
+   "effect": "You take 40% less damage while your HP is full",
+   "from": "Shrine Handmaid in Firelink Shrine, 32,000 souls, after you hand in the Paladin's Ashes",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:65-shrine-5-handmaid)"
+  },
+  {
+   "id": "ring-shell-of-cathbad",
+   "name": "Shell of Cathbad",
+   "firstSeen": "65-shrine-5",
+   "kind": "Ring",
+   "effect": "Magic damage on your roll, 10% more magic, cheaper conjurations; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:65-shrine-5-shells)"
+  },
+  {
+   "id": "ring-shell-of-radnoj",
+   "name": "Shell of Rad'Noj",
+   "firstSeen": "65-shrine-5",
+   "kind": "Ring",
+   "effect": "5% more souls, 10% more magic damage, cheaper miracles; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:65-shrine-5-shells)"
+  },
+  {
+   "id": "ring-shell-of-sabnock",
+   "name": "Shell of Sabnock",
+   "firstSeen": "65-shrine-5",
+   "kind": "Ring",
+   "effect": "10% more physical damage, far more poise, cheaper miracles; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:65-shrine-5-shells)"
+  },
+  {
+   "id": "ring-pontiffs-right-eye",
+   "name": "Pontiff's Right Eye",
+   "firstSeen": "66-statues-1",
+   "kind": "Ring",
+   "effect": "Your attack builds while you keep attacking",
+   "from": "Ludleth, for Soul of the Watchdog and 5,000 souls",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:66-statues-1-held)"
+  },
+  {
+   "id": "ring-pontiffs-left-eye",
+   "name": "Pontiff's Left Eye",
+   "firstSeen": "66-statues-1",
+   "kind": "Ring",
+   "effect": "15% more stamina damage",
+   "from": "Ludleth, for Soul of Boreal Valley Vordt and 5,000 souls",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:66-statues-1-held)"
+  },
+  {
+   "id": "ring-prisoners-chain",
+   "name": "Prisoner's Chain",
+   "firstSeen": "67-statues-2",
+   "kind": "Ring",
+   "effect": "More vigor, endurance and vitality, but you take 10% more damage",
+   "from": "Ludleth, for Soul of the Consumed King and 7,500 souls",
+   "weight": 2,
+   "notes": "[Where it is on the route](step:67-statues-2-king)"
+  },
+  {
+   "id": "ring-blue-tearstone-ring",
+   "name": "Blue Tearstone Ring",
+   "firstSeen": "71-ending-1",
+   "kind": "Ring",
+   "effect": "You take 40% less damage while your HP is low",
+   "from": "Dropped in Grand Archives by Greirat of the Undead Settlement, once. Or: Dropped in Firelink Shrine and the Untended Graves by Greirat of the Undead Settlement, once",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:71-ending-1-tearstone)"
+  },
+  {
+   "id": "ring-life-ring-plus-1",
+   "name": "Life Ring+1",
+   "firstSeen": "72-r2-start",
+   "kind": "Ring",
+   "effect": "12% more max HP",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire Fallen Wyvern, from the second playthrough on",
+   "weight": 1,
+   "notes": "[Where it is on the route](step:72-r2-start-ring)"
+  },
+  {
+   "id": "ring-shell-of-abaddon",
+   "name": "Shell of Abaddon",
+   "firstSeen": "77-r2-farron",
+   "kind": "Ring",
+   "effect": "3% more damage, 30% stronger flasks, 25% more item discovery; one Shell only",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:77-r2-farron-abaddon)"
+  },
+  {
+   "id": "ring-shell-of-malphas",
+   "name": "Shell of Malphas",
+   "firstSeen": "77-r2-farron",
+   "kind": "Ring",
+   "effect": "10% more physical damage, 20 casting speed, cheaper sorceries; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:77-r2-farron-malphas)"
+  },
+  {
+   "id": "ring-shell-of-vepar",
+   "name": "Shell of Vepar",
+   "firstSeen": "77-r2-farron",
+   "kind": "Ring",
+   "effect": "10% more physical damage and absorption, cheaper conjurations; one Shell at a time",
+   "from": "Ludleth, for Soul of a Greater Foe and 7,500 souls",
+   "weight": 0.5,
+   "notes": "[Where it is on the route](step:77-r2-farron-vepar)"
+  },
+  {
+   "id": "ring-ring-of-steel-protection-plus-1",
+   "name": "Ring of Steel Protection+1",
+   "firstSeen": "81-r2-castle",
+   "kind": "Ring",
+   "effect": "You take 12% less physical damage",
+   "from": "On the ground, High Wall of Lothric, nearest bonfire The Consumed King's Garden, from the second playthrough on",
+   "weight": 1.5,
+   "notes": "[Where it is on the route](step:81-r2-castle-ring)"
+  }
+ ]
+}

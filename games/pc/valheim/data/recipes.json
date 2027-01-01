@@ -1,0 +1,3854 @@
+{
+ "id": "recipes",
+ "entries": [
+  {
+   "id": "spear-chitin",
+   "name": "Abyssal Harpoon",
+   "kind": "Weapon",
+   "station": "Workbench, level 2",
+   "needs": "8 Finewood, 30 Chitin, 3 Leather Scraps",
+   "stats": "10 pierce",
+   "firstSeen": "27-open-sea"
+  },
+  {
+   "id": "knife-chitin",
+   "name": "Abyssal Razor",
+   "kind": "Weapon",
+   "station": "Workbench, level 2",
+   "needs": "4 Finewood, 20 Chitin, 2 Leather Scraps",
+   "stats": "20 slash, 20 pierce",
+   "upgrade": "Quality 2: 10 Chitin. Each later level costs more",
+   "firstSeen": "27-open-sea"
+  },
+  {
+   "id": "spear-elderbark",
+   "name": "Ancient Bark Spear",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "4 Troll Hide, 10 Iron, 10 Ancient Bark",
+   "stats": "55 pierce",
+   "upgrade": "Quality 2: 1 Troll Hide, 5 Iron, 5 Ancient Bark. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "pickaxe-antler",
+   "name": "Antler Pickaxe",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "10 Wood, 1 Hard Antler",
+   "stats": "18 pierce, 18 pickaxe",
+   "firstSeen": "04-eikthyr"
+  },
+  {
+   "id": "crossbow-arbalest",
+   "name": "Arbalest",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "10 Wood, 8 Iron, 4 Root",
+   "stats": "200 pierce",
+   "upgrade": "Quality 2: 5 Wood, 4 Iron, 1 Root. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "bow-ashlands",
+   "name": "Ash Fang",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "10 Ashwood, 16 Charred Bone, 5 Flametal, 5 Bonemaw Tooth",
+   "stats": "82 pierce",
+   "upgrade": "Quality 2: 5 Ashwood, 10 Charred Bone, 5 Flametal, 5 Bonemaw Tooth. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "cape-ash",
+   "name": "Ashen Cape",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "6 Asksvin Hide, 2 Morgen Sinew, 5 Flametal",
+   "stats": "12 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "feast-ashlands",
+   "name": "Ashlands Gourmet Bowl",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "3 Cooked Asksvin Tail, 5 Vineberry Cluster, 2 Scorching Medley, 1 Fiery Spice Powder",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "cape-asksvin",
+   "name": "Asksvin Cloak",
+   "kind": "Armour",
+   "station": "Galdr Table, level 2",
+   "needs": "6 Asksvin Hide, 2 Morgen Sinew",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 2 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "saddle-asksvin",
+   "name": "Asksvin Saddle",
+   "kind": "Other",
+   "station": "Black Forge, level 2",
+   "needs": "6 Flametal, 20 Linen Thread, 4 Morgen Sinew",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "shield-banded",
+   "name": "Banded Shield",
+   "kind": "Shield",
+   "station": "Forge, level 2",
+   "needs": "10 Finewood, 8 Iron",
+   "stats": "42 block, ×1.5 parry",
+   "upgrade": "Quality 2: 10 Finewood, 4 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "barley-wine-base",
+   "name": "Barley Wine Base: Fire Resistance",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Barley, 10 Cloudberries",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "bomb-lava",
+   "name": "Basalt Bomb ×5",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Asksvin Hide, 1 Asksvin Bladder, 3 Proustite Powder",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "battleaxe",
+   "name": "Battleaxe",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "30 Ancient Bark, 35 Iron, 4 Leather Scraps",
+   "stats": "70 slash, 40 chop",
+   "upgrade": "Quality 2: 5 Ancient Bark, 15 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "bell",
+   "name": "Bell",
+   "kind": "Other",
+   "station": "Black Forge",
+   "needs": "3 Bell Fragment",
+   "firstSeen": "19-iron-armour"
+  },
+  {
+   "id": "axe-berzerkr",
+   "name": "Berserkir Axes",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "15 Charred Bone, 24 Flametal, 3 Asksvin Hide",
+   "stats": "140 slash, 80 chop",
+   "upgrade": "Quality 2: 15 Flametal, 1 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bomb-bile",
+   "name": "Bile Bomb ×3",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Sap, 1 Bilebag, 3 Resin",
+   "stats": "5 blunt",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "feast-blackforest",
+   "name": "Black Forest Buffet Platter",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "3 Deer Stew, 5 Thistle, 4 Queen's Jam, 1 Woodland Herb Blend",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "atgeir-blackmetal",
+   "name": "Black Metal Atgeir",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "10 Finewood, 30 Black Metal, 5 Linen Thread",
+   "stats": "105 pierce",
+   "upgrade": "Quality 2: 15 Black Metal, 5 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "axe-black-metal",
+   "name": "Black Metal Axe",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "6 Finewood, 20 Black Metal, 5 Linen Thread",
+   "stats": "100 slash, 60 chop",
+   "upgrade": "Quality 2: 10 Black Metal, 5 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "battleaxe-blackmetal",
+   "name": "Black Metal Battleaxe",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "10 Finewood, 30 Black Metal, 5 Linen Thread",
+   "stats": "110 slash, 60 chop",
+   "upgrade": "Quality 2: 15 Black Metal, 5 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "bolt-blackmetal",
+   "name": "Black Metal Bolt ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge, level 2",
+   "needs": "2 Black Metal, 8 Wood, 2 Feathers",
+   "stats": "62 pierce",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "knife-blackmetal",
+   "name": "Black Metal Knife",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "4 Finewood, 10 Black Metal, 5 Linen Thread",
+   "stats": "34 slash, 34 pierce",
+   "upgrade": "Quality 2: 4 Black Metal, 5 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "turret-bolt",
+   "name": "Black Metal Missile ×20",
+   "kind": "Ammunition",
+   "station": "Artisan Table",
+   "needs": "10 Wood, 1 Black Metal",
+   "stats": "120 pierce",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "pickaxe-black-metal",
+   "name": "Black Metal Pickaxe",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "3 Yggdrasil Wood, 25 Black Metal",
+   "stats": "49 pierce, 49 pickaxe",
+   "upgrade": "Quality 2: 1 Yggdrasil Wood, 15 Black Metal. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "shield-blackmetal",
+   "name": "Black Metal Shield",
+   "kind": "Shield",
+   "station": "Forge, level 3",
+   "needs": "10 Finewood, 8 Black Metal, 5 Chain",
+   "stats": "78 block, ×1.5 parry",
+   "upgrade": "Quality 2: 10 Finewood, 4 Black Metal, 2 Chain. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "sword-blackmetal",
+   "name": "Black Metal Sword",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "2 Finewood, 20 Black Metal, 5 Linen Thread",
+   "stats": "95 slash",
+   "upgrade": "Quality 2: 10 Black Metal, 5 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "shield-blackmetal-tower",
+   "name": "Black Metal Tower Shield",
+   "kind": "Shield",
+   "station": "Forge, level 3",
+   "needs": "15 Finewood, 10 Black Metal, 7 Chain",
+   "stats": "104 block",
+   "upgrade": "Quality 2: 10 Finewood, 4 Black Metal, 2 Chain. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "blacksoup",
+   "name": "Black Soup",
+   "kind": "Food",
+   "station": "Cauldron, level 2",
+   "needs": "1 Bloodbag, 1 Honey, 1 Turnip",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "axe-berzerkr-blood",
+   "name": "Bleeding Berserkir Axes",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Berserkir Axes, 5 Flametal, 1 Bloodstone",
+   "stats": "140 slash, 80 chop",
+   "upgrade": "Quality 2: 5 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bomb-blob-poison-elite",
+   "name": "Blob Bomb: Elite Poison",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Corked Vial, 3 Blob Trophy, 3 Resin",
+   "stats": "5 blunt",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "bomb-blob-frost",
+   "name": "Blob Bomb: Frost",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Corked Vial, 1 Drake Trophy, 3 Resin",
+   "stats": "5 blunt",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "bomb-blob-lava",
+   "name": "Blob Bomb: Lava",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Corked Vial, 10 Sulfur, 10 Proustite Powder",
+   "stats": "5 blunt",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bomb-blob-poison",
+   "name": "Blob Bomb: Poison",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Corked Vial, 1 Blob Trophy, 3 Resin",
+   "stats": "5 blunt",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "bomb-blob-morkhalla",
+   "name": "Blob Bomb: Pulp",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Corked Vial, 1 Pulp Trophy, 3 Dead Pulp",
+   "stats": "5 blunt",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bomb-blob-tar",
+   "name": "Blob Bomb: Tar",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Corked Vial, 1 Growth Trophy, 3 Tar",
+   "stats": "5 blunt",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "bow-ashlands-blood",
+   "name": "Blood Fang",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Ash Fang, 5 Flametal, 1 Bloodstone",
+   "stats": "82 pierce",
+   "upgrade": "Quality 2: 5 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "blood-pudding",
+   "name": "Blood Pudding",
+   "kind": "Food",
+   "station": "Cauldron, level 4",
+   "needs": "2 Thistle, 2 Bloodbag, 4 Barley Flour",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "mace-eldner-blood",
+   "name": "Bloodgeon",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Flametal Mace, 8 Flametal, 1 Bloodstone",
+   "stats": "135 blunt",
+   "upgrade": "Quality 2: 8 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "arrow-blood-gold",
+   "name": "Bloodgold Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "1 Bloodgold, 2 Feathers, 8 Timberwood",
+   "stats": "100 pierce",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bolt-blood-gold",
+   "name": "Bloodgold Bolt ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "1 Bloodgold, 8 Timberwood, 2 Feathers",
+   "stats": "92 pierce",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "turret-bolt-blood-gold",
+   "name": "Bloodgold Missile ×20",
+   "kind": "Ammunition",
+   "station": "Artisan Table",
+   "needs": "10 Timberwood, 1 Bloodgold",
+   "stats": "200 pierce",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "catapult-ammo-blood-gold",
+   "name": "Bloodgold Payload ×5",
+   "kind": "Material",
+   "station": "Black Forge",
+   "needs": "2 Ice, 2 Bloodgold, 3 Proustite Powder",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fireworks-blue",
+   "name": "Blue Fireworks",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "1 Basic Fireworks, 1 Blueberries",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "boar-jerky",
+   "name": "Boar Jerky ×2",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "1 Boar Meat, 1 Honey",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "bolt-bone",
+   "name": "Bone Bolt ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "8 Bone Fragments, 2 Feathers",
+   "stats": "32 pierce",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "shield-bone-tower",
+   "name": "Bone Tower Shield",
+   "kind": "Shield",
+   "station": "Workbench, level 3",
+   "needs": "10 Wood, 10 Bone Fragments, 3 Skeleton Trophy",
+   "stats": "32 block",
+   "upgrade": "Quality 2: 5 Wood, 5 Bone Fragments. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "trinket-black-damage-health",
+   "name": "Bracelets of the Brave",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Black Metal, 5 Lox Pelt, 1 Lox Trophy",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "bread",
+   "name": "Bread Dough ×2",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "10 Barley Flour",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "armor-medium-chest-ashlands",
+   "name": "Breastplate of Ask",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "15 Linen Thread, 4 Lox Pelt, 10 Asksvin Hide",
+   "stats": "28 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 2 Lox Pelt, 5 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-gold-chest",
+   "name": "Breastplate of the Protector",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Breastplate of the Protector, 8 Moose Hide, 4 Leather Straps",
+   "stats": "44 armour, +2 a level",
+   "upgrade": "Quality 2: 15 Bloodgold, 3 Moose Hide, 3 Leather Straps. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "trinket-flametal-stamina-health",
+   "name": "Brimstone",
+   "kind": "Trinket",
+   "station": "Black Forge",
+   "needs": "5 Flametal, 5 Sulfur, 1 Molten Core, 1 Morgen Trophy",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bronze",
+   "name": "Bronze",
+   "kind": "Material",
+   "station": "Forge",
+   "needs": "2 Copper, 1 Tin",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "bronze5",
+   "name": "Bronze ×5",
+   "kind": "Material",
+   "station": "Forge",
+   "needs": "10 Copper, 5 Tin",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "atgeir-bronze",
+   "name": "Bronze Atgeir",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "10 Wood, 8 Bronze, 2 Leather Scraps",
+   "stats": "45 pierce",
+   "upgrade": "Quality 2: 4 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "axe-bronze",
+   "name": "Bronze Axe",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "4 Wood, 8 Bronze, 2 Leather Scraps",
+   "stats": "40 slash, 40 chop",
+   "upgrade": "Quality 2: 4 Bronze, 1 Leather Scraps. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "shield-bronze-buckler",
+   "name": "Bronze Buckler",
+   "kind": "Shield",
+   "station": "Forge",
+   "needs": "10 Bronze, 4 Wood",
+   "stats": "16 block, ×2.5 parry",
+   "upgrade": "Quality 2: 5 Bronze, 1 Wood. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "helmet-bronze",
+   "name": "Bronze Helmet",
+   "kind": "Armour",
+   "station": "Forge",
+   "needs": "5 Bronze, 2 Deer Hide",
+   "stats": "8 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mace-bronze",
+   "name": "Bronze Mace",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "4 Wood, 8 Bronze, 3 Leather Scraps",
+   "stats": "35 blunt",
+   "upgrade": "Quality 2: 4 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "bronze-nails",
+   "name": "Bronze Nails ×20",
+   "kind": "Material",
+   "station": "Forge",
+   "needs": "1 Bronze",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "trinket-bronze-stamina",
+   "name": "Bronze Pendant",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Bronze, 1 Bear Trophy, 3 Ruby",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "pickaxe-bronze",
+   "name": "Bronze Pickaxe",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "3 Corewood, 10 Bronze",
+   "stats": "25 pierce, 25 pickaxe",
+   "upgrade": "Quality 2: 1 Corewood, 5 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "armor-bronze-legs",
+   "name": "Bronze Plate Leggings",
+   "kind": "Armour",
+   "station": "Forge",
+   "needs": "5 Bronze, 2 Deer Hide",
+   "stats": "8 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "armor-bronze-chest",
+   "name": "Bronze Plate Tunic",
+   "kind": "Armour",
+   "station": "Forge",
+   "needs": "5 Bronze, 2 Deer Hide",
+   "stats": "8 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "spear-bronze",
+   "name": "Bronze Spear",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "5 Wood, 6 Bronze, 2 Deer Hide",
+   "stats": "35 pierce",
+   "upgrade": "Quality 2: 3 Wood, 4 Bronze, 1 Deer Hide. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "sword-bronze",
+   "name": "Bronze Sword",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "2 Wood, 8 Bronze, 2 Leather Scraps",
+   "stats": "35 slash",
+   "upgrade": "Quality 2: 1 Wood, 4 Bronze, 1 Leather Scraps. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "arrow-bronze",
+   "name": "Bronzehead Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Forge",
+   "needs": "8 Wood, 1 Bronze, 2 Feathers",
+   "stats": "32 pierce",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "sword-slayer-blood",
+   "name": "Brutal Slayer",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Slayer, 15 Flametal, 1 Bloodstone",
+   "stats": "170 slash",
+   "upgrade": "Quality 2: 15 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "knife-butcher",
+   "name": "Butcher Knife",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "2 Wood, 4 Tin",
+   "stats": "1000 true",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "cape-deep-north-mage",
+   "name": "Cape of the Caller",
+   "kind": "Armour",
+   "station": "Galdr Table, level 4",
+   "needs": "6 Seal Pelt, 2 Nornathread, 5 Bloodgold, 15 Refined Eitr",
+   "stats": "12 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Seal Pelt, 1 Nornathread, 2 Bloodgold, 5 Refined Eitr. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "arrow-carapace",
+   "name": "Carapace Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "4 Carapace, 2 Feathers, 8 Wood",
+   "stats": "72 pierce",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "bolt-carapace",
+   "name": "Carapace Bolt ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "2 Carapace, 8 Wood, 2 Feathers",
+   "stats": "72 pierce",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "armor-carapace-chest",
+   "name": "Carapace Breastplate",
+   "kind": "Armour",
+   "station": "Black Forge",
+   "needs": "20 Carapace, 3 Scale Hide, 5 Iron, 4 Refined Eitr",
+   "stats": "32 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Carapace, 1 Scale Hide, 2 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "shield-carapace-buckler",
+   "name": "Carapace Buckler",
+   "kind": "Shield",
+   "station": "Black Forge",
+   "needs": "16 Carapace, 3 Scale Hide, 10 Refined Eitr",
+   "stats": "78 block, ×2.5 parry",
+   "upgrade": "Quality 2: 8 Carapace, 3 Scale Hide, 3 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "armor-carapace-legs",
+   "name": "Carapace Greaves",
+   "kind": "Armour",
+   "station": "Black Forge",
+   "needs": "20 Carapace, 3 Scale Hide, 5 Iron, 4 Refined Eitr",
+   "stats": "32 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Carapace, 1 Scale Hide, 2 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "helmet-carapace",
+   "name": "Carapace Helmet",
+   "kind": "Armour",
+   "station": "Black Forge",
+   "needs": "16 Carapace, 3 Scale Hide, 2 Mandible, 4 Refined Eitr",
+   "stats": "32 armour, +2 a level",
+   "upgrade": "Quality 2: 8 Carapace, 1 Scale Hide, 2 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "shield-carapace",
+   "name": "Carapace Shield",
+   "kind": "Shield",
+   "station": "Black Forge",
+   "needs": "20 Carapace, 3 Scale Hide, 10 Refined Eitr",
+   "stats": "96 block, ×1.5 parry",
+   "upgrade": "Quality 2: 10 Carapace, 3 Scale Hide, 3 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "spear-carapace",
+   "name": "Carapace Spear",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "10 Yggdrasil Wood, 4 Carapace, 2 Mandible",
+   "stats": "115 pierce",
+   "upgrade": "Quality 2: 5 Yggdrasil Wood, 4 Carapace, 1 Mandible. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "carrot-soup",
+   "name": "Carrot Soup",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "1 Mushroom, 3 Carrot",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "armor-gold-chest-uncooked",
+   "name": "Cast: Breastplate of the Protector",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Breastplate of the Protector, 8 Moose Hide, 4 Leather Straps",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-medium-chest-uncooked",
+   "name": "Cast: Chestpiece of the Vanguard",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "12 Bloodgold, 1 Mould: Chestpiece of the Vanguard, 8 Elaking Hair Bundle, 4 Leather Straps",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "staff-orb-of-ahri",
+   "name": "Cast: Echo Spike",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "10 Bloodgold, 4 Nornathread, 1 Frostfire Essence, 1 Mould: Echo Spike",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "helmet-gold-mage-uncooked",
+   "name": "Cast: Headdress of the Caller",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "2 Moose Sinew, 1 Mould: Headdress of the Caller, 1 Moose Trophy, 3 Nornathread",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "helmet-gold-uncooked",
+   "name": "Cast: Helmet of the Protector",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Helmet of the Protector, 4 Moose Hide",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "helmet-gold-medium-uncooked",
+   "name": "Cast: Hood of the Vanguard",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "5 Seal Pelt, 1 Mould: Hood of the Vanguard, 5 Moose Hide, 1 Moose Sinew",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "blood-gold-key-uncooked",
+   "name": "Cast: Intricate Key",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "5 Bloodgold, 1 Mould: Intricate Key",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "staff-thunder-blood",
+   "name": "Cast: Lightning Strike",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "10 Bloodgold, 5 Nornathread, 1 Thunderblood Essence, 1 Mould: Lightning Strike",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "atgeir-gold-uncooked",
+   "name": "Cast: Nord Atgeir",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Atgeir, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "axe-gold-uncooked",
+   "name": "Cast: Nord Axe",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Axe, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bow-gold-uncooked",
+   "name": "Cast: Nord Bow",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Bow, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "shield-buckler-gold-uncooked",
+   "name": "Cast: Nord Buckler",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "10 Bloodgold, 1 Mould: Nord Buckler, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "crossbow-gold-uncooked",
+   "name": "Cast: Nord Crossbow",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Crossbow, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "knife-gold-uncooked",
+   "name": "Cast: Nord Dagger",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Dagger, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "battleaxe-gold-uncooked",
+   "name": "Cast: Nord Greataxe",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Greataxe, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "shield-tower-gold-uncooked",
+   "name": "Cast: Nord Greatshield",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Greatshield, 20 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "thsword-gold-uncooked",
+   "name": "Cast: Nord Greatsword",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Greatsword, 2 Frozen Branch",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fistweapon-gold-uncooked",
+   "name": "Cast: Nord Knucklechains",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Knucklechains, 2 Long Claws",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "mace-gold-uncooked",
+   "name": "Cast: Nord Mace",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Mace, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "shield-round-gold-uncooked",
+   "name": "Cast: Nord Shield",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "15 Bloodgold, 1 Mould: Nord Shield, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sledge-gold-uncooked",
+   "name": "Cast: Nord Sledge",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Sledge, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "spear-gold-uncooked",
+   "name": "Cast: Nord Spear",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Spear, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sword-gold-uncooked",
+   "name": "Cast: Nord Sword",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Sword, 10 Timberwood",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "staff-frost-orbs",
+   "name": "Cast: Northern Vengeance",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "10 Ice, 5 Nornathread, 1 Hexen Trophy, 1 Mould: Northern Vengeance",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-mage-chest-uncooked",
+   "name": "Cast: Robes of the Caller",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "6 Bloodgold, 1 Mould: Robes of the Caller, 6 Moose Hide, 5 Nornathread",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "staff-spirit-caller",
+   "name": "Cast: Spirit Caller",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "8 Frozen Branch, 5 Nornathread, 1 Moose Trophy, 1 Mould: Spirit Caller",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-mage-legs-uncooked",
+   "name": "Cast: Trousers of the Caller",
+   "kind": "Material",
+   "station": "Galdr Table, level 3",
+   "needs": "6 Bloodgold, 1 Mould: Trousers of the Caller, 6 Moose Hide, 5 Nornathread",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-legs-uncooked",
+   "name": "Cast: Trousers of the Protector",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Trousers of the Protector, 8 Moose Hide, 4 Leather Straps",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-medium-legs-uncooked",
+   "name": "Cast: Trousers of the Vanguard",
+   "kind": "Material",
+   "station": "Black Forge, level 4",
+   "needs": "12 Bloodgold, 1 Mould: Trousers of the Vanguard, 8 Elaking Hair Bundle, 4 Seal Pelt",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "helmet-celebration",
+   "name": "Celebratory Cap",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "2 Deer Hide, 1 Bronze, 1 Bear Hide, 1 Amber Pearl",
+   "stats": "1 armour, +2 a level",
+   "upgrade": "Quality 2: 1 Deer Hide, 1 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "ceramic-plate",
+   "name": "Ceramic Plate ×5",
+   "kind": "Material",
+   "station": "Artisan Table, level 2",
+   "needs": "5 Black Marble",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "arrow-charred",
+   "name": "Charred Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "4 Charred Bone, 2 Feathers, 8 Ashwood",
+   "stats": "82 pierce",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bolt-charred",
+   "name": "Charred Bolt ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "2 Charred Bone, 8 Ashwood, 2 Feathers",
+   "stats": "82 pierce",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-gold-medium-chest",
+   "name": "Chestpiece of the Vanguard",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "12 Bloodgold, 1 Mould: Chestpiece of the Vanguard, 8 Elaking Hair Bundle, 4 Leather Straps",
+   "stats": "34 armour, +2 a level",
+   "upgrade": "Quality 2: 6 Bloodgold, 4 Elaking Hair Bundle, 2 Leather Straps. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "club",
+   "name": "Club",
+   "kind": "Weapon",
+   "station": "None",
+   "needs": "6 Wood",
+   "stats": "12 blunt",
+   "upgrade": "Quality 2: 5 Bone Fragments. Each later level costs more"
+  },
+  {
+   "id": "fishing-bait-cave",
+   "name": "Cold Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Fenring Trophy",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "cooked-egg",
+   "name": "Cooked Egg",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "1 Egg",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "knife-copper",
+   "name": "Copper Knife",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "2 Wood, 8 Copper",
+   "stats": "12 slash, 12 pierce",
+   "upgrade": "Quality 2: 4 Copper, 8 Greydwarf Eye. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "helmet-crown-of-valheim",
+   "name": "Crown of Valheim",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "5 Bloodgold, 1 Crown Jewel",
+   "stats": "50 armour, +2 a level",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bow",
+   "name": "Crude Bow",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "10 Wood, 8 Leather Scraps",
+   "stats": "22 pierce",
+   "upgrade": "Quality 2: 5 Wood, 4 Leather Scraps, 1 Deer Hide. Each later level costs more"
+  },
+  {
+   "id": "battleaxe-crystal",
+   "name": "Crystal Battleaxe",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "40 Ancient Bark, 30 Silver, 10 Crystal",
+   "stats": "90 slash, 30 spirit, 50 chop",
+   "upgrade": "Quality 2: 5 Ancient Bark, 15 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "trinket-silver-resist",
+   "name": "Crystal Heart",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Silver, 5 Crystal, 1 Stone Golem Trophy",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "cultivator",
+   "name": "Cultivator",
+   "kind": "Tool",
+   "station": "Forge",
+   "needs": "5 Corewood, 5 Bronze",
+   "upgrade": "Quality 2: 1 Corewood, 1 Bronze. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "fireworks-cyan",
+   "name": "Cyan Fireworks",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "1 Basic Fireworks, 1 Greydwarf Eye",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "staff-skeleton",
+   "name": "Dead Raiser",
+   "kind": "Weapon",
+   "station": "Galdr Table",
+   "needs": "10 Bone Fragments, 16 Refined Eitr, 4 Skeleton Trophy",
+   "upgrade": "Quality 2: 5 Bone Fragments, 8 Refined Eitr, 2 Skeleton Trophy. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "cape-deer-hide",
+   "name": "Deer Hide Cape",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "4 Deer Hide, 5 Bone Fragments",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 4 Deer Hide, 5 Bone Fragments. Each later level costs more"
+  },
+  {
+   "id": "deer-stew",
+   "name": "Deer Stew",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "1 Cooked Deer Meat, 1 Blueberries, 1 Carrot",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "sledge-demolisher",
+   "name": "Demolisher",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "10 Yggdrasil Wood, 20 Iron, 10 Refined Eitr",
+   "stats": "145 blunt",
+   "upgrade": "Quality 2: 2 Yggdrasil Wood, 15 Iron, 2 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "helmet-drake",
+   "name": "Drake Helmet",
+   "kind": "Armour",
+   "station": "Forge",
+   "needs": "20 Silver, 2 Wolf Pelt, 2 Drake Trophy",
+   "stats": "20 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "bow-draugr-fang",
+   "name": "Draugr Fang",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "10 Ancient Bark, 20 Silver, 2 Deer Hide, 10 Guck",
+   "stats": "47 pierce, 5 poison",
+   "upgrade": "Quality 2: 5 Ancient Bark, 10 Silver, 2 Deer Hide, 2 Guck. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "staff-lightning",
+   "name": "Dundr",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 2",
+   "needs": "10 Ashwood, 4 Flametal, 3 Celestial Feather, 1 Bloodstone",
+   "stats": "20 lightning",
+   "upgrade": "Quality 2: 5 Ashwood, 2 Flametal, 3 Celestial Feather, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "lantern",
+   "name": "Dvergr Lantern",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "2 Bronze, 1 Surtling Core, 1 Crystal",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "sword-fire",
+   "name": "Dyrnwyn",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Dyrnwyn Hilt Fragment, 1 Dyrnwyn Blade Fragment, 1 Dyrnwyn Tip Fragment, 20 Flametal, 1 Bloodstone",
+   "stats": "145 slash, 10 fire",
+   "upgrade": "Quality 2: 10 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "axe-early",
+   "name": "Early Axes",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "4 Wood, 1 Curious Axe Head, 1 Mysterious Axe Head",
+   "stats": "30 slash, 35 chop",
+   "upgrade": "Quality 2: 2 Wood, 2 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "staff-orb-of-ahri-upgrade",
+   "name": "Echo Spike",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 3",
+   "needs": "10 Bloodgold, 4 Nornathread, 1 Frostfire Essence",
+   "upgrade": "Quality 2: 5 Bloodgold, 2 Nornathread, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "helmet-mage",
+   "name": "Eitr-weave Hood",
+   "kind": "Armour",
+   "station": "Galdr Table",
+   "needs": "16 Linen Thread, 15 Refined Eitr, 2 Iron",
+   "stats": "16 armour, +2 a level",
+   "upgrade": "Quality 2: 8 Linen Thread, 5 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "armor-mage-chest",
+   "name": "Eitr-weave Robe",
+   "kind": "Armour",
+   "station": "Galdr Table",
+   "needs": "20 Linen Thread, 20 Refined Eitr, 10 Feathers, 5 Scale Hide",
+   "stats": "16 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 5 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "armor-mage-legs",
+   "name": "Eitr-weave Trousers",
+   "kind": "Armour",
+   "station": "Galdr Table",
+   "needs": "20 Linen Thread, 20 Refined Eitr, 10 Scale Hide",
+   "stats": "16 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 5 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "bomb-dynamite",
+   "name": "Ember Charge ×10",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "2 Seal Pelt, 1 Embers",
+   "firstSeen": "76-voyage-two"
+  },
+  {
+   "id": "trinket-black-stamina",
+   "name": "Evasion Mantle",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Black Metal, 1 Fuling Berserker Trophy, 10 Linen Thread",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "bomb-siege",
+   "name": "Explosive Payload ×5",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "2 Asksvin Hide, 2 Sulfur, 3 Proustite Powder",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "eyescream",
+   "name": "Eyescream",
+   "kind": "Food",
+   "station": "Cauldron, level 3",
+   "needs": "3 Greydwarf Eye, 1 Freeze Gland",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "spear-wolf-fang",
+   "name": "Fang Spear",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "10 Ancient Bark, 4 Wolf Fang, 2 Leather Scraps, 2 Silver",
+   "stats": "75 pierce",
+   "upgrade": "Quality 2: 5 Ancient Bark, 2 Wolf Fang, 1 Leather Scraps, 1 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "cape-feather",
+   "name": "Feather Cape",
+   "kind": "Armour",
+   "station": "Galdr Table",
+   "needs": "10 Feathers, 5 Scale Hide, 20 Refined Eitr",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 2 Feathers, 5 Scale Hide, 3 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "armor-fenrir-chest",
+   "name": "Fenris Coat",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "20 Fenris Hair, 5 Wolf Pelt, 10 Leather Scraps",
+   "stats": "10 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Fenris Hair, 3 Wolf Pelt, 4 Leather Scraps. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "helmet-fenrir",
+   "name": "Fenris Hood",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "20 Fenris Hair, 2 Wolf Pelt, 1 Cultist Trophy",
+   "stats": "10 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Fenris Hair, 4 Wolf Pelt. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "armor-fenrir-legs",
+   "name": "Fenris Leggings",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "20 Fenris Hair, 5 Wolf Pelt, 10 Leather Scraps",
+   "stats": "10 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Fenris Hair, 3 Wolf Pelt, 4 Leather Scraps. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "fiery-svinstew",
+   "name": "Fiery Svinstew",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "1 Asksvin Tail, 2 Vineberry Cluster, 1 Smoke Puff",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bow-fine-wood",
+   "name": "Finewood Bow",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "10 Finewood, 10 Corewood, 2 Deer Hide",
+   "stats": "32 pierce",
+   "upgrade": "Quality 2: 5 Finewood, 5 Corewood, 2 Deer Hide. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "trinket-chitin-swim",
+   "name": "Fins of Destiny",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Chitin, 5 Serpent Scale, 1 Serpent Trophy",
+   "firstSeen": "27-open-sea"
+  },
+  {
+   "id": "arrow-fire",
+   "name": "Fire Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench, level 2",
+   "needs": "8 Wood, 8 Resin, 2 Feathers",
+   "stats": "11 pierce, 22 fire"
+  },
+  {
+   "id": "fish-soup",
+   "name": "Fish Soup",
+   "kind": "Food",
+   "station": "Cauldron, level 7",
+   "needs": "3 Raw Fish, 2 Kale, 2 Ice",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fish-wraps",
+   "name": "Fish Wraps",
+   "kind": "Food",
+   "station": "Cauldron, level 4",
+   "needs": "2 Cooked Fish, 4 Barley Flour",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "helmet-fishing-hat",
+   "name": "Fishing Hat",
+   "kind": "Armour",
+   "station": "Workbench",
+   "needs": "1 Perch, 1 Pike, 1 Tuna, 1 Tetra, 1 Trollfish, 1 Giant Herring, 1 Grouper, 1 Coral Cod, 1 Anglerfish, 1 Northern Salmon, 1 Magmafish, 1 Pufferfish",
+   "stats": "8 armour, +4 a level",
+   "upgrade": "Quality 2: 1 Perch, 1 Pike, 1 Tuna, 1 Tetra, 1 Trollfish, 1 Giant Herring, 1 Grouper, 1 Coral Cod, 1 Anglerfish, 1 Northern Salmon, 1 Magmafish, 1 Pufferfish. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-flametal-chest",
+   "name": "Flametal Breastplate",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "20 Flametal, 3 Asksvin Hide, 5 Charred Bone, 1 Morgen Heart",
+   "stats": "38 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Flametal, 1 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-flametal-legs",
+   "name": "Flametal Greaves",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "20 Flametal, 3 Asksvin Hide, 5 Charred Bone",
+   "stats": "38 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Flametal, 1 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "helmet-flametal",
+   "name": "Flametal Helmet",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "16 Flametal, 3 Asksvin Hide, 2 Charred Bone, 4 Refined Eitr",
+   "stats": "38 armour, +2 a level",
+   "upgrade": "Quality 2: 8 Flametal, 1 Asksvin Hide, 2 Refined Eitr. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "mace-eldner",
+   "name": "Flametal Mace",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "10 Charred Bone, 15 Flametal, 5 Sulfur, 3 Asksvin Hide",
+   "stats": "135 blunt",
+   "upgrade": "Quality 2: 5 Charred Bone, 8 Flametal, 3 Sulfur, 2 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "turret-bolt-flametal",
+   "name": "Flametal Missile ×20",
+   "kind": "Ammunition",
+   "station": "Artisan Table",
+   "needs": "10 Ashwood, 1 Flametal",
+   "stats": "140 pierce",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "shield-flametal",
+   "name": "Flametal Shield",
+   "kind": "Shield",
+   "station": "Black Forge, level 3",
+   "needs": "10 Ashwood, 8 Flametal, 2 Asksvin Hide",
+   "stats": "114 block, ×1.5 parry",
+   "upgrade": "Quality 2: 10 Ashwood, 4 Flametal, 2 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "shield-flametal-tower",
+   "name": "Flametal Tower Shield",
+   "kind": "Shield",
+   "station": "Black Forge, level 3",
+   "needs": "15 Ashwood, 10 Flametal, 5 Asksvin Hide",
+   "stats": "140 block",
+   "upgrade": "Quality 2: 10 Ashwood, 4 Flametal, 2 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "fist-fenrir-claw",
+   "name": "Flesh Rippers",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "10 Fenris Hair, 6 Fenris Claw, 10 Silver",
+   "stats": "60 slash",
+   "upgrade": "Quality 2: 1 Fenris Hair, 1 Fenris Claw, 1 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "axe-flint",
+   "name": "Flint Axe",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "4 Wood, 6 Flint",
+   "stats": "20 slash, 30 chop",
+   "upgrade": "Quality 2: 3 Flint, 2 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "knife-flint",
+   "name": "Flint Knife",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "2 Wood, 4 Flint, 2 Leather Scraps",
+   "stats": "5 slash, 5 pierce",
+   "upgrade": "Quality 2: 2 Flint. Each later level costs more"
+  },
+  {
+   "id": "spear-flint",
+   "name": "Flint Spear",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "5 Wood, 10 Flint, 2 Leather Scraps",
+   "stats": "20 pierce",
+   "upgrade": "Quality 2: 3 Wood, 5 Flint, 1 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "arrow-flint",
+   "name": "Flinthead Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench, level 2",
+   "needs": "8 Wood, 2 Flint, 2 Feathers",
+   "stats": "27 pierce"
+  },
+  {
+   "id": "arrow-frost",
+   "name": "Frost Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench, level 4",
+   "needs": "8 Wood, 4 Obsidian, 2 Feathers, 1 Freeze Gland",
+   "stats": "26 pierce, 52 frost",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "atgeir-gold-frost-fire",
+   "name": "Frostfire Atgeir",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Atgeir, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "148 pierce, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "axe-gold-frost-fire",
+   "name": "Frostfire Axe",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Axe, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "144 slash, 12 fire, 88 frost, 90 chop",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bow-gold-frost-fire",
+   "name": "Frostfire Bow",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Bow, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "68 pierce, 12 fire, 88 frost, 10 spirit",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "crossbow-gold-frost-fire",
+   "name": "Frostfire Crossbow",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Crossbow, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "232 pierce, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "knife-gold-frost-fire",
+   "name": "Frostfire Dagger",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Dagger, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "62 slash, 62 pierce, 10 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "battleaxe-gold-frost-fire",
+   "name": "Frostfire Greataxe",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Greataxe, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "154 slash, 12 fire, 88 frost, 90 chop",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "thsword-gold-frost-fire",
+   "name": "Frostfire Greatsword",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Greatsword, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "186 slash, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fist-gold-frost-fire",
+   "name": "Frostfire Knucklechains",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Knucklechains, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "80 blunt, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "mace-gold-frost-fire",
+   "name": "Frostfire Mace",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Mace, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "142 blunt, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sledge-gold-frost-fire",
+   "name": "Frostfire Sledge",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Sledge, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "200 blunt, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "spear-gold-frost-fire",
+   "name": "Frostfire Spear",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Spear, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "148 pierce, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sword-gold-frost-fire",
+   "name": "Frostfire Sword",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Sword, 20 Bloodgold, 1 Frostfire Essence",
+   "stats": "138 slash, 12 fire, 88 frost",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frostfire Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "mace-silver",
+   "name": "Frostner",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "10 Ancient Bark, 30 Silver, 5 Ymir Flesh, 5 Freeze Gland",
+   "stats": "35 blunt, 40 frost, 20 spirit",
+   "upgrade": "Quality 2: 15 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "fishing-bait-deep-north",
+   "name": "Frosty Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Drake Trophy",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "grappling-hook",
+   "name": "Grappling Hook",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "10 Yggdrasil Wood, 10 Refined Eitr, 4 Mandible, 1 Hook",
+   "stats": "10 pierce",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "catapult-payload-grausten",
+   "name": "Grausten Payload ×5",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "10 Grausten",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "fireworks-green",
+   "name": "Green Fireworks",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "1 Basic Fireworks, 1 Guck",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "hammer",
+   "name": "Hammer",
+   "kind": "Tool",
+   "station": "None",
+   "needs": "3 Wood, 2 Stone",
+   "upgrade": "Quality 2: 1 Wood, 1 Stone. Each later level costs more"
+  },
+  {
+   "id": "helmet-berserker",
+   "name": "Headdress of the Bear",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Bear Hide, 1 Bear Trophy",
+   "stats": "7 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Bear Hide. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "helmet-gold-mage",
+   "name": "Headdress of the Caller",
+   "kind": "Armour",
+   "station": "Galdr Table, level 3",
+   "needs": "2 Moose Sinew, 1 Mould: Headdress of the Caller, 1 Moose Trophy, 3 Nornathread",
+   "stats": "22 armour, +2 a level",
+   "upgrade": "Quality 2: 1 Moose Sinew, 2 Nornathread. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "trinket-bronze-health",
+   "name": "Heart of the Forest",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Bronze, 5 Ancient Seed, 1 Greydwarf Shaman Trophy",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "feast-mountains",
+   "name": "Hearty Mountain Logger's Stew",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "2 Wolf Skewer, 3 Onion Soup, 4 Carrot, 1 Mountain Peak Pepper Powder",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "fishing-bait-ocean",
+   "name": "Heavy Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Serpent Trophy",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "helmet-gold",
+   "name": "Helmet of the Protector",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Helmet of the Protector, 4 Moose Hide",
+   "stats": "44 armour, +2 a level",
+   "upgrade": "Quality 2: 15 Bloodgold, 3 Moose Hide. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "atgeir-himmin-afl",
+   "name": "Himminafl",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "10 Yggdrasil Wood, 15 Refined Eitr, 5 Silver, 2 Mandible",
+   "stats": "85 pierce, 40 lightning",
+   "upgrade": "Quality 2: 15 Refined Eitr, 5 Silver, 2 Mandible. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "hoe",
+   "name": "Hoe",
+   "kind": "Tool",
+   "station": "Workbench",
+   "needs": "5 Wood, 2 Stone",
+   "upgrade": "Quality 2: 1 Wood, 1 Stone. Each later level costs more"
+  },
+  {
+   "id": "helmet-medium-ashlands",
+   "name": "Hood of Ask",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "15 Linen Thread, 4 Lox Pelt, 10 Asksvin Hide",
+   "stats": "28 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 2 Lox Pelt, 5 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "helmet-mage-ashlands",
+   "name": "Hood of Embla",
+   "kind": "Armour",
+   "station": "Galdr Table, level 2",
+   "needs": "16 Linen Thread, 15 Refined Eitr, 2 Asksvin Hide",
+   "stats": "19 armour, +2 a level",
+   "upgrade": "Quality 2: 8 Linen Thread, 5 Refined Eitr. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "helmet-gold-medium",
+   "name": "Hood of the Vanguard",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "5 Seal Pelt, 1 Mould: Hood of the Vanguard, 5 Moose Hide, 1 Moose Sinew",
+   "stats": "34 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Seal Pelt, 3 Moose Hide, 1 Moose Sinew. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fishing-bait-ashlands",
+   "name": "Hot Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Warrior Trophy",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bow-huntsman",
+   "name": "Huntsman Bow",
+   "kind": "Weapon",
+   "station": "Forge",
+   "needs": "10 Finewood, 20 Iron, 10 Feathers, 2 Deer Hide",
+   "stats": "42 pierce",
+   "upgrade": "Quality 2: 5 Finewood, 10 Iron, 5 Feathers, 2 Deer Hide. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "atgeir-iron",
+   "name": "Iron Atgeir",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "10 Wood, 30 Iron, 2 Leather Scraps",
+   "stats": "65 pierce",
+   "upgrade": "Quality 2: 15 Iron, 1 Leather Scraps. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "axe-iron",
+   "name": "Iron Axe",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "4 Wood, 20 Iron, 2 Leather Scraps",
+   "stats": "60 slash, 50 chop",
+   "upgrade": "Quality 2: 10 Iron, 1 Leather Scraps. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "bolt-iron",
+   "name": "Iron Bolt ×20",
+   "kind": "Ammunition",
+   "station": "Black Forge",
+   "needs": "8 Wood, 1 Iron, 2 Feathers",
+   "stats": "42 pierce",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "trinket-iron-health",
+   "name": "Iron Brooch",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Iron, 5 Ancient Bark, 1 Leech Trophy",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "shield-iron-buckler",
+   "name": "Iron Buckler",
+   "kind": "Shield",
+   "station": "Forge, level 2",
+   "needs": "10 Iron, 4 Ancient Bark",
+   "stats": "28 block, ×2.5 parry",
+   "upgrade": "Quality 2: 5 Iron, 1 Ancient Bark. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "armor-iron-legs",
+   "name": "Iron Greaves",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "20 Iron, 2 Deer Hide",
+   "stats": "14 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "helmet-iron",
+   "name": "Iron Helmet",
+   "kind": "Armour",
+   "station": "Forge",
+   "needs": "20 Iron, 2 Deer Hide",
+   "stats": "14 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "mace-iron",
+   "name": "Iron Mace",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "4 Wood, 20 Iron, 3 Leather Scraps",
+   "stats": "55 blunt",
+   "upgrade": "Quality 2: 10 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "iron-nails",
+   "name": "Iron Nails ×10",
+   "kind": "Material",
+   "station": "Forge",
+   "needs": "1 Iron",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "pickaxe-iron",
+   "name": "Iron Pickaxe",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "3 Corewood, 20 Iron",
+   "stats": "33 pierce, 33 pickaxe",
+   "upgrade": "Quality 2: 1 Corewood, 10 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "armor-iron-chest",
+   "name": "Iron Scale Mail",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "20 Iron, 2 Deer Hide",
+   "stats": "14 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "sledge-iron",
+   "name": "Iron Sledge",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "10 Ancient Bark, 30 Iron, 4 Ymir Flesh, 1 Draugr Elite Trophy",
+   "stats": "55 blunt",
+   "upgrade": "Quality 2: 2 Ancient Bark, 15 Iron, 2 Ymir Flesh. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "sword-iron",
+   "name": "Iron Sword",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "2 Wood, 20 Iron, 3 Leather Scraps",
+   "stats": "55 slash",
+   "upgrade": "Quality 2: 1 Wood, 10 Iron, 2 Leather Scraps. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "shield-iron-tower",
+   "name": "Iron Tower Shield",
+   "kind": "Shield",
+   "station": "Forge, level 2",
+   "needs": "15 Finewood, 10 Iron",
+   "stats": "52 block",
+   "upgrade": "Quality 2: 10 Finewood, 5 Iron. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "arrow-iron",
+   "name": "Ironhead Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Forge, level 2",
+   "needs": "8 Wood, 1 Iron, 2 Feathers",
+   "stats": "42 pierce",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "trinket-flametal-eitr",
+   "name": "Jörmundling",
+   "kind": "Trinket",
+   "station": "Black Forge",
+   "needs": "5 Flametal, 5 Refined Eitr, 1 Bloodstone, 1 Fallen Valkyrie Trophy",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "axe-jotun-bane",
+   "name": "Jotun Bane",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "5 Yggdrasil Wood, 15 Iron, 3 Bilebag, 10 Refined Eitr",
+   "stats": "80 slash, 40 poison, 70 chop",
+   "upgrade": "Quality 2: 10 Iron, 1 Bilebag, 1 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mace-eldner-nature",
+   "name": "Klossen",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Flametal Mace, 8 Flametal, 1 Jade",
+   "stats": "135 blunt, 10 poison",
+   "upgrade": "Quality 2: 8 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sword-krom",
+   "name": "Krom",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "30 Iron, 20 Bronze, 5 Scale Hide",
+   "stats": "150 slash",
+   "upgrade": "Quality 2: 15 Iron, 10 Bronze, 5 Scale Hide. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "helmet-leather",
+   "name": "Leather Helmet",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "6 Deer Hide",
+   "stats": "2 armour, +2 a level",
+   "upgrade": "Quality 2: 6 Deer Hide, 5 Bone Fragments. Each later level costs more"
+  },
+  {
+   "id": "armor-leather-legs",
+   "name": "Leather Trousers",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "6 Deer Hide",
+   "stats": "2 armour, +2 a level",
+   "upgrade": "Quality 2: 6 Deer Hide, 5 Bone Fragments. Each later level costs more"
+  },
+  {
+   "id": "armor-leather-chest",
+   "name": "Leather Tunic",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "6 Deer Hide",
+   "stats": "2 armour, +2 a level",
+   "upgrade": "Quality 2: 6 Deer Hide, 5 Bone Fragments. Each later level costs more"
+  },
+  {
+   "id": "staff-thunder-blood-upgrade",
+   "name": "Lightning Strike",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 3",
+   "needs": "10 Bloodgold, 5 Nornathread, 1 Thunderblood Essence",
+   "stats": "300 lightning",
+   "upgrade": "Quality 2: 5 Bloodgold, 2 Nornathread, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "cape-linen",
+   "name": "Linen Cape",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "20 Linen Thread, 1 Silver",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 4 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "lingon-dricka",
+   "name": "Lingonberry Juice",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "5 Lingonberries, 5 Ice",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-berserker-legs",
+   "name": "Loincloth of the Bear",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Bear Hide, 4 Blueberries",
+   "stats": "7 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Bear Hide, 1 Blueberries. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "cape-lox",
+   "name": "Lox Cape",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "6 Lox Pelt, 2 Silver",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 2 Lox Pelt. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "helmet-lox",
+   "name": "Lox Fur Hood",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "4 Lox Pelt, 4 Bone Fragments, 2 Writhan Roots",
+   "stats": "16 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Lox Pelt, 2 Bone Fragments, 1 Writhan Roots. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "armor-lox-chest",
+   "name": "Lox Fur Jacket",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Lox Pelt, 8 Bone Fragments, 2 Root",
+   "stats": "16 armour, +2 a level",
+   "upgrade": "Quality 2: 6 Lox Pelt, 4 Bone Fragments, 1 Root. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "armor-lox-legs",
+   "name": "Lox Fur Trousers",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Lox Pelt, 8 Bone Fragments, 2 Root",
+   "stats": "16 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Lox Pelt, 4 Bone Fragments, 1 Root. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "sadle-lox",
+   "name": "Lox Saddle",
+   "kind": "Other",
+   "station": "Workbench",
+   "needs": "10 Leather Scraps, 20 Linen Thread, 15 Black Metal",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "marinated-greens",
+   "name": "Marinated Greens",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "3 Sap, 2 Magecap, 2 Fiddlehead, 2 Smoke Puff",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "mashed-meat",
+   "name": "Mashed Meat",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "1 Asksvin Tail, 1 Volture Meat, 1 Fiddlehead",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "mead-base-tamer",
+   "name": "Mead Base: Animal Whispers",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "5 Onion, 10 Carrot, 1 Pungent Pebbles",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "mead-base-bug-repellent",
+   "name": "Mead Base: Anti-Sting",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Cloudberries, 3 Grouper, 1 Fragrant Bundle",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "mead-base-bzerker",
+   "name": "Mead base: Berserkir",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Mushroom, 10 Yellow Mushroom, 1 Toadstool",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "mead-base-frost-resist",
+   "name": "Mead Base: Frost Resistance",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 5 Thistle, 2 Bloodbag, 1 Greydwarf Eye",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "mead-base-light-foot",
+   "name": "Mead Base: Lightfoot",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "2 Scale Hide, 5 Feathers, 5 Magecap",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mead-base-eitr-lingering",
+   "name": "Mead Base: Lingering Eitr",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Sap, 10 Vineberry Cluster, 10 Magecap",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mead-base-health-lingering",
+   "name": "Mead Base: Lingering Health",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Sap, 10 Vineberry Cluster, 10 Smoke Puff",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "mead-base-stamina-lingering",
+   "name": "Mead Base: Lingering Stamina",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Sap, 10 Cloudberries, 10 Jotun Puffs",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mead-base-health-major",
+   "name": "Mead Base: Major Healing",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 4 Blood Clot, 5 Royal Jelly",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mead-base-health-medium",
+   "name": "Mead Base: Medium Healing",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 4 Bloodbag, 10 Raspberries, 1 Dandelion",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "mead-base-stamina-medium",
+   "name": "Mead Base: Medium Stamina",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 10 Cloudberries, 10 Yellow Mushroom",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "mead-base-eitr-minor",
+   "name": "Mead Base: Minor Eitr",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 5 Sap, 2 Jotun Puffs, 5 Magecap",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mead-base-health-minor",
+   "name": "Mead Base: Minor Healing",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 5 Blueberries, 10 Raspberries, 1 Dandelion",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mead-base-stamina-minor",
+   "name": "Mead Base: Minor Stamina",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 10 Raspberries, 10 Yellow Mushroom",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mead-base-poison-resist",
+   "name": "Mead Base: Poison Resistance",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 5 Thistle, 1 Neck Tail, 10 Coal",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mead-base-hasty",
+   "name": "Mead base: Ratatosk",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 10 Blueberries, 1 Cured Squirrel Hamstring",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mead-base-tasty",
+   "name": "Mead Base: Tasty",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Honey, 10 Raspberries, 5 Blueberries",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mead-base-strength",
+   "name": "Mead Base: Troll Endurance",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "2 Trollfish, 10 Honey, 1 Powdered Dragon Eggshells",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "mead-base-swimmer",
+   "name": "Mead Base: Vananidir",
+   "kind": "Material",
+   "station": "Mead Ketill",
+   "needs": "10 Dandelion, 2 Perch, 1 Fresh Seaweed",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "moose-kebab",
+   "name": "Meat In Bread ×2",
+   "kind": "Food",
+   "station": "Cauldron, level 7",
+   "needs": "1 Moose Meat, 2 Kale, 1 Oat Flour, 2 Lingonberries",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "meatballs-mashed-poteitr",
+   "name": "Meatballs and Poteitr",
+   "kind": "Food",
+   "station": "Cauldron, level 7",
+   "needs": "1 Moose Meat, 2 Lingonberries, 2 Poteitr",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "mechanical-spring",
+   "name": "Mechanical Spring",
+   "kind": "Material",
+   "station": "Artisan Table",
+   "needs": "1 Refined Eitr, 3 Iron",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "mince-meat-sauce",
+   "name": "Minced Meat Sauce",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "1 Boar Meat, 1 Neck Tail, 1 Carrot",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "sword-mistwalker",
+   "name": "Mistwalker",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "3 Finewood, 15 Iron, 10 Refined Eitr, 3 Wisp",
+   "stats": "75 slash, 40 frost",
+   "upgrade": "Quality 2: 10 Iron, 5 Refined Eitr, 1 Wisp. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "fishing-bait-mistlands",
+   "name": "Misty Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Lox Trophy",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "cape-deep-north",
+   "name": "Moose Hide Cape",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "6 Moose Hide, 2 Moose Sinew, 5 Bloodgold",
+   "stats": "12 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Moose Hide, 1 Moose Sinew, 2 Bloodgold. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "saddle-moose",
+   "name": "Moose Saddle",
+   "kind": "Other",
+   "station": "Black Forge, level 2",
+   "needs": "4 Bloodgold, 5 Seal Pelt, 5 Timberwood, 15 Linen Thread",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fishing-bait-forest",
+   "name": "Mossy Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Troll Trophy",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "shocklate-smoothie",
+   "name": "Muckshake",
+   "kind": "Food",
+   "station": "Cauldron, level 2",
+   "needs": "1 Ooze, 2 Raspberries, 2 Blueberries",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "mushroom-omelette",
+   "name": "Mushroom Omelette",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "3 Egg, 3 Jotun Puffs",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "feast-mistlands",
+   "name": "Mushrooms Galore á la Mistlands",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "1 Misthare Supreme, 3 Cooked Seeker Meat, 1 Yggdrasil Porridge, 1 Herbs of the Hidden Hills",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "trinket-blood-gold-health",
+   "name": "Neckstabber",
+   "kind": "Trinket",
+   "station": "Black Forge",
+   "needs": "5 Bloodgold, 5 Long Claws, 1 Moose Trophy",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "arrow-needle",
+   "name": "Needle Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench, level 4",
+   "needs": "4 Needle, 2 Feathers",
+   "stats": "62 pierce",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "sword-niedhogg",
+   "name": "Nidhögg",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "3 Charred Bone, 12 Flametal, 2 Asksvin Hide",
+   "stats": "135 slash",
+   "upgrade": "Quality 2: 10 Flametal, 2 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sword-niedhogg-blood",
+   "name": "Nidhögg the Bleeding",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nidhögg, 6 Flametal, 1 Bloodstone",
+   "stats": "135 slash",
+   "upgrade": "Quality 2: 6 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sword-niedhogg-nature",
+   "name": "Nidhögg the Primal",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nidhögg, 6 Flametal, 1 Jade",
+   "stats": "135 slash, 10 poison",
+   "upgrade": "Quality 2: 6 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sword-niedhogg-lightning",
+   "name": "Nidhögg the Thundering",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nidhögg, 6 Flametal, 1 Iolite",
+   "stats": "135 slash, 10 lightning",
+   "upgrade": "Quality 2: 6 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "trinket-iron-stamina",
+   "name": "Nimble Anklet",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Iron, 5 Withered Bone, 1 Surtling Trophy",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "atgeir-gold",
+   "name": "Nord Atgeir",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Atgeir, 10 Timberwood",
+   "stats": "182 pierce",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "axe-gold",
+   "name": "Nord Axe",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Axe, 10 Timberwood",
+   "stats": "176 slash, 90 chop",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bow-gold",
+   "name": "Nord Bow",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Bow, 10 Timberwood",
+   "stats": "100 pierce, 10 spirit",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "shield-buckler-gold",
+   "name": "Nord Buckler",
+   "kind": "Shield",
+   "station": "Black Forge, level 4",
+   "needs": "10 Bloodgold, 1 Mould: Nord Buckler, 10 Timberwood",
+   "stats": "88 block, ×2.5 parry",
+   "upgrade": "Quality 2: 5 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "crossbow-gold",
+   "name": "Nord Crossbow",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Crossbow, 10 Timberwood",
+   "stats": "264 pierce",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "knife-gold",
+   "name": "Nord Dagger",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Dagger, 10 Timberwood",
+   "stats": "75 slash, 75 pierce",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "battleaxe-gold",
+   "name": "Nord Greataxe",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Greataxe, 10 Timberwood",
+   "stats": "188 slash, 90 chop",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "shield-tower-gold",
+   "name": "Nord Greatshield",
+   "kind": "Shield",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Greatshield, 20 Timberwood",
+   "stats": "158 block",
+   "upgrade": "Quality 2: 10 Bloodgold, 10 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "thsword-gold",
+   "name": "Nord Greatsword",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Greatsword, 2 Frozen Branch",
+   "stats": "210 slash",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Frozen Branch. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fistweapon-gold",
+   "name": "Nord Knucklechains",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Knucklechains, 10 Timberwood",
+   "stats": "114 blunt",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "mace-gold",
+   "name": "Nord Mace",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Mace, 10 Timberwood",
+   "stats": "170 blunt",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "shield-round-gold",
+   "name": "Nord Shield",
+   "kind": "Shield",
+   "station": "Black Forge, level 4",
+   "needs": "15 Bloodgold, 1 Mould: Nord Shield, 10 Timberwood",
+   "stats": "132 block, ×1.5 parry",
+   "upgrade": "Quality 2: 8 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sledge-gold",
+   "name": "Nord Sledge",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Sledge, 10 Timberwood",
+   "stats": "225 blunt",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "spear-gold",
+   "name": "Nord Spear",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Spear, 10 Timberwood",
+   "stats": "170 pierce",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sword-gold",
+   "name": "Nord Sword",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Nord Sword, 10 Timberwood",
+   "stats": "170 slash",
+   "upgrade": "Quality 2: 10 Bloodgold, 5 Timberwood. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "feast-deep-north",
+   "name": "Northern Morning Fare",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "3 Cooked Moose Meat, 5 Poteitr, 2 Oat Flour, 1 Seasoning of the Gourd",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "staff-frost-orbs-upgrade",
+   "name": "Northern Vengeance",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 3",
+   "needs": "10 Ice, 5 Nornathread, 1 Hexen Trophy",
+   "upgrade": "Quality 2: 5 Ice, 2 Nornathread. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "oat-milk",
+   "name": "Oat Milk",
+   "kind": "Food",
+   "station": "Mead Ketill",
+   "needs": "5 Oats, 5 Ice",
+   "firstSeen": "72-ashlands-workshop-two"
+  },
+  {
+   "id": "oatmeal-lingonberry-jam",
+   "name": "Oatmeal",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "2 Oats, 2 Lingonberries, 1 Oat Milk",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "arrow-obsidian",
+   "name": "Obsidian Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench, level 3",
+   "needs": "8 Wood, 4 Obsidian, 2 Feathers",
+   "stats": "52 pierce",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "onionsoup",
+   "name": "Onion Soup",
+   "kind": "Food",
+   "station": "Cauldron, level 2",
+   "needs": "3 Onion",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "bomb-ooze",
+   "name": "Ooze Bomb ×5",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "5 Leather Scraps, 5 Ooze, 3 Resin",
+   "stats": "5 blunt",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "oven-pancake",
+   "name": "Oven Pancake Batter",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Moose Meat, 2 Poteitr, 2 Lingonberries, 2 Oat Flour",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-padded-cuirass",
+   "name": "Padded Cuirass",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "10 Iron, 20 Linen Thread",
+   "stats": "26 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Iron, 10 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "armor-padded-greaves",
+   "name": "Padded Greaves",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "10 Iron, 20 Linen Thread",
+   "stats": "26 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Iron, 10 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "helmet-padded",
+   "name": "Padded Helmet",
+   "kind": "Armour",
+   "station": "Forge",
+   "needs": "10 Iron, 15 Linen Thread",
+   "stats": "26 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Iron, 10 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "pancakes",
+   "name": "Pancakes ×3",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "1 Oat Milk, 2 Oat Flour, 2 Egg, 2 Blueberries",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-berserker-chest",
+   "name": "Patterns of the Bear",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Bear Hide, 2 Bear Paw, 4 Blueberries",
+   "stats": "7 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Bear Hide, 1 Blueberries. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "fist-bjorn-claw",
+   "name": "Paws of the Bear",
+   "kind": "Weapon",
+   "station": "Workbench, level 2",
+   "needs": "2 Bear Hide, 2 Bear Paw, 4 Leather Scraps",
+   "stats": "25 slash",
+   "upgrade": "Quality 2: 2 Bear Hide, 2 Leather Scraps. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "feast-plains",
+   "name": "Plains Pie Picnic",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "3 Bread, 2 Lox Meat Pie, 5 Cloudberries, 1 Grasslands Herbalist Harvest",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "arrow-poison",
+   "name": "Poison Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench, level 3",
+   "needs": "8 Wood, 4 Obsidian, 2 Feathers, 2 Ooze",
+   "stats": "26 pierce, 52 poison",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "mace-needle",
+   "name": "Porcupine",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "5 Finewood, 20 Iron, 5 Needle, 10 Linen Thread",
+   "stats": "50 blunt, 45 pierce",
+   "upgrade": "Quality 2: 2 Iron, 2 Needle. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "axe-berzerkr-nature",
+   "name": "Primal Berserkir Axes",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Berserkir Axes, 5 Flametal, 1 Jade",
+   "stats": "140 slash, 10 poison, 80 chop",
+   "upgrade": "Quality 2: 5 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sword-slayer-nature",
+   "name": "Primal Slayer",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Slayer, 15 Flametal, 1 Jade",
+   "stats": "170 slash, 10 poison",
+   "upgrade": "Quality 2: 15 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "pulled-bear",
+   "name": "Pulled Bear",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "1 Cooked Bear Meat, 2 Carrot, 1 Blueberries",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "trinket-carapace-eitr",
+   "name": "Pulsating Earrings",
+   "kind": "Trinket",
+   "station": "Black Forge",
+   "needs": "5 Carapace, 5 Refined Eitr, 1 Gjall Trophy",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "fireworks-purple",
+   "name": "Purple Fireworks",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "1 Basic Fireworks, 1 Turnip",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "queens-jam",
+   "name": "Queen's Jam ×4",
+   "kind": "Food",
+   "station": "Cauldron",
+   "needs": "8 Raspberries, 6 Blueberries",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "armor-rags-legs",
+   "name": "Rag Trousers",
+   "kind": "Armour",
+   "station": "Workbench",
+   "needs": "5 Leather Scraps",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 5 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "armor-rags-chest",
+   "name": "Rag Tunic",
+   "kind": "Armour",
+   "station": "Workbench",
+   "needs": "5 Leather Scraps",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 5 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "fish1",
+   "name": "Raw Fish",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Perch, 1 Pike, 1 Tuna, 1 Tetra, 1 Trollfish, 1 Giant Herring, 1 Grouper, 1 Coral Cod, 1 Anglerfish, 1 Northern Salmon, 1 Magmafish, 1 Pufferfish",
+   "firstSeen": "29-fishing-one"
+  },
+  {
+   "id": "kale-chips",
+   "name": "Raw Kale Chips ×4",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "12 Kale",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fireworks-red",
+   "name": "Red Fireworks",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "1 Basic Fireworks, 1 Raspberries",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "trinket-scale-stamina-damage",
+   "name": "Resounding Shackle",
+   "kind": "Trinket",
+   "station": "Black Forge",
+   "needs": "5 Refined Eitr, 5 Scale Hide, 1 Mandible, 1 Seeker Trophy",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "crossbow-ripper",
+   "name": "Ripper",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "10 Ashwood, 8 Flametal, 2 Morgen Sinew, 4 Bonemaw Tooth",
+   "stats": "220 pierce",
+   "upgrade": "Quality 2: 5 Ashwood, 4 Flametal, 1 Morgen Sinew, 4 Bonemaw Tooth. Each later level costs more",
+   "firstSeen": "37-mountain-workshop"
+  },
+  {
+   "id": "armor-mage-chest-ashlands",
+   "name": "Robes of Embla",
+   "kind": "Armour",
+   "station": "Galdr Table, level 2",
+   "needs": "20 Linen Thread, 20 Refined Eitr, 10 Asksvin Hide, 5 Flametal",
+   "stats": "19 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 5 Refined Eitr, 2 Flametal. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-gold-mage-chest",
+   "name": "Robes of the Caller",
+   "kind": "Armour",
+   "station": "Galdr Table, level 3",
+   "needs": "6 Bloodgold, 1 Mould: Robes of the Caller, 6 Moose Hide, 5 Nornathread",
+   "stats": "22 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Bloodgold, 3 Moose Hide, 3 Nornathread. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bow-ashlands-nature",
+   "name": "Root Fang",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Ash Fang, 5 Flametal, 1 Jade",
+   "stats": "82 pierce, 10 poison",
+   "upgrade": "Quality 2: 5 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-root-chest",
+   "name": "Root Harnesk",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "10 Root, 10 Ancient Bark, 2 Deer Hide",
+   "stats": "8 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Root, 5 Ancient Bark. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "armor-root-legs",
+   "name": "Root Leggings",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "10 Root, 10 Ancient Bark, 2 Deer Hide",
+   "stats": "8 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Root, 5 Ancient Bark. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "helmet-root",
+   "name": "Root Mask",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "10 Root, 10 Ancient Bark, 4 Leather Scraps",
+   "stats": "8 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Root, 5 Ancient Bark. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "crossbow-ripper-nature",
+   "name": "Root Ripper",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Ripper, 8 Flametal, 1 Jade",
+   "stats": "220 pierce, 10 poison",
+   "upgrade": "Quality 2: 8 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "feast-oceans",
+   "name": "Sailor's Bounty",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "5 Cooked Fish, 4 Thistle, 2 Cooked Serpent Meat, 1 Seafarer's Herbs",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "salad",
+   "name": "Salad ×3",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "3 Jotun Puffs, 3 Onion, 3 Cloudberries",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "sausages",
+   "name": "Sausages ×4",
+   "kind": "Food",
+   "station": "Cauldron, level 2",
+   "needs": "4 Entrails, 1 Boar Meat, 1 Thistle",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "scorching-medley",
+   "name": "Scorching Medley ×3",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "3 Jotun Puffs, 3 Onion, 3 Fiddlehead",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sword-slayer-lightning",
+   "name": "Scourging Slayer",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Slayer, 15 Flametal, 1 Iolite",
+   "stats": "170 slash, 10 lightning",
+   "upgrade": "Quality 2: 15 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "scythe",
+   "name": "Scythe",
+   "kind": "Weapon",
+   "station": "Forge, level 2",
+   "needs": "1 Scythe Handle, 6 Silver",
+   "upgrade": "Quality 2: 5 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "seal-soup",
+   "name": "Seal Meat Soup",
+   "kind": "Food",
+   "station": "Cauldron, level 7",
+   "needs": "2 Seal Blubber, 2 Kale, 2 Ice",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "dvergr-key",
+   "name": "Sealbreaker",
+   "kind": "Other",
+   "station": "Galdr Table",
+   "needs": "9 Sealbreaker Fragment",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "seeker-aspic",
+   "name": "Seeker Aspic ×2",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "2 Seeker Meat, 2 Magecap, 2 Royal Jelly",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "shield-serpentscale",
+   "name": "Serpent Scale Shield",
+   "kind": "Shield",
+   "station": "Forge, level 3",
+   "needs": "10 Finewood, 4 Iron, 8 Serpent Scale",
+   "stats": "60 block",
+   "upgrade": "Quality 2: 10 Finewood, 2 Iron, 4 Serpent Scale. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "serpent-stew",
+   "name": "Serpent Stew",
+   "kind": "Food",
+   "station": "Cauldron, level 2",
+   "needs": "1 Mushroom, 1 Cooked Serpent Meat, 2 Honey",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "sharpening-stone",
+   "name": "Sharpening Stone",
+   "kind": "Material",
+   "station": "Stonecutter",
+   "needs": "5 Stone",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "shield-core",
+   "name": "Shield Core",
+   "kind": "Material",
+   "station": "Artisan Table, level 2",
+   "needs": "1 Black Core, 1 Surtling Core, 5 Ceramic Plate",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "shield-roots",
+   "name": "Shield of Roots",
+   "kind": "Shield",
+   "station": "Workbench, level 2",
+   "needs": "10 Finewood, 1 Writhan Roots",
+   "stats": "48 block, ×1.5 parry",
+   "upgrade": "Quality 2: 5 Finewood, 2 Writhan Roots. Each later level costs more",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "arrow-silver",
+   "name": "Silver Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Forge, level 3",
+   "needs": "8 Wood, 1 Silver, 2 Feathers",
+   "stats": "52 pierce, 20 spirit",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "knife-silver",
+   "name": "Silver Knife",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "2 Wood, 10 Silver, 3 Leather Scraps, 2 Iron",
+   "stats": "25 slash, 25 pierce, 12 spirit",
+   "upgrade": "Quality 2: 1 Wood, 5 Silver, 1 Leather Scraps, 1 Iron. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "shield-silver",
+   "name": "Silver Shield",
+   "kind": "Shield",
+   "station": "Forge, level 3",
+   "needs": "10 Finewood, 8 Silver",
+   "stats": "60 block, ×1.5 parry",
+   "upgrade": "Quality 2: 10 Finewood, 4 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "sword-silver",
+   "name": "Silver Sword",
+   "kind": "Weapon",
+   "station": "Forge, level 3",
+   "needs": "2 Wood, 40 Silver, 3 Leather Scraps, 5 Iron",
+   "stats": "75 slash, 30 spirit",
+   "upgrade": "Quality 2: 1 Wood, 20 Silver, 1 Leather Scraps, 3 Iron. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "sizzling-berry-broth",
+   "name": "Sizzling Berry Broth",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "3 Sap, 2 Fiddlehead, 2 Vineberry Cluster",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "knife-skoll-and-hati",
+   "name": "Skoll and Hati",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "4 Finewood, 10 Iron, 10 Black Metal",
+   "stats": "45 slash, 45 pierce",
+   "upgrade": "Quality 2: 4 Iron, 4 Black Metal. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "battleaxe-skull-splittur",
+   "name": "Skull Splittur",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "30 Iron, 15 Yggdrasil Wood, 10 Refined Eitr",
+   "stats": "130 slash, 70 chop",
+   "upgrade": "Quality 2: 15 Iron, 5 Yggdrasil Wood. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "sword-slayer",
+   "name": "Slayer",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "30 Flametal, 5 Asksvin Hide, 3 Morgen Sinew",
+   "stats": "170 slash",
+   "upgrade": "Quality 2: 15 Flametal, 5 Asksvin Hide, 3 Morgen Sinew. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bomb-smoke",
+   "name": "Smoke Bomb ×10",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "1 Smoke Puff, 1 Asksvin Bladder",
+   "stats": "5 blunt",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "smoked-fish",
+   "name": "Smoked Fish",
+   "kind": "Food",
+   "station": "Cauldron, level 7",
+   "needs": "1 Raw Fish, 1 Kale, 1 Poteitr",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "smoked-moose-meat",
+   "name": "Smoked Moose Meat",
+   "kind": "Food",
+   "station": "Cauldron, level 7",
+   "needs": "1 Moose Meat, 2 Kale",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "snow-shovel",
+   "name": "Snow Shovel",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "5 Finewood, 4 Flametal, 2 Embers",
+   "upgrade": "Quality 2: 1 Finewood, 10 Flametal. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "snowball",
+   "name": "Snowball ×10",
+   "kind": "Weapon",
+   "station": "None",
+   "needs": "5 Ice",
+   "stats": "5 blunt, 10 frost",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sparkling-shroomshake",
+   "name": "Sparkling Shroomshake",
+   "kind": "Food",
+   "station": "Cauldron, level 6",
+   "needs": "4 Sap, 2 Vineberry Cluster, 2 Smoke Puff, 2 Magecap",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "spice-induced-marmalade",
+   "name": "Spicy Marmalade",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "3 Vineberry Cluster, 1 Honey, 1 Fiddlehead",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "bow-spine-snap",
+   "name": "Spinesnap",
+   "kind": "Weapon",
+   "station": "Black Forge",
+   "needs": "10 Finewood, 40 Bone Fragments, 10 Refined Eitr",
+   "stats": "72 pierce, 5 spirit",
+   "upgrade": "Quality 2: 5 Finewood, 20 Bone Fragments. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "staff-spirit-caller-upgrade",
+   "name": "Spirit Caller",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 3",
+   "needs": "8 Frozen Branch, 5 Nornathread, 1 Moose Trophy",
+   "upgrade": "Quality 2: 4 Frozen Branch, 2 Nornathread. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "spear-splitner",
+   "name": "Splitnir",
+   "kind": "Weapon",
+   "station": "Black Forge, level 3",
+   "needs": "10 Ashwood, 6 Flametal, 2 Asksvin Hide, 3 Bonemaw Tooth",
+   "stats": "135 pierce",
+   "upgrade": "Quality 2: 5 Ashwood, 6 Flametal, 1 Asksvin Hide, 3 Bonemaw Tooth. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "spear-splitner-blood",
+   "name": "Splitnir the Bleeding",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Splitnir, 6 Flametal, 1 Bloodstone",
+   "stats": "135 pierce",
+   "upgrade": "Quality 2: 6 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "spear-splitner-nature",
+   "name": "Splitnir the Primal",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Splitnir, 6 Flametal, 1 Jade",
+   "stats": "135 pierce, 10 poison",
+   "upgrade": "Quality 2: 6 Flametal, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "spear-splitner-lightning",
+   "name": "Splitnir the Storming",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Splitnir, 6 Flametal, 1 Iolite",
+   "stats": "135 pierce, 10 lightning",
+   "upgrade": "Quality 2: 6 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "staff-fireball",
+   "name": "Staff of Embers",
+   "kind": "Weapon",
+   "station": "Galdr Table",
+   "needs": "20 Yggdrasil Wood, 4 Surtling Core, 16 Refined Eitr",
+   "stats": "120 blunt, 120 fire",
+   "upgrade": "Quality 2: 10 Yggdrasil Wood, 2 Surtling Core, 8 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "staff-clusterbomb",
+   "name": "Staff of Fracturing",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 2",
+   "needs": "15 Charred Bone, 5 Ashwood, 8 Proustite Powder",
+   "stats": "12 blunt, 12 fire",
+   "upgrade": "Quality 2: 5 Charred Bone, 3 Ashwood, 1 Proustite Powder. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "staff-ice-shards",
+   "name": "Staff of Frost",
+   "kind": "Weapon",
+   "station": "Galdr Table",
+   "needs": "20 Yggdrasil Wood, 4 Freeze Gland, 16 Refined Eitr",
+   "stats": "30 frost",
+   "upgrade": "Quality 2: 10 Yggdrasil Wood, 2 Freeze Gland, 8 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "staff-shield",
+   "name": "Staff of Protection",
+   "kind": "Weapon",
+   "station": "Galdr Table",
+   "needs": "20 Yggdrasil Wood, 4 Blood Clot, 16 Refined Eitr",
+   "upgrade": "Quality 2: 10 Yggdrasil Wood, 2 Blood Clot, 8 Refined Eitr. Each later level costs more",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "staff-green-roots",
+   "name": "Staff of the Wild",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 2",
+   "needs": "15 Ashwood, 10 Fiddlehead, 3 Celestial Feather, 1 Jade",
+   "stats": "20 blunt, 20 poison",
+   "upgrade": "Quality 2: 5 Ashwood, 2 Fiddlehead, 3 Celestial Feather, 1 Jade. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "sledge-stagbreaker",
+   "name": "Stagbreaker",
+   "kind": "Weapon",
+   "station": "Workbench, level 2",
+   "needs": "20 Corewood, 5 Deer Trophy, 2 Leather Scraps",
+   "stats": "20 blunt, 5 pierce",
+   "upgrade": "Quality 2: 5 Corewood, 2 Deer Trophy, 1 Leather Scraps, 10 Bone Fragments. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "fishing-bait-swamp",
+   "name": "Sticky Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Abomination Trophy",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "fishing-bait-plains",
+   "name": "Stingy Fishing Bait ×20",
+   "kind": "Ammunition",
+   "station": "Food Preparation Table",
+   "needs": "20 Fishing Bait, 1 Fuling Trophy",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "axe-stone",
+   "name": "Stone Axe",
+   "kind": "Weapon",
+   "station": "None",
+   "needs": "5 Wood, 4 Stone",
+   "stats": "15 slash, 20 chop",
+   "upgrade": "Quality 2: 2 Stone. Each later level costs more"
+  },
+  {
+   "id": "bow-ashlands-lightning",
+   "name": "Storm Fang",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Ash Fang, 5 Flametal, 1 Iolite",
+   "stats": "82 pierce, 10 lightning",
+   "upgrade": "Quality 2: 5 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "crossbow-ripper-lightning",
+   "name": "Storm Ripper",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Ripper, 8 Flametal, 1 Iolite",
+   "stats": "220 pierce, 10 lightning",
+   "upgrade": "Quality 2: 8 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "mace-eldner-lightning",
+   "name": "Storm Star",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Flametal Mace, 8 Flametal, 1 Iolite",
+   "stats": "135 blunt, 10 lightning",
+   "upgrade": "Quality 2: 8 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "feast-swamps",
+   "name": "Swamp Dweller's Delight",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "8 Sausages, 4 Bloodbag, 2 Turnip Stew, 1 Woodland Herb Blend",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "atgeir-gold-blood-lightning",
+   "name": "Thunderblood Atgeir",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Atgeir, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "192 pierce, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "axe-gold-blood-lightning",
+   "name": "Thunderblood Axe",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Axe, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "186 slash, 45 lightning, 90 chop",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "bow-gold-blood-lightning",
+   "name": "Thunderblood Bow",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Bow, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "110 pierce, 45 lightning, 10 spirit",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "crossbow-gold-blood-lightning",
+   "name": "Thunderblood Crossbow",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Crossbow, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "274 pierce, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "knife-gold-blood-lightning",
+   "name": "Thunderblood Dagger",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Dagger, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "80 slash, 80 pierce, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "battleaxe-gold-blood-lightning",
+   "name": "Thunderblood Greataxe",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Greataxe, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "198 slash, 45 lightning, 90 chop",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "thsword-gold-blood-lightning",
+   "name": "Thunderblood Greatsword",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Greatsword, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "220 slash, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "fist-gold-blood-lightning",
+   "name": "Thunderblood Knucklechains",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Knucklechains, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "122 blunt, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "mace-gold-blood-lightning",
+   "name": "Thunderblood Mace",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Mace, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "180 blunt, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sledge-gold-blood-lightning",
+   "name": "Thunderblood Sledge",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Sledge, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "235 blunt, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "spear-gold-blood-lightning",
+   "name": "Thunderblood Spear",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Spear, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "180 pierce, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "sword-gold-blood-lightning",
+   "name": "Thunderblood Sword",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Nord Sword, 20 Bloodgold, 1 Thunderblood Essence",
+   "stats": "180 slash, 45 lightning",
+   "upgrade": "Quality 2: 10 Bloodgold, 1 Thunderblood Essence. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "axe-berzerkr-lightning",
+   "name": "Thundering Berserkir Axes",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Berserkir Axes, 5 Flametal, 1 Iolite",
+   "stats": "140 slash, 10 lightning, 80 chop",
+   "upgrade": "Quality 2: 5 Flametal, 1 Iolite. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "torch",
+   "name": "Torch",
+   "kind": "Weapon",
+   "station": "None",
+   "needs": "1 Wood, 1 Resin",
+   "stats": "4 blunt, 15 fire"
+  },
+  {
+   "id": "cape-troll-hide",
+   "name": "Troll Hide Cape",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "10 Troll Hide, 10 Bone Fragments",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 5 Troll Hide, 5 Bone Fragments. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "helmet-troll-leather",
+   "name": "Troll Leather Hood",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Troll Hide, 3 Bone Fragments",
+   "stats": "6 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Troll Hide, 1 Bone Fragments. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "armor-troll-leather-legs",
+   "name": "Troll Leather Trousers",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Troll Hide",
+   "stats": "6 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Troll Hide. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "armor-troll-leather-chest",
+   "name": "Troll Leather Tunic",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "5 Troll Hide",
+   "stats": "6 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Troll Hide. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "staff-red-troll",
+   "name": "Trollstav",
+   "kind": "Weapon",
+   "station": "Galdr Table, level 2",
+   "needs": "15 Charred Bone, 1 Troll Trophy, 3 Flametal, 1 Bloodstone",
+   "upgrade": "Quality 2: 5 Charred Bone, 1 Troll Trophy, 3 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-medium-legs-ashlands",
+   "name": "Trousers of Ask",
+   "kind": "Armour",
+   "station": "Black Forge, level 3",
+   "needs": "15 Linen Thread, 4 Lox Pelt, 10 Asksvin Hide",
+   "stats": "28 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 2 Lox Pelt, 5 Asksvin Hide. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-mage-legs-ashlands",
+   "name": "Trousers of Embla",
+   "kind": "Armour",
+   "station": "Galdr Table, level 2",
+   "needs": "20 Linen Thread, 20 Refined Eitr, 10 Asksvin Hide",
+   "stats": "19 armour, +2 a level",
+   "upgrade": "Quality 2: 10 Linen Thread, 5 Refined Eitr. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "armor-gold-mage-legs",
+   "name": "Trousers of the Caller",
+   "kind": "Armour",
+   "station": "Galdr Table, level 3",
+   "needs": "6 Bloodgold, 1 Mould: Trousers of the Caller, 6 Moose Hide, 5 Nornathread",
+   "stats": "22 armour, +2 a level",
+   "upgrade": "Quality 2: 3 Bloodgold, 3 Moose Hide, 3 Nornathread. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-legs",
+   "name": "Trousers of the Protector",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "20 Bloodgold, 1 Mould: Trousers of the Protector, 8 Moose Hide, 4 Leather Straps",
+   "stats": "44 armour, +2 a level",
+   "upgrade": "Quality 2: 15 Bloodgold, 3 Moose Hide, 3 Leather Straps. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "armor-gold-medium-legs",
+   "name": "Trousers of the Vanguard",
+   "kind": "Armour",
+   "station": "Black Forge, level 4",
+   "needs": "12 Bloodgold, 1 Mould: Trousers of the Vanguard, 8 Elaking Hair Bundle, 4 Seal Pelt",
+   "stats": "34 armour, +2 a level",
+   "upgrade": "Quality 2: 6 Bloodgold, 4 Elaking Hair Bundle, 2 Seal Pelt. Each later level costs more",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "turnip-stew",
+   "name": "Turnip Stew",
+   "kind": "Food",
+   "station": "Cauldron, level 2",
+   "needs": "1 Boar Meat, 3 Turnip",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "lox-pie",
+   "name": "Unbaked Lox Pie",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "2 Cloudberries, 2 Lox Meat, 4 Barley Flour",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "baked-poteitr",
+   "name": "Unbaked Poteitr",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Seal Blubber, 2 Kale, 1 Poteitr, 2 Oat Flour",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "viking-cupcake",
+   "name": "Unbaked Sweetbread",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "2 Cloudberries, 1 Egg, 1 Barley Flour, 1 Honey",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "fish-and-bread",
+   "name": "Uncooked Fish 'n' Bread",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Anglerfish, 2 Bread Dough",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "honey-glazed-chicken",
+   "name": "Uncooked Honey Glazed Chicken",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Chicken Meat, 3 Honey, 2 Jotun Puffs",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "meat-platter",
+   "name": "Uncooked Meat Platter",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Seeker Meat, 1 Lox Meat, 1 Hare Meat",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "misthare-supreme",
+   "name": "Uncooked Misthare Supreme",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "1 Hare Meat, 3 Jotun Puffs, 2 Carrot",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "piquant-pie",
+   "name": "Uncooked Piquant Pie",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "2 Vineberry Cluster, 2 Asksvin Tail, 4 Barley Flour",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "roasted-crust-pie",
+   "name": "Uncooked Roasted Crust Pie",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "2 Vineberry Cluster, 1 Volture Egg, 4 Barley Flour",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "magically-stuffed-shroom",
+   "name": "Uncooked Stuffed Mushroom",
+   "kind": "Food",
+   "station": "Food Preparation Table",
+   "needs": "3 Magecap, 1 Blood Clot, 2 Turnip",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "armor-berserker-undead-chest",
+   "name": "Vilebone Cage",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "4 Bear Hide, 3 Vile Ribcage, 4 Linen Thread",
+   "stats": "18 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Bear Hide, 1 Vile Ribcage, 1 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "armor-berserker-undead-legs",
+   "name": "Vilebone Drapes",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "10 Bear Hide, 1 Vile Ribcage, 4 Linen Thread",
+   "stats": "18 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Bear Hide, 1 Vile Ribcage, 1 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "fist-unbjorn-claw",
+   "name": "Vilebone Maulclaws",
+   "kind": "Weapon",
+   "station": "Forge, level 4",
+   "needs": "2 Bear Hide, 2 Vile Ribcage, 2 Black Metal, 4 Linen Thread",
+   "stats": "20 slash, 60 pierce",
+   "upgrade": "Quality 2: 1 Bear Hide, 1 Vile Ribcage, 1 Black Metal, 2 Linen Thread. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "helmet-berserker-undead",
+   "name": "Vilebone Visage",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "5 Bear Hide, 1 Vile Trophy",
+   "stats": "12 armour, +2 a level",
+   "upgrade": "Quality 2: 2 Bear Hide. Each later level costs more",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "feast-meadows",
+   "name": "Whole Roasted Meadow Boar",
+   "kind": "Material",
+   "station": "Food Preparation Table",
+   "needs": "2 Cooked Deer Meat, 5 Cooked Boar Meat, 4 Dandelion, 1 Woodland Herb Blend",
+   "firstSeen": "15-swamp-landing"
+  },
+  {
+   "id": "demister",
+   "name": "Wisplight",
+   "kind": "Trinket",
+   "station": "Workbench",
+   "needs": "1 Silver, 1 Wisp",
+   "firstSeen": "51-into-the-mist"
+  },
+  {
+   "id": "trinket-blood-gold-stamina",
+   "name": "Witch Crown",
+   "kind": "Trinket",
+   "station": "Black Forge",
+   "needs": "5 Bloodgold, 5 Nornathread, 1 Hexen Trophy",
+   "firstSeen": "78-frozen-coast"
+  },
+  {
+   "id": "cape-wolf",
+   "name": "Wolf Fur Cape",
+   "kind": "Armour",
+   "station": "Workbench, level 2",
+   "needs": "6 Wolf Pelt, 4 Silver, 1 Wolf Trophy",
+   "stats": "1 armour, +1 a level",
+   "upgrade": "Quality 2: 4 Wolf Pelt, 2 Silver. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "armor-wolf-chest",
+   "name": "Wolf Hide Chestpiece",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "20 Silver, 5 Wolf Pelt, 1 Chain",
+   "stats": "20 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Silver, 2 Wolf Pelt. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "armor-wolf-legs",
+   "name": "Wolf Hide Trousers",
+   "kind": "Armour",
+   "station": "Forge, level 2",
+   "needs": "20 Silver, 5 Wolf Pelt, 4 Wolf Fang",
+   "stats": "20 armour, +2 a level",
+   "upgrade": "Quality 2: 5 Silver, 2 Wolf Pelt, 1 Wolf Fang. Each later level costs more",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "wolf-jerky",
+   "name": "Wolf Jerky ×2",
+   "kind": "Food",
+   "station": "Cauldron, level 3",
+   "needs": "1 Wolf Meat, 1 Honey",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "trinket-silver-damage",
+   "name": "Wolf Sight",
+   "kind": "Trinket",
+   "station": "Forge",
+   "needs": "5 Silver, 5 Wolf Fang, 1 Fenring Trophy",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "wolf-skewer",
+   "name": "Wolf Skewer",
+   "kind": "Food",
+   "station": "Cauldron, level 3",
+   "needs": "1 Wolf Meat, 2 Mushroom, 1 Onion",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "arrow-wood",
+   "name": "Wood Arrow ×20",
+   "kind": "Ammunition",
+   "station": "Workbench",
+   "needs": "8 Wood",
+   "stats": "22 pierce"
+  },
+  {
+   "id": "shield-wood",
+   "name": "Wood Shield",
+   "kind": "Shield",
+   "station": "Workbench",
+   "needs": "10 Wood, 4 Resin, 4 Leather Scraps",
+   "stats": "6 block, ×1.5 parry",
+   "upgrade": "Quality 2: 5 Wood, 2 Resin, 2 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "shield-wood-tower",
+   "name": "Wood Tower Shield",
+   "kind": "Shield",
+   "station": "Workbench",
+   "needs": "10 Wood, 6 Leather Scraps",
+   "stats": "10 block",
+   "upgrade": "Quality 2: 5 Wood, 3 Leather Scraps. Each later level costs more"
+  },
+  {
+   "id": "turret-bolt-wood",
+   "name": "Wooden Missile ×20",
+   "kind": "Ammunition",
+   "station": "Artisan Table",
+   "needs": "5 Corewood, 2 Feathers",
+   "stats": "75 pierce",
+   "firstSeen": "30-mountain"
+  },
+  {
+   "id": "sword-wood",
+   "name": "Wooden Sword",
+   "kind": "Weapon",
+   "station": "Workbench",
+   "needs": "5 Wood, 3 Finewood, 2 Corewood",
+   "stats": "1 slash",
+   "upgrade": "Quality 2: 1 Wood, 10 Finewood, 2 Corewood. Each later level costs more",
+   "firstSeen": "05-black-forest"
+  },
+  {
+   "id": "crossbow-ripper-blood",
+   "name": "Wound Ripper",
+   "kind": "Weapon",
+   "station": "Black Forge, level 4",
+   "needs": "1 Ripper, 8 Flametal, 1 Bloodstone",
+   "stats": "220 pierce",
+   "upgrade": "Quality 2: 8 Flametal, 1 Bloodstone. Each later level costs more",
+   "firstSeen": "62-burning-shore"
+  },
+  {
+   "id": "fireworks-yellow",
+   "name": "Yellow Fireworks",
+   "kind": "Material",
+   "station": "Workbench",
+   "needs": "1 Basic Fireworks, 1 Dandelion",
+   "firstSeen": "39-plains"
+  },
+  {
+   "id": "yggdrasil-porridge",
+   "name": "Yggdrasil Porridge",
+   "kind": "Food",
+   "station": "Cauldron, level 5",
+   "needs": "4 Sap, 3 Barley, 2 Royal Jelly",
+   "firstSeen": "51-into-the-mist"
+  }
+ ]
+}

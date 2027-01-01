@@ -1,0 +1,4431 @@
+{
+  "achievements": [
+    {
+      "id": "ach-1",
+      "name": "Hillside Sovereign",
+      "desc": "Defeat Zoe & Grizzbolt",
+      "steps": [
+        "07-tower-one-boss"
+      ]
+    },
+    {
+      "id": "ach-2",
+      "name": "Forest Sovereign",
+      "desc": "Defeat Lily & Lyleen",
+      "steps": [
+        "16-tower-two-boss"
+      ]
+    },
+    {
+      "id": "ach-3",
+      "name": "Desert Sovereign",
+      "desc": "Defeat Marcus & Faleris",
+      "steps": [
+        "38-tower-four-boss"
+      ]
+    },
+    {
+      "id": "ach-4",
+      "name": "Volcano Sovereign",
+      "desc": "Defeat Axel & Orserk",
+      "steps": [
+        "28-tower-three-boss"
+      ]
+    },
+    {
+      "id": "ach-5",
+      "name": "Astral Sovereign",
+      "desc": "Defeat Victor & Shadowbeak",
+      "steps": [
+        "58-tower-five-boss"
+      ]
+    },
+    {
+      "id": "ach-6",
+      "name": "Beginning of the Legend",
+      "desc": "Catch your first Pal",
+      "steps": [
+        "01-first-camp-catch"
+      ]
+    },
+    {
+      "id": "ach-7",
+      "name": "Newbie Pal Tamer",
+      "desc": "Catch 10 kinds of Pals",
+      "steps": [
+        "03-hunt-a1-west"
+      ]
+    },
+    {
+      "id": "ach-8",
+      "name": "Intermediate Pal Tamer",
+      "desc": "Catch 20 kinds of Pals",
+      "steps": [
+        "05-hunt-a2-night"
+      ]
+    },
+    {
+      "id": "ach-9",
+      "name": "Skilled Pal Tamer",
+      "desc": "Catch 50 kinds of Pals",
+      "steps": [
+        "15-hunt-b2-arsox"
+      ]
+    },
+    {
+      "id": "ach-10",
+      "name": "Seasoned Pal Tamer",
+      "desc": "Catch 90 kinds of Pals",
+      "steps": [
+        "26-alphas-two-bamboo"
+      ]
+    },
+    {
+      "id": "ach-11",
+      "name": "Twilight Siren",
+      "desc": "Defeat a summoned Bellanoir",
+      "steps": [
+        "43-first-raid-boss"
+      ]
+    },
+    {
+      "id": "ach-12",
+      "name": "Eclipsed Siren",
+      "desc": "Defeat a summoned Bellanoir Libero",
+      "steps": [
+        "55-libero-boss"
+      ]
+    },
+    {
+      "id": "ach-13",
+      "name": "Blossom Sovereign",
+      "desc": "Defeat Saya & Selyne",
+      "steps": [
+        "62-tower-six-boss"
+      ]
+    },
+    {
+      "id": "ach-14",
+      "name": "Incarnation of the Eternal Flame",
+      "desc": "Defeat a summoned Blazamut Ryu",
+      "steps": [
+        "68-ryu-boss"
+      ]
+    },
+    {
+      "id": "ach-15",
+      "name": "Exceptional Pal Tamer",
+      "desc": "Catch 140 kinds of Pals",
+      "steps": [
+        "58-tower-five-report"
+      ]
+    },
+    {
+      "id": "ach-16",
+      "name": "Overhunting",
+      "desc": "Catch 1000 Pals",
+      "steps": [
+        "77-hunt-g3-overhunting"
+      ]
+    },
+    {
+      "id": "ach-17",
+      "name": "Inhuman Act",
+      "desc": "Catch a Human",
+      "steps": [
+        "27-zoe-chain-alliance"
+      ]
+    },
+    {
+      "id": "ach-18",
+      "name": "Legendary Celestial Dragon",
+      "desc": "Catch a Jetragon",
+      "steps": [
+        "94-jetragon-catch"
+      ]
+    },
+    {
+      "id": "ach-19",
+      "name": "Holy Knight of Legend",
+      "desc": "Catch a Paladius",
+      "steps": [
+        "82-legends-knights"
+      ]
+    },
+    {
+      "id": "ach-20",
+      "name": "Dark Knight of Legend",
+      "desc": "Catch a Necromus",
+      "steps": [
+        "82-legends-knights"
+      ]
+    },
+    {
+      "id": "ach-21",
+      "name": "Legendary Steed of Ice",
+      "desc": "Catch a Frostallion",
+      "steps": [
+        "82-legends-frostallion"
+      ]
+    },
+    {
+      "id": "ach-22",
+      "name": "Trail of the Castaway",
+      "desc": "Obtain 40 Notes",
+      "steps": [
+        "143-last-pickups-notes"
+      ]
+    },
+    {
+      "id": "ach-23",
+      "name": "Palpagos Guru",
+      "desc": "Obtain 50 Lifmunk Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-24",
+      "name": "All for One",
+      "desc": "Max out the rank of a Pal",
+      "steps": [
+        "120-perfect-1-stars"
+      ]
+    },
+    {
+      "id": "ach-25",
+      "name": "Voice of Resentment",
+      "desc": "Max out the rank of 5 Pals",
+      "steps": [
+        "130-crew-2-five"
+      ]
+    },
+    {
+      "id": "ach-26",
+      "name": "Senior Adventurer",
+      "desc": "Clear 20 dungeons",
+      "steps": [
+        "143-last-pickups-dungeons"
+      ]
+    },
+    {
+      "id": "ach-27",
+      "name": "Conqueror of the Sea",
+      "desc": "Take the Oil Rig",
+      "steps": [
+        "75-oil-rigs-small"
+      ]
+    },
+    {
+      "id": "ach-28",
+      "name": "Champion of the Palpagos Islands",
+      "desc": "Defeat 6 tower bosses in Hard Mode",
+      "steps": [
+        "125-hard-3-saya"
+      ]
+    },
+    {
+      "id": "ach-29",
+      "name": "Sphere Craftsman",
+      "desc": "Craft 2,000 spheres",
+      "steps": [
+        "141-craft-totals-three"
+      ]
+    },
+    {
+      "id": "ach-30",
+      "name": "Iron Heart",
+      "desc": "Craft 10,000 ingots",
+      "steps": [
+        "141-craft-totals-three"
+      ]
+    },
+    {
+      "id": "ach-31",
+      "name": "Blood and Iron",
+      "desc": "Craft 20,000 ammo",
+      "steps": [
+        "141-craft-totals-three"
+      ]
+    },
+    {
+      "id": "ach-32",
+      "name": "Feybreak Sovereign",
+      "desc": "Defeat Bjorn & Bastigor",
+      "steps": [
+        "76-tower-seven-boss"
+      ]
+    },
+    {
+      "id": "ach-33",
+      "name": "Invader from Space",
+      "desc": "Defeat a summoned Xenolord",
+      "steps": [
+        "87-xenolord-boss"
+      ]
+    },
+    {
+      "id": "ach-34",
+      "name": "Palpagos Guardian",
+      "desc": "Obtain 100 Lifmunk Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-35",
+      "name": "Pal Labor Student",
+      "desc": "Complete 10 Pal Labor Research projects",
+      "steps": [
+        "37-third-base-breeding"
+      ]
+    },
+    {
+      "id": "ach-36",
+      "name": "Pal Labor Researcher",
+      "desc": "Complete 30 Pal Labor Research projects",
+      "steps": [
+        "48-factory-base-research"
+      ]
+    },
+    {
+      "id": "ach-37",
+      "name": "Pal Labor Professor",
+      "desc": "Complete 70 Pal Labor Research projects",
+      "steps": [
+        "140-research-2-check"
+      ]
+    },
+    {
+      "id": "ach-38",
+      "name": "Novice Pal Dispatcher",
+      "desc": "Run 10 Pal Expeditions",
+      "steps": [
+        "21-map-forest2-ten"
+      ]
+    },
+    {
+      "id": "ach-39",
+      "name": "Elite Pal Dispatcher",
+      "desc": "Run 20 Pal Expeditions",
+      "steps": [
+        "38-tower-four-report"
+      ]
+    },
+    {
+      "id": "ach-40",
+      "name": "Freshman Surveyor",
+      "desc": "Discover 10 new areas",
+      "steps": [
+        "143-last-pickups-notes"
+      ]
+    },
+    {
+      "id": "ach-41",
+      "name": "Junior Surveyor",
+      "desc": "Discover 30 new areas",
+      "steps": [
+        "30-dungeon-run-areas"
+      ]
+    },
+    {
+      "id": "ach-42",
+      "name": "Senior Surveyor",
+      "desc": "Discover 70 new areas",
+      "steps": [
+        "143-last-pickups-notes"
+      ]
+    },
+    {
+      "id": "ach-43",
+      "name": "Predator Hunter",
+      "desc": "Defeat a Predator Pal",
+      "steps": [
+        "42-loose-ends-budding"
+      ]
+    },
+    {
+      "id": "ach-44",
+      "name": "No-Fly Zone",
+      "desc": "Defeat Attack Chopper",
+      "steps": [
+        "75-oil-rigs-platform"
+      ]
+    },
+    {
+      "id": "ach-45",
+      "name": "Novice Angler",
+      "desc": "Reel in 10 Pals",
+      "steps": [
+        "64-fishing-coast"
+      ]
+    },
+    {
+      "id": "ach-46",
+      "name": "Seasoned Angler",
+      "desc": "Reel in 30 Pals",
+      "steps": [
+        "64-fishing-island"
+      ]
+    },
+    {
+      "id": "ach-47",
+      "name": "Veteran Angler",
+      "desc": "Reel in 50 Pals",
+      "steps": [
+        "64-fishing-island"
+      ]
+    },
+    {
+      "id": "ach-48",
+      "name": "Lunker Hunter",
+      "desc": "Reel in 1 Lunker",
+      "steps": [
+        "64-fishing-lunker"
+      ]
+    },
+    {
+      "id": "ach-49",
+      "name": "Silver Champ",
+      "desc": "Reach Silver Rank in the Arena",
+      "steps": [
+        "119-arena-1-six"
+      ]
+    },
+    {
+      "id": "ach-50",
+      "name": "Arena Champion",
+      "desc": "Reach Master Rank in the Arena",
+      "steps": [
+        "119-arena-1-master"
+      ]
+    },
+    {
+      "id": "ach-51",
+      "name": "Best Friends Forever",
+      "desc": "Reach Trust level 10 with a Pal",
+      "steps": [
+        "121-perfect-2-trust"
+      ]
+    },
+    {
+      "id": "ach-52",
+      "name": "Successful Infiltration",
+      "desc": "Clear 1 enemy faction base",
+      "steps": [
+        "30-dungeon-run-camp"
+      ]
+    },
+    {
+      "id": "ach-53",
+      "name": "Unstoppable Streak",
+      "desc": "Clear 10 enemy faction bases",
+      "steps": [
+        "122-best-gear-1-camps"
+      ]
+    },
+    {
+      "id": "ach-54",
+      "name": "A Nose for Treasure",
+      "desc": "Discover 5 treasures with Treasure Maps",
+      "steps": [
+        "122-best-gear-1-maps"
+      ]
+    },
+    {
+      "id": "ach-55",
+      "name": "Rookie Pal Slayer",
+      "desc": "Obtain 5 Pal Bounty Tokens",
+      "steps": [
+        "14-alphas-one-south"
+      ]
+    },
+    {
+      "id": "ach-56",
+      "name": "Alpha Pal Slayer",
+      "desc": "Obtain 20 Pal Bounty Tokens",
+      "steps": [
+        "27-zoe-chain-grizzbolt"
+      ]
+    },
+    {
+      "id": "ach-57",
+      "name": "King of Salvation",
+      "desc": "Defeat a summoned Hartalis",
+      "steps": [
+        "95-hartalis-boss"
+      ]
+    },
+    {
+      "id": "ach-58",
+      "name": "Forest Guru",
+      "desc": "Obtain 20 Lamball Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-59",
+      "name": "Volcano Guru",
+      "desc": "Obtain 20 Pengullet Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-60",
+      "name": "Desert Guru",
+      "desc": "Obtain 20 Munchill Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-61",
+      "name": "Snowy Mountain Guru",
+      "desc": "Obtain 20 Rooby Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-62",
+      "name": "Sakurajima Guru",
+      "desc": "Obtain 20 Herbil Effigies",
+      "steps": [
+        "70-map-sakura2-offer"
+      ]
+    },
+    {
+      "id": "ach-63",
+      "name": "Feybreak Guru",
+      "desc": "Obtain 20 Tanzee Effigies",
+      "steps": [
+        "84-map-fey2-southwest"
+      ]
+    },
+    {
+      "id": "ach-64",
+      "name": "Sunreach Guru",
+      "desc": "Obtain 20 Depresso Effigies",
+      "steps": [
+        "98-map-sun2-south"
+      ]
+    },
+    {
+      "id": "ach-65",
+      "name": "World Tree Guru",
+      "desc": "Obtain 20 Cattiva Effigies",
+      "steps": [
+        "107-map-tree2-offer"
+      ]
+    },
+    {
+      "id": "ach-66",
+      "name": "Forest Traveler",
+      "desc": "Obtain 4 Lunaris Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-67",
+      "name": "Island Traveler",
+      "desc": "Obtain 4 Relaxaurus Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-68",
+      "name": "World Traveler",
+      "desc": "Obtain 4 Yakumo Effigies",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "ach-69",
+      "name": "Meddling With Mutation",
+      "desc": "Mutate a Pal for the first time",
+      "steps": [
+        "120-perfect-1-mutation"
+      ]
+    },
+    {
+      "id": "ach-70",
+      "name": "Hidden Potential",
+      "desc": "Awaken a Pal for the first time",
+      "steps": [
+        "114-awaken-1-own"
+      ]
+    },
+    {
+      "id": "ach-71",
+      "name": "Arena Legend",
+      "desc": "Reach legend rank in the arena",
+      "steps": [
+        "138-arena-2-climb"
+      ]
+    },
+    {
+      "id": "ach-72",
+      "name": "Sunreach Sovereign",
+      "desc": "Defeat Auri & Shaolong",
+      "steps": [
+        "88-tower-eight-boss"
+      ]
+    },
+    {
+      "id": "ach-73",
+      "name": "Legendary Ocean King",
+      "desc": "Catch a Panthalus",
+      "steps": [
+        "96-panthalus-boss"
+      ]
+    },
+    {
+      "id": "ach-74",
+      "name": "To the World Tree",
+      "desc": "Set foot within the World Tree",
+      "steps": [
+        "99-world-tree-enter"
+      ]
+    },
+    {
+      "id": "ach-75",
+      "name": "Savior of Palpagos",
+      "desc": "Defeat Astralym",
+      "steps": [
+        "111-awakening-boss"
+      ]
+    },
+    {
+      "id": "ach-76",
+      "name": "Earning Her Respect",
+      "desc": "Recruit Zoe & Grizzbolt",
+      "steps": [
+        "27-zoe-chain-memento"
+      ]
+    },
+    {
+      "id": "ach-77",
+      "name": "Departing the Dark Woods",
+      "desc": "Recruit Lily & Lyleen",
+      "steps": [
+        "19-lily-recruit-end"
+      ]
+    },
+    {
+      "id": "ach-78",
+      "name": "The Distant Peak",
+      "desc": "Recruit Axel & Orserk",
+      "steps": [
+        "51-axel-recruit-join"
+      ]
+    },
+    {
+      "id": "ach-79",
+      "name": "Survival of the Fittest",
+      "desc": "Recruit Marcus & Faleris",
+      "steps": [
+        "40-marcus-recruit-join"
+      ]
+    },
+    {
+      "id": "ach-80",
+      "name": "Research Subject",
+      "desc": "Recruit Victor & Shadowbeak",
+      "steps": [
+        "59-victor-recruit-join"
+      ]
+    },
+    {
+      "id": "ach-81",
+      "name": "The Flow of Time",
+      "desc": "Recruit Saya & Selyne",
+      "steps": [
+        "63-sakura-jobs-leader"
+      ]
+    },
+    {
+      "id": "ach-82",
+      "name": "A Noble Pursuit",
+      "desc": "Recruit Bjorn & Bastigor",
+      "steps": [
+        "78-bjorn-recruit-third"
+      ]
+    },
+    {
+      "id": "ach-83",
+      "name": "Spring Breezes Bring the Dawn",
+      "desc": "Recruit Auri & Shaolong",
+      "steps": [
+        "91-sun-jobs-auri"
+      ]
+    },
+    {
+      "id": "ach-84",
+      "name": "A Precious Present",
+      "desc": "Recruit Astralym",
+      "steps": [
+        "112-astralym-hatch"
+      ]
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "pal-1",
+      "name": "No. 1 Lamball",
+      "desc": "Paldeck",
+      "steps": [
+        "02-first-base-lamball"
+      ]
+    },
+    {
+      "id": "pal-2",
+      "name": "No. 2 Cattiva",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-plateau"
+      ]
+    },
+    {
+      "id": "pal-3",
+      "name": "No. 3 Chikipi",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-plateau"
+      ]
+    },
+    {
+      "id": "pal-4",
+      "name": "No. 4 Lifmunk",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-west"
+      ]
+    },
+    {
+      "id": "pal-5",
+      "name": "No. 5 Fuack",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-west"
+      ]
+    },
+    {
+      "id": "pal-5b",
+      "name": "No. 5B Fuack Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-west"
+      ]
+    },
+    {
+      "id": "pal-6",
+      "name": "No. 6 Vixy",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-tower"
+      ]
+    },
+    {
+      "id": "pal-7",
+      "name": "No. 7 Celaray",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-coast"
+      ]
+    },
+    {
+      "id": "pal-7b",
+      "name": "No. 7B Celaray Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-coast"
+      ]
+    },
+    {
+      "id": "pal-8",
+      "name": "No. 8 Cremis",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-west"
+      ]
+    },
+    {
+      "id": "pal-9",
+      "name": "No. 9 Croajiro",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-tower"
+      ]
+    },
+    {
+      "id": "pal-9b",
+      "name": "No. 9B Croajiro Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "64-fishing-island"
+      ]
+    },
+    {
+      "id": "pal-10",
+      "name": "No. 10 Herbil",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-tower"
+      ]
+    },
+    {
+      "id": "pal-11",
+      "name": "No. 11 Teafant",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-plateau"
+      ]
+    },
+    {
+      "id": "pal-12",
+      "name": "No. 12 Gumoss",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-plateau"
+      ]
+    },
+    {
+      "id": "pal-13",
+      "name": "No. 13 Pupperai",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-plateau"
+      ]
+    },
+    {
+      "id": "pal-14",
+      "name": "No. 14 Clovee",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-tower"
+      ]
+    },
+    {
+      "id": "pal-15",
+      "name": "No. 15 Jolthog",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-jolthog"
+      ]
+    },
+    {
+      "id": "pal-15b",
+      "name": "No. 15B Jolthog Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-isle"
+      ]
+    },
+    {
+      "id": "pal-16",
+      "name": "No. 16 Depresso",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-night"
+      ]
+    },
+    {
+      "id": "pal-17",
+      "name": "No. 17 Pengullet",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-plateau"
+      ]
+    },
+    {
+      "id": "pal-17b",
+      "name": "No. 17B Pengullet Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "64-fishing-coast"
+      ]
+    },
+    {
+      "id": "pal-18",
+      "name": "No. 18 Penking",
+      "desc": "Paldeck",
+      "steps": [
+        "27-zoe-chain-island"
+      ]
+    },
+    {
+      "id": "pal-18b",
+      "name": "No. 18B Penking Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "64-fishing-island"
+      ]
+    },
+    {
+      "id": "pal-19",
+      "name": "No. 19 Hoocrates",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-night"
+      ]
+    },
+    {
+      "id": "pal-20",
+      "name": "No. 20 Melpaca",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-base"
+      ]
+    },
+    {
+      "id": "pal-21",
+      "name": "No. 21 Kingpaca",
+      "desc": "Paldeck",
+      "steps": [
+        "108-ravine-farm-eggs"
+      ]
+    },
+    {
+      "id": "pal-21b",
+      "name": "No. 21B Kingpaca Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "57-alphas-four-kingpaca"
+      ]
+    },
+    {
+      "id": "pal-22",
+      "name": "No. 22 Daedream",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-night"
+      ]
+    },
+    {
+      "id": "pal-23",
+      "name": "No. 23 Tanzee",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-tanzee"
+      ]
+    },
+    {
+      "id": "pal-23b",
+      "name": "No. 23B Tanzee Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-woods"
+      ]
+    },
+    {
+      "id": "pal-24",
+      "name": "No. 24 Nox",
+      "desc": "Paldeck",
+      "steps": [
+        "05-hunt-a2-night"
+      ]
+    },
+    {
+      "id": "pal-25",
+      "name": "No. 25 Flambelle",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-west"
+      ]
+    },
+    {
+      "id": "pal-26",
+      "name": "No. 26 Rooby",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-base"
+      ]
+    },
+    {
+      "id": "pal-27",
+      "name": "No. 27 Mau",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-dungeon"
+      ]
+    },
+    {
+      "id": "pal-27b",
+      "name": "No. 27B Mau Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "47-hunt-e1-mau"
+      ]
+    },
+    {
+      "id": "pal-28",
+      "name": "No. 28 Rushoar",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-base"
+      ]
+    },
+    {
+      "id": "pal-29",
+      "name": "No. 29 Foxparks",
+      "desc": "Paldeck",
+      "steps": [
+        "04-settlement-foxparks"
+      ]
+    },
+    {
+      "id": "pal-29b",
+      "name": "No. 29B Foxparks Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-foxparks"
+      ]
+    },
+    {
+      "id": "pal-30",
+      "name": "No. 30 Killamari",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-dungeon"
+      ]
+    },
+    {
+      "id": "pal-30b",
+      "name": "No. 30B Killamari Primo",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-coast"
+      ]
+    },
+    {
+      "id": "pal-31",
+      "name": "No. 31 Fuddler",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-dungeon"
+      ]
+    },
+    {
+      "id": "pal-32",
+      "name": "No. 32 Eikthyrdeer",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-east"
+      ]
+    },
+    {
+      "id": "pal-32b",
+      "name": "No. 32B Eikthyrdeer Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "27-zoe-chain-island"
+      ]
+    },
+    {
+      "id": "pal-33",
+      "name": "No. 33 Direhowl",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-direhowl"
+      ]
+    },
+    {
+      "id": "pal-34",
+      "name": "No. 34 Caprity",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-arsox"
+      ]
+    },
+    {
+      "id": "pal-34b",
+      "name": "No. 34B Caprity Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "73-hunt-g2-forest"
+      ]
+    },
+    {
+      "id": "pal-35",
+      "name": "No. 35 Swee",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-swee"
+      ]
+    },
+    {
+      "id": "pal-36",
+      "name": "No. 36 Sweepa",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-west"
+      ]
+    },
+    {
+      "id": "pal-37",
+      "name": "No. 37 Turtacle",
+      "desc": "Paldeck",
+      "steps": [
+        "08-hunt-a3-dungeon"
+      ]
+    },
+    {
+      "id": "pal-37b",
+      "name": "No. 37B Turtacle Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-kikit"
+      ]
+    },
+    {
+      "id": "pal-38",
+      "name": "No. 38 Hangyu",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-west"
+      ]
+    },
+    {
+      "id": "pal-38b",
+      "name": "No. 38B Hangyu Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-foxparks"
+      ]
+    },
+    {
+      "id": "pal-39",
+      "name": "No. 39 Woolipop",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-west"
+      ]
+    },
+    {
+      "id": "pal-39b",
+      "name": "No. 39B Woolipop Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "65-hunt-f2-islet"
+      ]
+    },
+    {
+      "id": "pal-40",
+      "name": "No. 40 Mozzarina",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-east"
+      ]
+    },
+    {
+      "id": "pal-41",
+      "name": "No. 41 Azurobe",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-azurobe"
+      ]
+    },
+    {
+      "id": "pal-41b",
+      "name": "No. 41B Azurobe Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "65-hunt-f2-azurobe"
+      ]
+    },
+    {
+      "id": "pal-42",
+      "name": "No. 42 Sparkit",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-woods"
+      ]
+    },
+    {
+      "id": "pal-43",
+      "name": "No. 43 Kelpsea",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-west"
+      ]
+    },
+    {
+      "id": "pal-43b",
+      "name": "No. 43B Kelpsea Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-leezpunk"
+      ]
+    },
+    {
+      "id": "pal-44",
+      "name": "No. 44 Ribbuny",
+      "desc": "Paldeck",
+      "steps": [
+        "03-hunt-a1-coast"
+      ]
+    },
+    {
+      "id": "pal-44b",
+      "name": "No. 44B Ribbuny Botan",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-bamboo"
+      ]
+    },
+    {
+      "id": "pal-45",
+      "name": "No. 45 Jelliette",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-isle",
+        "33-hunt-d1-jelliette"
+      ]
+    },
+    {
+      "id": "pal-46",
+      "name": "No. 46 Jellroy",
+      "desc": "Paldeck",
+      "steps": [
+        "41-hunt-d5-jellroy"
+      ]
+    },
+    {
+      "id": "pal-47",
+      "name": "No. 47 Amione",
+      "desc": "Paldeck",
+      "steps": [
+        "09-hunt-a4-west"
+      ]
+    },
+    {
+      "id": "pal-48",
+      "name": "No. 48 Gloopie",
+      "desc": "Paldeck",
+      "steps": [
+        "30-dungeon-run-caves"
+      ]
+    },
+    {
+      "id": "pal-48b",
+      "name": "No. 48B Gloopie Primo",
+      "desc": "Paldeck",
+      "steps": [
+        "86-hunt-h2-gloopie"
+      ]
+    },
+    {
+      "id": "pal-49",
+      "name": "No. 49 Galeclaw",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-bamboo"
+      ]
+    },
+    {
+      "id": "pal-50",
+      "name": "No. 50 Wispaw",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-night"
+      ]
+    },
+    {
+      "id": "pal-51",
+      "name": "No. 51 Nitewing",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-nitewing"
+      ]
+    },
+    {
+      "id": "pal-52",
+      "name": "No. 52 Tombat",
+      "desc": "Paldeck",
+      "steps": [
+        "11-second-base-tombat"
+      ]
+    },
+    {
+      "id": "pal-53",
+      "name": "No. 53 Tocotoco",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-water"
+      ]
+    },
+    {
+      "id": "pal-54",
+      "name": "No. 54 Univolt",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-univolt"
+      ]
+    },
+    {
+      "id": "pal-54b",
+      "name": "No. 54B Univolt Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-calm"
+      ]
+    },
+    {
+      "id": "pal-55",
+      "name": "No. 55 Gobfin",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-water"
+      ]
+    },
+    {
+      "id": "pal-55b",
+      "name": "No. 55B Gobfin Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-west"
+      ]
+    },
+    {
+      "id": "pal-56",
+      "name": "No. 56 Loupmoon",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-night"
+      ]
+    },
+    {
+      "id": "pal-56b",
+      "name": "No. 56B Loupmoon Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "41-hunt-d5-night"
+      ]
+    },
+    {
+      "id": "pal-57",
+      "name": "No. 57 Cawgnito",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-night"
+      ]
+    },
+    {
+      "id": "pal-58",
+      "name": "No. 58 Arsox",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-arsox"
+      ]
+    },
+    {
+      "id": "pal-59",
+      "name": "No. 59 Muffly",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-bamboo"
+      ]
+    },
+    {
+      "id": "pal-60",
+      "name": "No. 60 Bristla",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-bamboo"
+      ]
+    },
+    {
+      "id": "pal-61",
+      "name": "No. 61 Cinnamoth",
+      "desc": "Paldeck",
+      "steps": [
+        "15-hunt-b2-bamboo"
+      ]
+    },
+    {
+      "id": "pal-62",
+      "name": "No. 62 Puffolt",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-bamboo"
+      ]
+    },
+    {
+      "id": "pal-63",
+      "name": "No. 63 Elphidran",
+      "desc": "Paldeck",
+      "steps": [
+        "27-zoe-chain-island"
+      ]
+    },
+    {
+      "id": "pal-63b",
+      "name": "No. 63B Elphidran Aqua",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-snugloo"
+      ]
+    },
+    {
+      "id": "pal-64",
+      "name": "No. 64 Vanwyrm",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-plateau"
+      ]
+    },
+    {
+      "id": "pal-64b",
+      "name": "No. 64B Vanwyrm Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-cryst"
+      ]
+    },
+    {
+      "id": "pal-65",
+      "name": "No. 65 Felbat",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-dungeon"
+      ]
+    },
+    {
+      "id": "pal-66",
+      "name": "No. 66 Vaelet",
+      "desc": "Paldeck",
+      "steps": [
+        "27-zoe-chain-island"
+      ]
+    },
+    {
+      "id": "pal-67",
+      "name": "No. 67 Beegarde",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-beegarde"
+      ]
+    },
+    {
+      "id": "pal-68",
+      "name": "No. 68 Elizabee",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-warsect"
+      ]
+    },
+    {
+      "id": "pal-69",
+      "name": "No. 69 Lovander",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-lovander"
+      ]
+    },
+    {
+      "id": "pal-70",
+      "name": "No. 70 Grintale",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-dungeon"
+      ]
+    },
+    {
+      "id": "pal-71",
+      "name": "No. 71 Tarantriss",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-beegarde"
+      ]
+    },
+    {
+      "id": "pal-72",
+      "name": "No. 72 Polapup",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-polapup"
+      ]
+    },
+    {
+      "id": "pal-72b",
+      "name": "No. 72B Polapup Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "65-hunt-f2-islet"
+      ]
+    },
+    {
+      "id": "pal-73",
+      "name": "No. 73 Leezpunk",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-leezpunk"
+      ]
+    },
+    {
+      "id": "pal-73b",
+      "name": "No. 73B Leezpunk Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-west"
+      ]
+    },
+    {
+      "id": "pal-74",
+      "name": "No. 74 Gorirat",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-gorirat"
+      ]
+    },
+    {
+      "id": "pal-74b",
+      "name": "No. 74B Gorirat Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-gorirat"
+      ]
+    },
+    {
+      "id": "pal-75",
+      "name": "No. 75 Surfent",
+      "desc": "Paldeck",
+      "steps": [
+        "12-hunt-b1-surfent"
+      ]
+    },
+    {
+      "id": "pal-75b",
+      "name": "No. 75B Surfent Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-sand"
+      ]
+    },
+    {
+      "id": "pal-76",
+      "name": "No. 76 Robinquill",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-leafan"
+      ]
+    },
+    {
+      "id": "pal-76b",
+      "name": "No. 76B Robinquill Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-gorirat"
+      ]
+    },
+    {
+      "id": "pal-77",
+      "name": "No. 77 Flopie",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-flowers"
+      ]
+    },
+    {
+      "id": "pal-78",
+      "name": "No. 78 Wixen",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-wixen"
+      ]
+    },
+    {
+      "id": "pal-78b",
+      "name": "No. 78B Wixen Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "53-hunt-e4-wixen"
+      ]
+    },
+    {
+      "id": "pal-79",
+      "name": "No. 79 Katress",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-katress"
+      ]
+    },
+    {
+      "id": "pal-79b",
+      "name": "No. 79B Katress Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "53-hunt-e4-caves"
+      ]
+    },
+    {
+      "id": "pal-80",
+      "name": "No. 80 Helzephyr",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-dungeon"
+      ]
+    },
+    {
+      "id": "pal-80b",
+      "name": "No. 80B Helzephyr Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-helzephyr"
+      ]
+    },
+    {
+      "id": "pal-81",
+      "name": "No. 81 Elgrove",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-west"
+      ]
+    },
+    {
+      "id": "pal-81b",
+      "name": "No. 81B Elgrove Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-calm"
+      ]
+    },
+    {
+      "id": "pal-82",
+      "name": "No. 82 Lunaris",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-wixen"
+      ]
+    },
+    {
+      "id": "pal-83",
+      "name": "No. 83 Fenglope",
+      "desc": "Paldeck",
+      "steps": [
+        "59-victor-recruit-sanctuary"
+      ]
+    },
+    {
+      "id": "pal-83b",
+      "name": "No. 83B Fenglope Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "71-hunt-g1-plateau"
+      ]
+    },
+    {
+      "id": "pal-84",
+      "name": "No. 84 Dinossom",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-oasis"
+      ]
+    },
+    {
+      "id": "pal-84b",
+      "name": "No. 84B Dinossom Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-gorirat"
+      ]
+    },
+    {
+      "id": "pal-85",
+      "name": "No. 85 Bushi",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-wixen"
+      ]
+    },
+    {
+      "id": "pal-85b",
+      "name": "No. 85B Bushi Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "53-hunt-e4-caves"
+      ]
+    },
+    {
+      "id": "pal-86",
+      "name": "No. 86 Munchill",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-isle"
+      ]
+    },
+    {
+      "id": "pal-87",
+      "name": "No. 87 Mammorest",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-plateau"
+      ]
+    },
+    {
+      "id": "pal-87b",
+      "name": "No. 87B Mammorest Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-mammorest"
+      ]
+    },
+    {
+      "id": "pal-88",
+      "name": "No. 88 Finsider",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-finsider"
+      ]
+    },
+    {
+      "id": "pal-88b",
+      "name": "No. 88B Finsider Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "116-last-variants-breed"
+      ]
+    },
+    {
+      "id": "pal-89",
+      "name": "No. 89 Petallia",
+      "desc": "Paldeck",
+      "steps": [
+        "22-hunt-c1-flowers"
+      ]
+    },
+    {
+      "id": "pal-89b",
+      "name": "No. 89B Petallia Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "100-hunt-i1-grove"
+      ]
+    },
+    {
+      "id": "pal-90",
+      "name": "No. 90 Leafan",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-leafan"
+      ]
+    },
+    {
+      "id": "pal-91",
+      "name": "No. 91 Incineram",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-inner"
+      ]
+    },
+    {
+      "id": "pal-91b",
+      "name": "No. 91B Incineram Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "41-hunt-d5-sanctuary"
+      ]
+    },
+    {
+      "id": "pal-92",
+      "name": "No. 92 Dazzi",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-shore"
+      ]
+    },
+    {
+      "id": "pal-92b",
+      "name": "No. 92B Dazzi Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "71-hunt-g1-beach"
+      ]
+    },
+    {
+      "id": "pal-93",
+      "name": "No. 93 Pyrin",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-inner"
+      ]
+    },
+    {
+      "id": "pal-93b",
+      "name": "No. 93B Pyrin Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-night"
+      ]
+    },
+    {
+      "id": "pal-94",
+      "name": "No. 94 Relaxaurus",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-relaxaurus"
+      ]
+    },
+    {
+      "id": "pal-94b",
+      "name": "No. 94B Relaxaurus Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "54-hunt-e5-relaxaurus"
+      ]
+    },
+    {
+      "id": "pal-95",
+      "name": "No. 95 Foxcicle",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-snugloo"
+      ]
+    },
+    {
+      "id": "pal-96",
+      "name": "No. 96 Beakon",
+      "desc": "Paldeck",
+      "steps": [
+        "25-hunt-c2-gorirat"
+      ]
+    },
+    {
+      "id": "pal-96b",
+      "name": "No. 96B Beakon Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-wild"
+      ]
+    },
+    {
+      "id": "pal-97",
+      "name": "No. 97 Ghangler",
+      "desc": "Paldeck",
+      "steps": [
+        "30-dungeon-run-caves"
+      ]
+    },
+    {
+      "id": "pal-97b",
+      "name": "No. 97B Ghangler Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "116-last-variants-breed"
+      ]
+    },
+    {
+      "id": "pal-98",
+      "name": "No. 98 Rayhound",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-rayhound"
+      ]
+    },
+    {
+      "id": "pal-98b",
+      "name": "No. 98B Rayhound Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-polapup"
+      ]
+    },
+    {
+      "id": "pal-99",
+      "name": "No. 99 Menasting",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-sand"
+      ]
+    },
+    {
+      "id": "pal-99b",
+      "name": "No. 99B Menasting Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "59-victor-recruit-sanctuary"
+      ]
+    },
+    {
+      "id": "pal-100",
+      "name": "No. 100 Needoll",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-oasis"
+      ]
+    },
+    {
+      "id": "pal-100b",
+      "name": "No. 100B Needoll Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-night"
+      ]
+    },
+    {
+      "id": "pal-101",
+      "name": "No. 101 Reindrix",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-snugloo"
+      ]
+    },
+    {
+      "id": "pal-102",
+      "name": "No. 102 Mossanda",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-mossanda"
+      ]
+    },
+    {
+      "id": "pal-102b",
+      "name": "No. 102B Mossanda Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "44-alphas-three-east"
+      ]
+    },
+    {
+      "id": "pal-103",
+      "name": "No. 103 Chillet",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-rayhound"
+      ]
+    },
+    {
+      "id": "pal-103b",
+      "name": "No. 103B Chillet Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-village"
+      ]
+    },
+    {
+      "id": "pal-104",
+      "name": "No. 104 Ragnahawk",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-ragnahawk"
+      ]
+    },
+    {
+      "id": "pal-105",
+      "name": "No. 105 Moldron",
+      "desc": "Paldeck",
+      "steps": [
+        "29-hunt-c3-inner"
+      ]
+    },
+    {
+      "id": "pal-105b",
+      "name": "No. 105B Moldron Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "106-alphas-last-moldron"
+      ]
+    },
+    {
+      "id": "pal-106",
+      "name": "No. 106 Palumba",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-oasis"
+      ]
+    },
+    {
+      "id": "pal-107",
+      "name": "No. 107 Digtoise",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-shore"
+      ]
+    },
+    {
+      "id": "pal-108",
+      "name": "No. 108 Broncherry",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-broncherry"
+      ]
+    },
+    {
+      "id": "pal-108b",
+      "name": "No. 108B Broncherry Aqua",
+      "desc": "Paldeck",
+      "steps": [
+        "65-hunt-f2-broncherry"
+      ]
+    },
+    {
+      "id": "pal-109",
+      "name": "No. 109 Dumud",
+      "desc": "Paldeck",
+      "steps": [
+        "18-hunt-b3-dumud"
+      ]
+    },
+    {
+      "id": "pal-109b",
+      "name": "No. 109B Dumud Gild",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-helzephyr"
+      ]
+    },
+    {
+      "id": "pal-110",
+      "name": "No. 110 Braloha",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-oasis"
+      ]
+    },
+    {
+      "id": "pal-111",
+      "name": "No. 111 Kitsun",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-kitsun"
+      ]
+    },
+    {
+      "id": "pal-111b",
+      "name": "No. 111B Kitsun Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-kitsun"
+      ]
+    },
+    {
+      "id": "pal-112",
+      "name": "No. 112 Blazehowl",
+      "desc": "Paldeck",
+      "steps": [
+        "49-hunt-e2-blazehowl"
+      ]
+    },
+    {
+      "id": "pal-112b",
+      "name": "No. 112B Blazehowl Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "30-dungeon-run-caves"
+      ]
+    },
+    {
+      "id": "pal-113",
+      "name": "No. 113 Warsect",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-warsect"
+      ]
+    },
+    {
+      "id": "pal-113b",
+      "name": "No. 113B Warsect Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "73-hunt-g2-red"
+      ]
+    },
+    {
+      "id": "pal-114",
+      "name": "No. 114 Frostplume",
+      "desc": "Paldeck",
+      "steps": [
+        "90-hunt-h3-frostplume"
+      ]
+    },
+    {
+      "id": "pal-115",
+      "name": "No. 115 Majex",
+      "desc": "Paldeck",
+      "steps": [
+        "41-hunt-d5-sanctuary"
+      ]
+    },
+    {
+      "id": "pal-116",
+      "name": "No. 116 Sibelyx",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-sibelyx"
+      ]
+    },
+    {
+      "id": "pal-116b",
+      "name": "No. 116B Sibelyx Primo",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-cloister"
+      ]
+    },
+    {
+      "id": "pal-117",
+      "name": "No. 117 Maraith",
+      "desc": "Paldeck",
+      "steps": [
+        "41-hunt-d5-night"
+      ]
+    },
+    {
+      "id": "pal-118",
+      "name": "No. 118 Shroomer",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-shroomer"
+      ]
+    },
+    {
+      "id": "pal-118b",
+      "name": "No. 118B Shroomer Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-shroomer"
+      ]
+    },
+    {
+      "id": "pal-119",
+      "name": "No. 119 Icelyn",
+      "desc": "Paldeck",
+      "steps": [
+        "47-hunt-e1-icelyn"
+      ]
+    },
+    {
+      "id": "pal-120",
+      "name": "No. 120 Gildra",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-sekhmet"
+      ]
+    },
+    {
+      "id": "pal-121",
+      "name": "No. 121 Jormuntide",
+      "desc": "Paldeck",
+      "steps": [
+        "67-alphas-five-jormuntide"
+      ]
+    },
+    {
+      "id": "pal-121b",
+      "name": "No. 121B Jormuntide Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "93-hunt-h4-ignis"
+      ]
+    },
+    {
+      "id": "pal-122",
+      "name": "No. 122 Suzaku",
+      "desc": "Paldeck",
+      "steps": [
+        "108-ravine-farm-eggs"
+      ]
+    },
+    {
+      "id": "pal-122b",
+      "name": "No. 122B Suzaku Aqua",
+      "desc": "Paldeck",
+      "steps": [
+        "90-hunt-h3-birds"
+      ]
+    },
+    {
+      "id": "pal-123",
+      "name": "No. 123 Dazemu",
+      "desc": "Paldeck",
+      "steps": [
+        "34-hunt-d2-sand"
+      ]
+    },
+    {
+      "id": "pal-124",
+      "name": "No. 124 Quivern",
+      "desc": "Paldeck",
+      "steps": [
+        "47-hunt-e1-quivern"
+      ]
+    },
+    {
+      "id": "pal-124b",
+      "name": "No. 124B Quivern Botan",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-verdash"
+      ]
+    },
+    {
+      "id": "pal-125",
+      "name": "No. 125 Lullu",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-lullu"
+      ]
+    },
+    {
+      "id": "pal-126",
+      "name": "No. 126 Kikit",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-kikit"
+      ]
+    },
+    {
+      "id": "pal-127",
+      "name": "No. 127 Yakumo",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-village"
+      ]
+    },
+    {
+      "id": "pal-128",
+      "name": "No. 128 Skutlass",
+      "desc": "Paldeck",
+      "steps": [
+        "36-hunt-d3-shore"
+      ]
+    },
+    {
+      "id": "pal-128b",
+      "name": "No. 128B Skutlass Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "49-hunt-e2-island"
+      ]
+    },
+    {
+      "id": "pal-129",
+      "name": "No. 129 Reptyro",
+      "desc": "Paldeck",
+      "steps": [
+        "49-hunt-e2-reptyro"
+      ]
+    },
+    {
+      "id": "pal-129b",
+      "name": "No. 129B Reptyro Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "54-hunt-e5-reptyro"
+      ]
+    },
+    {
+      "id": "pal-130",
+      "name": "No. 130 Starryon",
+      "desc": "Paldeck",
+      "steps": [
+        "73-hunt-g2-starryon"
+      ]
+    },
+    {
+      "id": "pal-130b",
+      "name": "No. 130B Starryon Primo",
+      "desc": "Paldeck",
+      "steps": [
+        "100-hunt-i1-lake"
+      ]
+    },
+    {
+      "id": "pal-131",
+      "name": "No. 131 Pierdon",
+      "desc": "Paldeck",
+      "steps": [
+        "49-hunt-e2-island"
+      ]
+    },
+    {
+      "id": "pal-131b",
+      "name": "No. 131B Pierdon Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "90-hunt-h3-cryst"
+      ]
+    },
+    {
+      "id": "pal-132",
+      "name": "No. 132 Cryolinx",
+      "desc": "Paldeck",
+      "steps": [
+        "47-hunt-e1-icelyn"
+      ]
+    },
+    {
+      "id": "pal-132b",
+      "name": "No. 132B Cryolinx Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-cryolinx"
+      ]
+    },
+    {
+      "id": "pal-133",
+      "name": "No. 133 Snugloo",
+      "desc": "Paldeck",
+      "steps": [
+        "33-hunt-d1-snugloo"
+      ]
+    },
+    {
+      "id": "pal-134",
+      "name": "No. 134 Wumpo",
+      "desc": "Paldeck",
+      "steps": [
+        "47-hunt-e1-wumpo"
+      ]
+    },
+    {
+      "id": "pal-134b",
+      "name": "No. 134B Wumpo Botan",
+      "desc": "Paldeck",
+      "steps": [
+        "44-alphas-three-east"
+      ]
+    },
+    {
+      "id": "pal-135",
+      "name": "No. 135 Sootseer",
+      "desc": "Paldeck",
+      "steps": [
+        "53-hunt-e4-sootseer"
+      ]
+    },
+    {
+      "id": "pal-136",
+      "name": "No. 136 Carnibora",
+      "desc": "Paldeck",
+      "steps": [
+        "59-victor-recruit-sanctuary"
+      ]
+    },
+    {
+      "id": "pal-137",
+      "name": "No. 137 Blazamut",
+      "desc": "Paldeck",
+      "steps": [
+        "49-hunt-e2-island"
+      ]
+    },
+    {
+      "id": "pal-137b",
+      "name": "No. 137B Blazamut Ryu",
+      "desc": "Paldeck",
+      "steps": [
+        "68-ryu-egg"
+      ]
+    },
+    {
+      "id": "pal-138",
+      "name": "No. 138 Dualith",
+      "desc": "Paldeck",
+      "steps": [
+        "54-hunt-e5-dualith"
+      ]
+    },
+    {
+      "id": "pal-138b",
+      "name": "No. 138B Dualith Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "93-hunt-h4-dualith"
+      ]
+    },
+    {
+      "id": "pal-139",
+      "name": "No. 139 Anubis",
+      "desc": "Paldeck",
+      "steps": [
+        "67-alphas-five-anubis"
+      ]
+    },
+    {
+      "id": "pal-140",
+      "name": "No. 140 Sekhmet",
+      "desc": "Paldeck",
+      "steps": [
+        "39-hunt-d4-sekhmet"
+      ]
+    },
+    {
+      "id": "pal-141",
+      "name": "No. 141 Prixter",
+      "desc": "Paldeck",
+      "steps": [
+        "52-hunt-e3-kikit"
+      ]
+    },
+    {
+      "id": "pal-141b",
+      "name": "No. 141B Prixter Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "93-hunt-h4-prixter"
+      ]
+    },
+    {
+      "id": "pal-142",
+      "name": "No. 142 Tetroise",
+      "desc": "Paldeck",
+      "steps": [
+        "54-hunt-e5-tetroise"
+      ]
+    },
+    {
+      "id": "pal-142b",
+      "name": "No. 142B Tetroise Primo",
+      "desc": "Paldeck",
+      "steps": [
+        "80-alphas-six-tetroise"
+      ]
+    },
+    {
+      "id": "pal-143",
+      "name": "No. 143 Nyafia",
+      "desc": "Paldeck",
+      "steps": [
+        "71-hunt-g1-plateau"
+      ]
+    },
+    {
+      "id": "pal-144",
+      "name": "No. 144 Mimog",
+      "desc": "Paldeck",
+      "steps": [
+        "54-hunt-e5-mimog"
+      ]
+    },
+    {
+      "id": "pal-145",
+      "name": "No. 145 Xenovader",
+      "desc": "Paldeck",
+      "steps": [
+        "87-xenolord-meteorite"
+      ]
+    },
+    {
+      "id": "pal-146",
+      "name": "No. 146 Xenogard",
+      "desc": "Paldeck",
+      "steps": [
+        "87-xenolord-meteorite"
+      ]
+    },
+    {
+      "id": "pal-147",
+      "name": "No. 147 Prunelia",
+      "desc": "Paldeck",
+      "steps": [
+        "73-hunt-g2-forest"
+      ]
+    },
+    {
+      "id": "pal-148",
+      "name": "No. 148 Nitemary",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-nitemary"
+      ]
+    },
+    {
+      "id": "pal-148b",
+      "name": "No. 148B Nitemary Botan",
+      "desc": "Paldeck",
+      "steps": [
+        "65-hunt-f2-nitemary"
+      ]
+    },
+    {
+      "id": "pal-149",
+      "name": "No. 149 Smokie",
+      "desc": "Paldeck",
+      "steps": [
+        "71-hunt-g1-beach"
+      ]
+    },
+    {
+      "id": "pal-149b",
+      "name": "No. 149B Smokie Cryst",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-islet"
+      ]
+    },
+    {
+      "id": "pal-150",
+      "name": "No. 150 Omascul",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-nitemary"
+      ]
+    },
+    {
+      "id": "pal-151",
+      "name": "No. 151 Whalaska",
+      "desc": "Paldeck",
+      "steps": [
+        "55-libero-caves"
+      ]
+    },
+    {
+      "id": "pal-151b",
+      "name": "No. 151B Whalaska Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "100-hunt-i1-grove"
+      ]
+    },
+    {
+      "id": "pal-152",
+      "name": "No. 152 Verdash",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-verdash"
+      ]
+    },
+    {
+      "id": "pal-153",
+      "name": "No. 153 Splatterina",
+      "desc": "Paldeck",
+      "steps": [
+        "71-hunt-g1-splatterina"
+      ]
+    },
+    {
+      "id": "pal-154",
+      "name": "No. 154 Gildane",
+      "desc": "Paldeck",
+      "steps": [
+        "73-hunt-g2-red"
+      ]
+    },
+    {
+      "id": "pal-155",
+      "name": "No. 155 Dogen",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-village"
+      ]
+    },
+    {
+      "id": "pal-156",
+      "name": "No. 156 Bulldosu",
+      "desc": "Paldeck",
+      "steps": [
+        "61-hunt-f1-village"
+      ]
+    },
+    {
+      "id": "pal-157",
+      "name": "No. 157 Celesdir",
+      "desc": "Paldeck",
+      "steps": [
+        "81-alphas-seven-celesdir"
+      ]
+    },
+    {
+      "id": "pal-157b",
+      "name": "No. 157B Celesdir Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "106-alphas-last-celesdir"
+      ]
+    },
+    {
+      "id": "pal-158",
+      "name": "No. 158 Astegon",
+      "desc": "Paldeck",
+      "steps": [
+        "67-alphas-five-astegon"
+      ]
+    },
+    {
+      "id": "pal-159",
+      "name": "No. 159 Knocklem",
+      "desc": "Paldeck",
+      "steps": [
+        "67-alphas-five-knocklem"
+      ]
+    },
+    {
+      "id": "pal-159b",
+      "name": "No. 159B Knocklem Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "93-hunt-h4-knocklem"
+      ]
+    },
+    {
+      "id": "pal-160",
+      "name": "No. 160 Silvegis",
+      "desc": "Paldeck",
+      "steps": [
+        "74-hexolite-gear-silvegis"
+      ]
+    },
+    {
+      "id": "pal-161",
+      "name": "No. 161 Azurmane",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-azurmane"
+      ]
+    },
+    {
+      "id": "pal-162",
+      "name": "No. 162 Valentail",
+      "desc": "Paldeck",
+      "steps": [
+        "85-hunt-h1-meadow"
+      ]
+    },
+    {
+      "id": "pal-163",
+      "name": "No. 163 Snock",
+      "desc": "Paldeck",
+      "steps": [
+        "85-hunt-h1-meadow"
+      ]
+    },
+    {
+      "id": "pal-163b",
+      "name": "No. 163B Snock Terra",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-ravine"
+      ]
+    },
+    {
+      "id": "pal-164",
+      "name": "No. 164 Souffline",
+      "desc": "Paldeck",
+      "steps": [
+        "85-hunt-h1-souffline"
+      ]
+    },
+    {
+      "id": "pal-165",
+      "name": "No. 165 Lapiron",
+      "desc": "Paldeck",
+      "steps": [
+        "85-hunt-h1-woods"
+      ]
+    },
+    {
+      "id": "pal-166",
+      "name": "No. 166 Hoodle",
+      "desc": "Paldeck",
+      "steps": [
+        "85-hunt-h1-woods"
+      ]
+    },
+    {
+      "id": "pal-167",
+      "name": "No. 167 Slowatt",
+      "desc": "Paldeck",
+      "steps": [
+        "86-hunt-h2-slowatt"
+      ]
+    },
+    {
+      "id": "pal-168",
+      "name": "No. 168 Bakemi",
+      "desc": "Paldeck",
+      "steps": [
+        "85-hunt-h1-woods"
+      ]
+    },
+    {
+      "id": "pal-169",
+      "name": "No. 169 Solmora",
+      "desc": "Paldeck",
+      "steps": [
+        "86-hunt-h2-solmora"
+      ]
+    },
+    {
+      "id": "pal-169b",
+      "name": "No. 169B Solmora Lux",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-solmora"
+      ]
+    },
+    {
+      "id": "pal-170",
+      "name": "No. 170 Lapure",
+      "desc": "Paldeck",
+      "steps": [
+        "86-hunt-h2-lapure"
+      ]
+    },
+    {
+      "id": "pal-171",
+      "name": "No. 171 Eidrolon",
+      "desc": "Paldeck",
+      "steps": [
+        "92-alphas-eight-eidrolon"
+      ]
+    },
+    {
+      "id": "pal-171b",
+      "name": "No. 171B Eidrolon Ignis",
+      "desc": "Paldeck",
+      "steps": [
+        "106-alphas-last-mist"
+      ]
+    },
+    {
+      "id": "pal-172",
+      "name": "No. 172 Dynamoff",
+      "desc": "Paldeck",
+      "steps": [
+        "86-hunt-h2-dynamoff"
+      ]
+    },
+    {
+      "id": "pal-173",
+      "name": "No. 173 Tropicaw",
+      "desc": "Paldeck",
+      "steps": [
+        "90-hunt-h3-birds"
+      ]
+    },
+    {
+      "id": "pal-174",
+      "name": "No. 174 Flaracle",
+      "desc": "Paldeck",
+      "steps": [
+        "92-alphas-eight-flaracle"
+      ]
+    },
+    {
+      "id": "pal-175",
+      "name": "No. 175 Ophydia",
+      "desc": "Paldeck",
+      "steps": [
+        "92-alphas-eight-ophydia"
+      ]
+    },
+    {
+      "id": "pal-176",
+      "name": "No. 176 Dupin",
+      "desc": "Paldeck",
+      "steps": [
+        "100-hunt-i1-lake"
+      ]
+    },
+    {
+      "id": "pal-177",
+      "name": "No. 177 Roujay",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-ravine"
+      ]
+    },
+    {
+      "id": "pal-178",
+      "name": "No. 178 Venusa",
+      "desc": "Paldeck",
+      "steps": [
+        "106-alphas-last-mist"
+      ]
+    },
+    {
+      "id": "pal-179",
+      "name": "No. 179 Mycora",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-cloister"
+      ]
+    },
+    {
+      "id": "pal-180",
+      "name": "No. 180 Loomen",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-cloister"
+      ]
+    },
+    {
+      "id": "pal-181",
+      "name": "No. 181 Wistella",
+      "desc": "Paldeck",
+      "steps": [
+        "92-alphas-eight-wistella"
+      ]
+    },
+    {
+      "id": "pal-182",
+      "name": "No. 182 Solenne",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-solenne"
+      ]
+    },
+    {
+      "id": "pal-183",
+      "name": "No. 183 Renjishi",
+      "desc": "Paldeck",
+      "steps": [
+        "106-alphas-last-renjishi"
+      ]
+    },
+    {
+      "id": "pal-184",
+      "name": "No. 184 Aegidron",
+      "desc": "Paldeck",
+      "steps": [
+        "106-alphas-last-aegidron"
+      ]
+    },
+    {
+      "id": "pal-185",
+      "name": "No. 185 Grizzbolt",
+      "desc": "Paldeck",
+      "steps": [
+        "100-hunt-i1-grizzbolt"
+      ]
+    },
+    {
+      "id": "pal-186",
+      "name": "No. 186 Lyleen",
+      "desc": "Paldeck",
+      "steps": [
+        "80-alphas-six-lyleen"
+      ]
+    },
+    {
+      "id": "pal-186b",
+      "name": "No. 186B Lyleen Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "80-alphas-six-lyleen"
+      ]
+    },
+    {
+      "id": "pal-187",
+      "name": "No. 187 Orserk",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-orserk"
+      ]
+    },
+    {
+      "id": "pal-188",
+      "name": "No. 188 Faleris",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-faleris"
+      ]
+    },
+    {
+      "id": "pal-188b",
+      "name": "No. 188B Faleris Aqua",
+      "desc": "Paldeck",
+      "steps": [
+        "77-hunt-g3-azurmane"
+      ]
+    },
+    {
+      "id": "pal-189",
+      "name": "No. 189 Shadowbeak",
+      "desc": "Paldeck",
+      "steps": [
+        "59-victor-recruit-sanctuary"
+      ]
+    },
+    {
+      "id": "pal-190",
+      "name": "No. 190 Selyne",
+      "desc": "Paldeck",
+      "steps": [
+        "104-hunt-i3-selyne"
+      ]
+    },
+    {
+      "id": "pal-191",
+      "name": "No. 191 Bastigor",
+      "desc": "Paldeck",
+      "steps": [
+        "101-hunt-i2-wild"
+      ]
+    },
+    {
+      "id": "pal-192",
+      "name": "No. 192 Shaolong",
+      "desc": "Paldeck",
+      "steps": [
+        "100-hunt-i1-shaolong"
+      ]
+    },
+    {
+      "id": "pal-193",
+      "name": "No. 193 Silvance",
+      "desc": "Paldeck",
+      "steps": [
+        "105-guardians-silvance"
+      ]
+    },
+    {
+      "id": "pal-194",
+      "name": "No. 194 Dandilord",
+      "desc": "Paldeck",
+      "steps": [
+        "105-guardians-dandilord"
+      ]
+    },
+    {
+      "id": "pal-195",
+      "name": "No. 195 Bellanoir",
+      "desc": "Paldeck",
+      "steps": [
+        "43-first-raid-egg"
+      ]
+    },
+    {
+      "id": "pal-195b",
+      "name": "No. 195B Bellanoir Libero",
+      "desc": "Paldeck",
+      "steps": [
+        "55-libero-egg"
+      ]
+    },
+    {
+      "id": "pal-196",
+      "name": "No. 196 Xenolord",
+      "desc": "Paldeck",
+      "steps": [
+        "87-xenolord-egg"
+      ]
+    },
+    {
+      "id": "pal-197",
+      "name": "No. 197 Hartalis",
+      "desc": "Paldeck",
+      "steps": [
+        "95-hartalis-egg"
+      ]
+    },
+    {
+      "id": "pal-198",
+      "name": "No. 198 Paladius",
+      "desc": "Paldeck",
+      "steps": [
+        "82-legends-knights"
+      ]
+    },
+    {
+      "id": "pal-199",
+      "name": "No. 199 Necromus",
+      "desc": "Paldeck",
+      "steps": [
+        "82-legends-knights"
+      ]
+    },
+    {
+      "id": "pal-200",
+      "name": "No. 200 Frostallion",
+      "desc": "Paldeck",
+      "steps": [
+        "82-legends-frostallion"
+      ]
+    },
+    {
+      "id": "pal-200b",
+      "name": "No. 200B Frostallion Noct",
+      "desc": "Paldeck",
+      "steps": [
+        "82-legends-noct"
+      ]
+    },
+    {
+      "id": "pal-201",
+      "name": "No. 201 Neptilius",
+      "desc": "Paldeck",
+      "steps": [
+        "82-legends-neptilius"
+      ]
+    },
+    {
+      "id": "pal-202",
+      "name": "No. 202 Jetragon",
+      "desc": "Paldeck",
+      "steps": [
+        "94-jetragon-catch"
+      ]
+    },
+    {
+      "id": "pal-203",
+      "name": "No. 203 Panthalus",
+      "desc": "Paldeck",
+      "steps": [
+        "96-panthalus-boss"
+      ]
+    },
+    {
+      "id": "pal-204",
+      "name": "No. 204 Astralym",
+      "desc": "Paldeck",
+      "steps": [
+        "112-astralym-hatch"
+      ]
+    },
+    {
+      "id": "mission-main-unlockfasttravel",
+      "name": "Activate Great Eagle Statue",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-statue"
+      ]
+    },
+    {
+      "id": "mission-main-defeatworldtreemiddleboss",
+      "name": "Path to the Abyss",
+      "desc": "Main mission",
+      "steps": [
+        "105-guardians-seal"
+      ]
+    },
+    {
+      "id": "mission-main-defeatworldtreedragon",
+      "name": "Awakening",
+      "desc": "Main mission",
+      "steps": [
+        "111-awakening-boss"
+      ]
+    },
+    {
+      "id": "mission-main-tutorialstart",
+      "name": "The First Islander",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-statue"
+      ]
+    },
+    {
+      "id": "mission-main-opensurvivalguide",
+      "name": "How to Stay Alive",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-guide"
+      ]
+    },
+    {
+      "id": "mission-main-buildworkbench",
+      "name": "Set Up a Workbench",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-tools"
+      ]
+    },
+    {
+      "id": "mission-main-crafttools",
+      "name": "Crafting an Axe and a Pickaxe",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-tools"
+      ]
+    },
+    {
+      "id": "mission-main-statusup",
+      "name": "Enhance Stats",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-stats"
+      ]
+    },
+    {
+      "id": "mission-main-catchpal",
+      "name": "Catching a Pal",
+      "desc": "Main mission",
+      "steps": [
+        "01-first-camp-catch"
+      ]
+    },
+    {
+      "id": "mission-main-workpal",
+      "name": "Putting Pals to Work",
+      "desc": "Main mission",
+      "steps": [
+        "02-first-base-palbox"
+      ]
+    },
+    {
+      "id": "mission-main-eatfood",
+      "name": "Filling Your Belly",
+      "desc": "Main mission",
+      "steps": [
+        "02-first-base-eat"
+      ]
+    },
+    {
+      "id": "mission-main-capturesheepball",
+      "name": "The Weakest Pal",
+      "desc": "Main mission",
+      "steps": [
+        "02-first-base-lamball"
+      ]
+    },
+    {
+      "id": "mission-main-prepareequipment",
+      "name": "Gearing Up",
+      "desc": "Main mission",
+      "steps": [
+        "02-first-base-gear"
+      ]
+    },
+    {
+      "id": "mission-main-smallvillage",
+      "name": "Small Settlement",
+      "desc": "Main mission",
+      "steps": [
+        "04-settlement-chief"
+      ]
+    },
+    {
+      "id": "mission-main-craftpalgear",
+      "name": "Crafting Pal Gear",
+      "desc": "Main mission",
+      "steps": [
+        "04-settlement-harness"
+      ]
+    },
+    {
+      "id": "mission-main-raynesyndicate",
+      "name": "The Rayne Syndicate",
+      "desc": "Main mission",
+      "steps": [
+        "07-tower-one-boss"
+      ]
+    },
+    {
+      "id": "mission-main-returnsmallvillage",
+      "name": "The Key Sphere",
+      "desc": "Main mission",
+      "steps": [
+        "07-tower-one-chief"
+      ]
+    },
+    {
+      "id": "mission-main-talkgrassboss",
+      "name": "Zoe Rayne",
+      "desc": "Main mission",
+      "steps": [
+        "07-tower-one-talk"
+      ]
+    },
+    {
+      "id": "mission-main-defeatforestboss",
+      "name": "Thou Shalt Not Harm Pals",
+      "desc": "Main mission",
+      "steps": [
+        "16-tower-two-report"
+      ]
+    },
+    {
+      "id": "mission-main-collectkeyspheres",
+      "name": "Gathering the Key Spheres",
+      "desc": "Main mission",
+      "steps": [
+        "88-tower-eight-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatvolcanoboss",
+      "name": "Flawless Victory Fixation",
+      "desc": "Main mission",
+      "steps": [
+        "28-tower-three-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatdesertboss",
+      "name": "Ruler of the Sands",
+      "desc": "Main mission",
+      "steps": [
+        "38-tower-four-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatsnowymountainboss",
+      "name": "Interspecies Experiments",
+      "desc": "Main mission",
+      "steps": [
+        "58-tower-five-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatsakurajimaboss",
+      "name": "A Fine Night for a Drink",
+      "desc": "Main mission",
+      "steps": [
+        "62-tower-six-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatvikingboss",
+      "name": "Bearer of All Burdens",
+      "desc": "Main mission",
+      "steps": [
+        "76-tower-seven-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatskyislandboss",
+      "name": "Hope Springs Eternal",
+      "desc": "Main mission",
+      "steps": [
+        "88-tower-eight-report"
+      ]
+    },
+    {
+      "id": "mission-main-talkskyboss",
+      "name": "The Sunreacher",
+      "desc": "Main mission",
+      "steps": [
+        "88-tower-eight-report"
+      ]
+    },
+    {
+      "id": "mission-main-talkskybossagain",
+      "name": "The Calamity",
+      "desc": "Main mission",
+      "steps": [
+        "88-tower-eight-report"
+      ]
+    },
+    {
+      "id": "mission-main-defeatkingwhale",
+      "name": "Panthalus",
+      "desc": "Main mission",
+      "steps": [
+        "96-panthalus-report"
+      ]
+    },
+    {
+      "id": "mission-main-reachworldtree",
+      "name": "To the World Tree",
+      "desc": "Main mission",
+      "steps": [
+        "99-world-tree-enter"
+      ]
+    },
+    {
+      "id": "mission-main-talkworldtreenpc",
+      "name": "Sin",
+      "desc": "Main mission",
+      "steps": [
+        "99-world-tree-sin"
+      ]
+    },
+    {
+      "id": "mission-main-worldtreeabyss",
+      "name": "The Sealed Calamity",
+      "desc": "Main mission",
+      "steps": [
+        "105-guardians-seal"
+      ]
+    },
+    {
+      "id": "mission-sub-farmer01",
+      "name": "Pal's Blessing",
+      "desc": "Side mission",
+      "steps": [
+        "04-settlement-blessing"
+      ]
+    },
+    {
+      "id": "mission-sub-farmer02",
+      "name": "Hungry for Recruits",
+      "desc": "Side mission",
+      "steps": [
+        "13-forest-jobs-recruits"
+      ]
+    },
+    {
+      "id": "mission-sub-farmer03",
+      "name": "A Special Dish",
+      "desc": "Side mission",
+      "steps": [
+        "04-settlement-dish"
+      ]
+    },
+    {
+      "id": "mission-sub-farmer04",
+      "name": "Medical Bills",
+      "desc": "Side mission",
+      "steps": [
+        "13-forest-jobs-bills"
+      ]
+    },
+    {
+      "id": "mission-sub-scholar01",
+      "name": "Prove the Legend!",
+      "desc": "Side mission",
+      "steps": [
+        "82-legends-scholar"
+      ]
+    },
+    {
+      "id": "mission-sub-scholar02",
+      "name": "Lock In",
+      "desc": "Side mission",
+      "steps": [
+        "50-snow-jobs-scholar"
+      ]
+    },
+    {
+      "id": "mission-sub-scholar03",
+      "name": "Give a Fuack",
+      "desc": "Side mission",
+      "steps": [
+        "13-forest-jobs-fuack"
+      ]
+    },
+    {
+      "id": "mission-sub-scholar04",
+      "name": "Metal on Your Mind",
+      "desc": "Side mission",
+      "steps": [
+        "72-fey-jobs-chromite"
+      ]
+    },
+    {
+      "id": "mission-sub-breeder01",
+      "name": "Breeding Basics",
+      "desc": "Side mission",
+      "steps": [
+        "17-lab-and-breeding-breeder"
+      ]
+    },
+    {
+      "id": "mission-sub-breeder02",
+      "name": "Farewell Under the Sakura Tree",
+      "desc": "Side mission",
+      "steps": [
+        "80-alphas-six-farewell"
+      ]
+    },
+    {
+      "id": "mission-sub-breeder03",
+      "name": "No Mercy for Pal Thieves",
+      "desc": "Side mission",
+      "steps": [
+        "35-duneshelter-thief"
+      ]
+    },
+    {
+      "id": "mission-sub-breeder04",
+      "name": "Operation: Splatterina Spree",
+      "desc": "Side mission",
+      "steps": [
+        "72-fey-jobs-splatterina"
+      ]
+    },
+    {
+      "id": "mission-sub-ranger01",
+      "name": "Hunting Essentials",
+      "desc": "Side mission",
+      "steps": [
+        "35-duneshelter-ranger"
+      ]
+    },
+    {
+      "id": "mission-sub-ranger02",
+      "name": "The Fugitive",
+      "desc": "Side mission",
+      "steps": [
+        "42-loose-ends-fugitive"
+      ]
+    },
+    {
+      "id": "mission-sub-ranger03",
+      "name": "Formidable Faleris Aqua",
+      "desc": "Side mission",
+      "steps": [
+        "78-bjorn-recruit-aqua"
+      ]
+    },
+    {
+      "id": "mission-sub-ranger04",
+      "name": "A Sweet Deal",
+      "desc": "Side mission",
+      "steps": [
+        "118-small-jobs-bees"
+      ]
+    },
+    {
+      "id": "mission-sub-nomad01",
+      "name": "A True Ascent Ends in Descent",
+      "desc": "Side mission",
+      "steps": [
+        "50-snow-jobs-climber"
+      ]
+    },
+    {
+      "id": "mission-sub-nomad02",
+      "name": "Sparkly and Smooth",
+      "desc": "Side mission",
+      "steps": [
+        "72-fey-jobs-sand"
+      ]
+    },
+    {
+      "id": "mission-sub-nomad03",
+      "name": "Dungeon Hunt",
+      "desc": "Side mission",
+      "steps": [
+        "13-forest-jobs-dungeon"
+      ]
+    },
+    {
+      "id": "mission-sub-nomad04",
+      "name": "Easygoing Adventures",
+      "desc": "Side mission",
+      "steps": [
+        "63-sakura-jobs-yakumo"
+      ]
+    },
+    {
+      "id": "mission-sub-zoe01",
+      "name": "Don't Get Cocky",
+      "desc": "Side mission",
+      "steps": [
+        "27-zoe-chain-show"
+      ]
+    },
+    {
+      "id": "mission-sub-zoe02",
+      "name": "I Still Don't Trust You",
+      "desc": "Side mission",
+      "steps": [
+        "27-zoe-chain-alliance"
+      ]
+    },
+    {
+      "id": "mission-sub-zoe03",
+      "name": "A Warm Memory",
+      "desc": "Side mission",
+      "steps": [
+        "27-zoe-chain-memento"
+      ]
+    },
+    {
+      "id": "mission-sub-angler01",
+      "name": "A Fine Day for Fishing",
+      "desc": "Side mission",
+      "steps": [
+        "18-hunt-b3-finsider"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-a-01",
+      "name": "Sub_PalDisplay_A_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-south"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-b-01",
+      "name": "Sub_PalDisplay_B_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-south"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-c-01",
+      "name": "Sub_PalDisplay_C_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-south"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-d-01",
+      "name": "Sub_PalDisplay_D_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-south"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-e-01",
+      "name": "Sub_PalDisplay_E_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-middle"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-f-01",
+      "name": "Sub_PalDisplay_F_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-middle"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-g-01",
+      "name": "Sub_PalDisplay_G_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-middle"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-h-01",
+      "name": "Sub_PalDisplay_H_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-far"
+      ]
+    },
+    {
+      "id": "mission-sub-paldisplay-i-01",
+      "name": "Sub_PalDisplay_I_01",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-far"
+      ]
+    },
+    {
+      "id": "mission-sub-palcapturecountreward",
+      "name": "Request from a Wise Hunter",
+      "desc": "Side mission",
+      "steps": [
+        "23-fisherman-hunter"
+      ]
+    },
+    {
+      "id": "mission-sub-bossdefeatreward",
+      "name": "Request from a Veteran Hunter",
+      "desc": "Side mission",
+      "steps": [
+        "14-alphas-one-reward"
+      ]
+    },
+    {
+      "id": "mission-sub-paldexreward",
+      "name": "Request from a Pal Ecological Researcher",
+      "desc": "Side mission",
+      "steps": [
+        "117-critics-deck"
+      ]
+    },
+    {
+      "id": "mission-sub-foodreward",
+      "name": "Request from an Arrogant Foodie",
+      "desc": "Side mission",
+      "steps": [
+        "35-duneshelter-foodie"
+      ]
+    },
+    {
+      "id": "mission-sub-kigurumi01",
+      "name": "That's That Me, Depresso!",
+      "desc": "Side mission",
+      "steps": [
+        "118-small-jobs-costume"
+      ]
+    },
+    {
+      "id": "mission-sub-zoe04",
+      "name": "Zoe's Sphere",
+      "desc": "Side mission",
+      "steps": [
+        "27-zoe-chain-thirty"
+      ]
+    },
+    {
+      "id": "mission-sub-zoe-halloween",
+      "name": "Happy Halloween!",
+      "desc": "Side mission",
+      "steps": [
+        "27-zoe-chain-costume"
+      ]
+    },
+    {
+      "id": "mission-sub-kigurumi01-replay",
+      "name": "That's That Me, Depresso!",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-strongoldman01",
+      "name": "Captured Adventurer",
+      "desc": "Side mission",
+      "steps": [
+        "09-hunt-a4-rescue"
+      ]
+    },
+    {
+      "id": "mission-sub-strongoldman02",
+      "name": "Taking Down a Bounty",
+      "desc": "Side mission",
+      "steps": [
+        "50-snow-jobs-bounty"
+      ]
+    },
+    {
+      "id": "mission-sub-strongoldman03",
+      "name": "The Proxy",
+      "desc": "Side mission",
+      "steps": [
+        "91-sun-jobs-proxy"
+      ]
+    },
+    {
+      "id": "mission-sub-strongoldman04",
+      "name": "The Past",
+      "desc": "Side mission",
+      "steps": [
+        "91-sun-jobs-past"
+      ]
+    },
+    {
+      "id": "mission-sub-strongoldman05",
+      "name": "The Knight’s Last Stand",
+      "desc": "Side mission",
+      "steps": [
+        "91-sun-jobs-knight"
+      ]
+    },
+    {
+      "id": "mission-sub-rookieexpeditionteam01",
+      "name": "The Rookie Expedition Team",
+      "desc": "Side mission",
+      "steps": [
+        "13-forest-jobs-rookies"
+      ]
+    },
+    {
+      "id": "mission-sub-rookieexpeditionteam02",
+      "name": "Budding",
+      "desc": "Side mission",
+      "steps": [
+        "42-loose-ends-budding"
+      ]
+    },
+    {
+      "id": "mission-sub-rookieexpeditionteam03",
+      "name": "Growth",
+      "desc": "Side mission",
+      "steps": [
+        "42-loose-ends-growth"
+      ]
+    },
+    {
+      "id": "mission-sub-rookieexpeditionteam04",
+      "name": "A Sterile Flower",
+      "desc": "Side mission",
+      "steps": [
+        "91-sun-jobs-flower"
+      ]
+    },
+    {
+      "id": "mission-sub-lonewolf01",
+      "name": "The Sable Loner",
+      "desc": "Side mission",
+      "steps": [
+        "63-sakura-jobs-wolf"
+      ]
+    },
+    {
+      "id": "mission-sub-lonewolf02",
+      "name": "Reminiscent Wandering",
+      "desc": "Side mission",
+      "steps": [
+        "72-fey-jobs-wolf"
+      ]
+    },
+    {
+      "id": "mission-sub-lonewolf03",
+      "name": "The Unsheathed Katana",
+      "desc": "Side mission",
+      "steps": [
+        "94-jetragon-katana"
+      ]
+    },
+    {
+      "id": "mission-sub-deliverysulfur",
+      "name": "Stockpiling Sulfur",
+      "desc": "Side mission",
+      "steps": [
+        "23-fisherman-deliver"
+      ]
+    },
+    {
+      "id": "mission-sub-deliverywood-fine",
+      "name": "Stockpiling Hardwood",
+      "desc": "Side mission",
+      "steps": [
+        "23-fisherman-deliver"
+      ]
+    },
+    {
+      "id": "mission-sub-deliveryquartz",
+      "name": "Stockpiling Pure Quartz",
+      "desc": "Side mission",
+      "steps": [
+        "50-snow-jobs-quartz"
+      ]
+    },
+    {
+      "id": "mission-sub-deliveryrainbowcrystal",
+      "name": "Stockpiling Hexolite Quartz",
+      "desc": "Side mission",
+      "steps": [
+        "72-fey-jobs-crystal"
+      ]
+    },
+    {
+      "id": "mission-sub-deliveryskyislandore",
+      "name": "Stockpiling Soralite",
+      "desc": "Side mission",
+      "steps": [
+        "89-ancient-gear-citizen"
+      ]
+    },
+    {
+      "id": "mission-sub-howsurviveworldtree",
+      "name": "Surviving the World Tree",
+      "desc": "Side mission",
+      "steps": [
+        "99-world-tree-wood"
+      ]
+    },
+    {
+      "id": "mission-sub-yakushimadungeon",
+      "name": "Beyond Dimensions",
+      "desc": "Side mission",
+      "steps": [
+        "66-terraria-report"
+      ]
+    },
+    {
+      "id": "mission-sub-yakushimaboss002",
+      "name": "From the Far Side of the Moon",
+      "desc": "Side mission",
+      "steps": [
+        "66-terraria-end"
+      ]
+    },
+    {
+      "id": "mission-sub-bosscapture-lily",
+      "name": "Thou Shalt Not Deceive Thyself",
+      "desc": "Side mission",
+      "steps": [
+        "19-lily-recruit-end"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossawaken-lily",
+      "name": "Upholding Promises",
+      "desc": "Side mission",
+      "steps": [
+        "114-awaken-1-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-lily",
+      "name": "Lily's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-lily-awaken",
+      "name": "Lily's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-bosscapture-electricboss",
+      "name": "Rekindling a Burnt-Out Soul",
+      "desc": "Side mission",
+      "steps": [
+        "51-axel-recruit-join"
+      ]
+    },
+    {
+      "id": "mission-sub-bosscapture-snowboss",
+      "name": "Subject Under Observation",
+      "desc": "Side mission",
+      "steps": [
+        "59-victor-recruit-join"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossawaken-snowboss",
+      "name": "Experiment: Ability Enhancement",
+      "desc": "Side mission",
+      "steps": [
+        "115-awaken-2-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-snowboss",
+      "name": "Victor's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-awaken-snowboss",
+      "name": "Victor's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossawaken-sakurajimaboss",
+      "name": "Defying Eternity",
+      "desc": "Side mission",
+      "steps": [
+        "115-awaken-2-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-sakurajimaboss",
+      "name": "Saya's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-awaken-sakurajimaboss",
+      "name": "Saya's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-bosscapture-vikingboss",
+      "name": "The True Jarl",
+      "desc": "Side mission",
+      "steps": [
+        "78-bjorn-recruit-third"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossawaken-vikingboss",
+      "name": "Marching Forth as One",
+      "desc": "Side mission",
+      "steps": [
+        "115-awaken-2-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-vikingboss",
+      "name": "Bjorn's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-awaken-vikingboss",
+      "name": "Bjorn's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossawaken-sorajimaboss",
+      "name": "To Usher In the Dawn",
+      "desc": "Side mission",
+      "steps": [
+        "115-awaken-2-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-sorajimaboss",
+      "name": "Auri's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-awaken-sorajimaboss",
+      "name": "Auri's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossawaken-electricboss",
+      "name": "To Greater Heights",
+      "desc": "Side mission",
+      "steps": [
+        "114-awaken-1-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-electricboss",
+      "name": "Axel's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-awaken-electricboss",
+      "name": "Axel's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-bosscapture-desertboss",
+      "name": "Incarcerated Ruler",
+      "desc": "Side mission",
+      "steps": [
+        "40-marcus-recruit-join"
+      ]
+    },
+    {
+      "id": "mission-sub-bosscapture-saya",
+      "name": "Drunk on Freedom",
+      "desc": "Side mission",
+      "steps": [
+        "63-sakura-jobs-leader"
+      ]
+    },
+    {
+      "id": "mission-sub-bosscapture-worldtreedragon",
+      "name": "The End of the World",
+      "desc": "Side mission",
+      "steps": [
+        "112-astralym-tree"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossawaken-grassboss",
+      "name": "With You, Maybe",
+      "desc": "Side mission",
+      "steps": [
+        "114-awaken-1-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossawaken-desertboss",
+      "name": "Survival of the Fittest",
+      "desc": "Side mission",
+      "steps": [
+        "114-awaken-1-four"
+      ]
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-desertboss",
+      "name": "Marcus's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-towerbossrejoin-awaken-desertboss",
+      "name": "Marcus's Request",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "mission-sub-skinchange",
+      "name": "Dressed to Impress",
+      "desc": "Side mission",
+      "steps": [
+        "04-settlement-dress"
+      ]
+    },
+    {
+      "id": "mission-sub-bosscapture-auri",
+      "name": "After a Thousand Autumns, Spring",
+      "desc": "Side mission",
+      "steps": [
+        "91-sun-jobs-auri"
+      ]
+    },
+    {
+      "id": "mission-sub-bossrejoin-worldtreedragon",
+      "name": "Rebirth",
+      "desc": "Side mission",
+      "excluded": "A replacement or repeat of another mission, not a separate one"
+    },
+    {
+      "id": "effigy-capturepower",
+      "name": "Lifmunk Effigies",
+      "desc": "155 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-flamebambi",
+      "name": "Rooby Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-guardiandog",
+      "name": "Yakumo Effigies",
+      "desc": "4 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-icecrocodile",
+      "name": "Munchill Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-lazydragon",
+      "name": "Relaxaurus Effigies",
+      "desc": "4 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-leafmomonga",
+      "name": "Herbil Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-monkey",
+      "name": "Tanzee Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-mutant",
+      "name": "Lunaris Effigies",
+      "desc": "4 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-negativekoala",
+      "name": "Depresso Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-penguin",
+      "name": "Pengullet Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-pinkcat",
+      "name": "Cattiva Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "effigy-sheepball",
+      "name": "Lamball Effigies",
+      "desc": "30 placed in the world",
+      "steps": [
+        "143-last-pickups-effigies"
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "desc": "64 placed in the world",
+      "steps": [
+        "143-last-pickups-notes"
+      ]
+    },
+    {
+      "id": "fast-travel",
+      "name": "Fast travel points",
+      "desc": "152 placed in the world",
+      "steps": [
+        "143-last-pickups-notes"
+      ]
+    },
+    {
+      "id": "research-handcraft",
+      "name": "Base research: Handcraft",
+      "desc": "22 entries",
+      "steps": [
+        "140-research-2-four"
+      ]
+    },
+    {
+      "id": "research-emitflame",
+      "name": "Base research: EmitFlame",
+      "desc": "20 entries",
+      "steps": [
+        "140-research-2-four"
+      ]
+    },
+    {
+      "id": "research-watering",
+      "name": "Base research: Watering",
+      "desc": "18 entries",
+      "steps": [
+        "139-research-1-five"
+      ]
+    },
+    {
+      "id": "research-seeding",
+      "name": "Base research: Seeding",
+      "desc": "19 entries",
+      "steps": [
+        "139-research-1-five"
+      ]
+    },
+    {
+      "id": "research-generateelectricity",
+      "name": "Base research: GenerateElectricity",
+      "desc": "18 entries",
+      "steps": [
+        "140-research-2-four"
+      ]
+    },
+    {
+      "id": "research-deforest",
+      "name": "Base research: Deforest",
+      "desc": "18 entries",
+      "steps": [
+        "139-research-1-five"
+      ]
+    },
+    {
+      "id": "research-mining",
+      "name": "Base research: Mining",
+      "desc": "19 entries",
+      "steps": [
+        "139-research-1-five"
+      ]
+    },
+    {
+      "id": "research-cool",
+      "name": "Base research: Cool",
+      "desc": "19 entries",
+      "steps": [
+        "139-research-1-five"
+      ]
+    },
+    {
+      "id": "research-productmedicine",
+      "name": "Base research: ProductMedicine",
+      "desc": "15 entries",
+      "steps": [
+        "140-research-2-four"
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology tree",
+      "desc": "603 entries in the data",
+      "steps": [
+        "142-technology-manuals"
+      ]
+    },
+    {
+      "id": "boss-grassboss-normal",
+      "name": "Grizzbolt, Normal",
+      "desc": "Level 10",
+      "steps": [
+        "07-tower-one-boss"
+      ]
+    },
+    {
+      "id": "boss-grassboss-hard",
+      "name": "Grizzbolt, Hard",
+      "desc": "Level 72",
+      "steps": [
+        "123-hard-1-zoe"
+      ]
+    },
+    {
+      "id": "boss-forestboss-normal",
+      "name": "Lyleen, Normal",
+      "desc": "Level 20",
+      "steps": [
+        "16-tower-two-boss"
+      ]
+    },
+    {
+      "id": "boss-forestboss-hard",
+      "name": "Lyleen, Hard",
+      "desc": "Level 74",
+      "steps": [
+        "123-hard-1-lily"
+      ]
+    },
+    {
+      "id": "boss-desertboss-normal",
+      "name": "Faleris, Normal",
+      "desc": "Level 40",
+      "steps": [
+        "38-tower-four-boss"
+      ]
+    },
+    {
+      "id": "boss-desertboss-hard",
+      "name": "Faleris, Hard",
+      "desc": "Level 78",
+      "steps": [
+        "124-hard-2-marcus"
+      ]
+    },
+    {
+      "id": "boss-electricboss-normal",
+      "name": "Orserk, Normal",
+      "desc": "Level 30",
+      "steps": [
+        "28-tower-three-boss"
+      ]
+    },
+    {
+      "id": "boss-electricboss-hard",
+      "name": "Orserk, Hard",
+      "desc": "Level 76",
+      "steps": [
+        "124-hard-2-axel"
+      ]
+    },
+    {
+      "id": "boss-snowboss-normal",
+      "name": "Shadowbeak, Normal",
+      "desc": "Level 50",
+      "steps": [
+        "58-tower-five-boss"
+      ]
+    },
+    {
+      "id": "boss-snowboss-hard",
+      "name": "Shadowbeak, Hard",
+      "desc": "Level 80",
+      "steps": [
+        "125-hard-3-victor"
+      ]
+    },
+    {
+      "id": "boss-sakurajimaboss-normal",
+      "name": "Selyne, Normal",
+      "desc": "Level 55",
+      "steps": [
+        "62-tower-six-boss"
+      ]
+    },
+    {
+      "id": "boss-sakurajimaboss-hard",
+      "name": "Selyne, Hard",
+      "desc": "Level 80",
+      "steps": [
+        "125-hard-3-saya"
+      ]
+    },
+    {
+      "id": "boss-vikingboss-normal",
+      "name": "Bastigor, Normal",
+      "desc": "Level 60",
+      "steps": [
+        "76-tower-seven-boss"
+      ]
+    },
+    {
+      "id": "boss-vikingboss-hard",
+      "name": "Bastigor, Hard",
+      "desc": "Level 80",
+      "steps": [
+        "126-hard-4-bjorn"
+      ]
+    },
+    {
+      "id": "boss-kingwhaleboss-normal",
+      "name": "Panthalus, Normal",
+      "desc": "Level 70",
+      "steps": [
+        "96-panthalus-boss"
+      ]
+    },
+    {
+      "id": "boss-kingwhaleboss-ultra",
+      "name": "Panthalus, Extreme",
+      "desc": "Level 80",
+      "steps": [
+        "144-panthalus-extreme-boss"
+      ]
+    },
+    {
+      "id": "boss-worldtreemiddleboss1-normal",
+      "name": "Dandilord, Normal",
+      "desc": "Level 78",
+      "steps": [
+        "105-guardians-dandilord"
+      ]
+    },
+    {
+      "id": "boss-worldtreemiddleboss2-normal",
+      "name": "Silvance, Normal",
+      "desc": "Level 78",
+      "steps": [
+        "105-guardians-silvance"
+      ]
+    },
+    {
+      "id": "boss-worldtreemiddleboss3-normal",
+      "name": "Grizzbolt, Normal",
+      "desc": "Level 78",
+      "steps": [
+        "105-guardians-gauntlet"
+      ]
+    },
+    {
+      "id": "boss-sorajimaboss-normal",
+      "name": "Shaolong, Normal",
+      "desc": "Level 68",
+      "steps": [
+        "88-tower-eight-boss"
+      ]
+    },
+    {
+      "id": "boss-sorajimaboss-hard",
+      "name": "Shaolong, Hard",
+      "desc": "Level 80",
+      "steps": [
+        "126-hard-4-auri"
+      ]
+    },
+    {
+      "id": "boss-worldtreeboss-normal",
+      "name": "Astralym, Normal",
+      "desc": "Level 80",
+      "steps": [
+        "111-awakening-boss"
+      ]
+    },
+    {
+      "id": "boss-worldtreeboss-hard",
+      "name": "Astralym, Hard",
+      "desc": "Level 100",
+      "steps": [
+        "137-astralym-hard-boss"
+      ]
+    },
+    {
+      "id": "boss-worldtreeboss-ultra",
+      "name": "Astralym, Extreme",
+      "desc": "Level 120",
+      "steps": [
+        "148-astralym-extreme-boss"
+      ]
+    },
+    {
+      "id": "raid-palsummon-nightlady",
+      "name": "Bellanoir",
+      "desc": "Raid boss, level 35",
+      "steps": [
+        "43-first-raid-boss"
+      ]
+    },
+    {
+      "id": "raid-palsummon-nightlady-dark",
+      "name": "Bellanoir Libero",
+      "desc": "Raid boss, level 45",
+      "steps": [
+        "55-libero-boss"
+      ]
+    },
+    {
+      "id": "raid-palsummon-nightlady-dark-2",
+      "name": "Bellanoir Libero (Ultra)",
+      "desc": "Raid boss, level 80",
+      "steps": [
+        "135-ultra-2-libero"
+      ]
+    },
+    {
+      "id": "raid-palsummon-kingbahamut-dragon",
+      "name": "Blazamut Ryu",
+      "desc": "Raid boss, level 55",
+      "steps": [
+        "68-ryu-boss"
+      ]
+    },
+    {
+      "id": "raid-palsummon-kingbahamut-dragon-2",
+      "name": "Blazamut Ryu (Ultra)",
+      "desc": "Raid boss, level 80",
+      "steps": [
+        "135-ultra-2-ryu"
+      ]
+    },
+    {
+      "id": "raid-palsummon-darkmechadragon",
+      "name": "Xenolord",
+      "desc": "Raid boss, level 65",
+      "steps": [
+        "87-xenolord-boss"
+      ]
+    },
+    {
+      "id": "raid-palsummon-darkmechadragon-2",
+      "name": "Xenolord (Ultra)",
+      "desc": "Raid boss, level 80",
+      "steps": [
+        "136-ultra-3-xenolord"
+      ]
+    },
+    {
+      "id": "raid-palsummon-yakushimaboss002",
+      "name": "Celestial Sigil",
+      "desc": "Raid boss, level 50",
+      "steps": [
+        "66-terraria-moon"
+      ]
+    },
+    {
+      "id": "raid-palsummon-yakushimaboss002-2",
+      "name": "Celestial Sigil [Master]",
+      "desc": "Raid boss, level 80",
+      "steps": [
+        "134-ultra-1-moon"
+      ]
+    },
+    {
+      "id": "raid-palsummon-legenddeer",
+      "name": "Hartalis",
+      "desc": "Raid boss, level 70",
+      "steps": [
+        "95-hartalis-boss"
+      ]
+    },
+    {
+      "id": "raid-palsummon-legenddeer-2",
+      "name": "Hartalis (Ultra)",
+      "desc": "Raid boss, level 80",
+      "steps": [
+        "134-ultra-1-hartalis"
+      ]
+    },
+    {
+      "id": "alpha-pals",
+      "name": "Alpha Pals",
+      "desc": "90 field bosses, levels 11 to 79",
+      "steps": [
+        "143-last-pickups-alphas"
+      ]
+    }
+  ]
+}

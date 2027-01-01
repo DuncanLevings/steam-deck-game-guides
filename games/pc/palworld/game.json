@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "id": "palworld",
+  "title": "Palworld",
+  "series": "palworld",
+  "platform": "pc",
+  "edition": "Steam, version 1.1.1 (build 27405241)",
+  "status": "complete",
+  "writtenThrough": "148-astralym-extreme",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Proton (Windows version)",
+    "compat": "unknown",
+    "notes": "Rated Verified by Valve and Platinum on ProtonDB. Plan for 30 FPS on Low. Mods under Proton are untested.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Custom, harsher than Hard",
+    "notes": "Hard, with double damage taken, half health regeneration, and the EXP rate at 0.3, raised to 0.5 and then 1 along the route."
+  },
+  "theme": {
+    "family": "palworld"
+  },
+  "cover": "media/cover.webp",
+  "mods": [
+    {
+      "id": "map-collectables",
+      "name": "Map Collectables Overhauled",
+      "aliases": [
+        "Map Collectables"
+      ],
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3764013308",
+      "summary": "Shows collectibles on the map.",
+      "changes": [
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "base-radius-improved",
+      "name": "Base Radius Improved",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3765017449",
+      "summary": "Bases grow 5% wider per base level, up to 2.7 times.",
+      "changes": [
+        "rebalance",
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "expanded-storage-4x",
+      "name": "Expanded Storage 4x",
+      "aliases": [
+        "4x Storage"
+      ],
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3750791224",
+      "summary": "Four times the storage in containers and inventory pouches.",
+      "changes": [
+        "rebalance",
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "smaller-plantations",
+      "name": "Smaller Plantations",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3645372157",
+      "summary": "Crop plots take less space.",
+      "changes": [
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "smart-pal-feeding",
+      "name": "Smart Pal Feeding",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3764497582",
+      "summary": "Base Pals eat earlier and fill up in one trip.",
+      "changes": [
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "less-building-restrictions",
+      "name": "Less Building Restrictions",
+      "aliases": [
+        "No Building Restrictions"
+      ],
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3625996709",
+      "summary": "Looser building placement and no building caps.",
+      "changes": [
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "nuts",
+      "name": "Nudge Until Totally Satisfied",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3650162388",
+      "summary": "Nudges placed structures into position.",
+      "changes": [
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "accessory-toggler",
+      "name": "Accessory Toggler",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3764889811",
+      "summary": "Takes accessories off and on with one key.",
+      "changes": [
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "unlimited-stations",
+      "name": "Unlimited Guild Chests, Expedition Stations and Summoning Altars",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3629067971",
+      "summary": "No limit on these buildings per base.",
+      "changes": [
+        "rebalance",
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "bridgeback-angler",
+      "name": "Bridgeback: Angler",
+      "aliases": [
+        "Bridgeback"
+      ],
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3764286150",
+      "summary": "A wider catch bar when fishing.",
+      "changes": [
+        "rebalance",
+        "qol"
+      ],
+      "defaultOn": true,
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "quality-of-life",
+      "name": "QualityOfLife",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3761921027",
+      "summary": "Fast travel anywhere, faster work and expeditions, cheaper condensing and capture statue.",
+      "changes": [
+        "rebalance",
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "shared-storage",
+      "name": "Shared Base Storage",
+      "aliases": [
+        "资源互通"
+      ],
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3763145359",
+      "summary": "Crafting and building use every base’s storage.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "sphere-return",
+      "name": "Missed Sphere Return",
+      "aliases": [
+        "帕鲁球回收"
+      ],
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3762646751",
+      "summary": "Spheres that miss come back to you.",
+      "changes": [
+        "rebalance",
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "smart-breeding-planner",
+      "name": "Smart Breeding Planner",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3770147047",
+      "summary": "Shows breeding paths in the game.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "auto-hatch",
+      "name": "Auto Hatch",
+      "version": "Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3633175440",
+      "summary": "Eggs hatch on their own.",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-first-camp",
+    "02-first-base",
+    "03-hunt-a1",
+    "04-settlement",
+    "05-hunt-a2",
+    "06-base-seven",
+    "07-tower-one",
+    "08-hunt-a3",
+    "09-hunt-a4",
+    "10-map-hills",
+    "11-second-base",
+    "12-hunt-b1",
+    "13-forest-jobs",
+    "14-alphas-one",
+    "15-hunt-b2",
+    "16-tower-two",
+    "17-lab-and-breeding",
+    "18-hunt-b3",
+    "19-lily-recruit",
+    "20-map-forest1",
+    "21-map-forest2",
+    "22-hunt-c1",
+    "23-fisherman",
+    "24-power",
+    "25-hunt-c2",
+    "26-alphas-two",
+    "27-zoe-chain",
+    "28-tower-three",
+    "29-hunt-c3",
+    "30-dungeon-run",
+    "31-map-volcano1",
+    "32-map-volcano2",
+    "33-hunt-d1",
+    "34-hunt-d2",
+    "35-duneshelter",
+    "36-hunt-d3",
+    "37-third-base",
+    "38-tower-four",
+    "39-hunt-d4",
+    "40-marcus-recruit",
+    "41-hunt-d5",
+    "42-loose-ends",
+    "43-first-raid",
+    "44-alphas-three",
+    "45-map-desert1",
+    "46-map-desert2",
+    "47-hunt-e1",
+    "48-factory-base",
+    "49-hunt-e2",
+    "50-snow-jobs",
+    "51-axel-recruit",
+    "52-hunt-e3",
+    "53-hunt-e4",
+    "54-hunt-e5",
+    "55-libero",
+    "56-oil",
+    "57-alphas-four",
+    "58-tower-five",
+    "59-victor-recruit",
+    "60-map-snow",
+    "61-hunt-f1",
+    "62-tower-six",
+    "63-sakura-jobs",
+    "64-fishing",
+    "65-hunt-f2",
+    "66-terraria",
+    "67-alphas-five",
+    "68-ryu",
+    "69-map-sakura1",
+    "70-map-sakura2",
+    "71-hunt-g1",
+    "72-fey-jobs",
+    "73-hunt-g2",
+    "74-hexolite-gear",
+    "75-oil-rigs",
+    "76-tower-seven",
+    "77-hunt-g3",
+    "78-bjorn-recruit",
+    "79-fourth-base",
+    "80-alphas-six",
+    "81-alphas-seven",
+    "82-legends",
+    "83-map-fey1",
+    "84-map-fey2",
+    "85-hunt-h1",
+    "86-hunt-h2",
+    "87-xenolord",
+    "88-tower-eight",
+    "89-ancient-gear",
+    "90-hunt-h3",
+    "91-sun-jobs",
+    "92-alphas-eight",
+    "93-hunt-h4",
+    "94-jetragon",
+    "95-hartalis",
+    "96-panthalus",
+    "97-map-sun1",
+    "98-map-sun2",
+    "99-world-tree",
+    "100-hunt-i1",
+    "101-hunt-i2",
+    "102-paloxite",
+    "103-map-tree1",
+    "104-hunt-i3",
+    "105-guardians",
+    "106-alphas-last",
+    "107-map-tree2",
+    "108-ravine-farm",
+    "109-final-base",
+    "110-level-eighty",
+    "111-awakening",
+    "112-astralym",
+    "113-forbidden-lab",
+    "114-awaken-1",
+    "115-awaken-2",
+    "116-last-variants",
+    "117-critics",
+    "118-small-jobs",
+    "119-arena-1",
+    "120-perfect-1",
+    "121-perfect-2",
+    "122-best-gear-1",
+    "123-hard-1",
+    "124-hard-2",
+    "125-hard-3",
+    "126-hard-4",
+    "127-hard-expeditions",
+    "128-best-gear-2",
+    "129-crew-1",
+    "130-crew-2",
+    "131-army-1",
+    "132-army-2",
+    "133-army-3",
+    "134-ultra-1",
+    "135-ultra-2",
+    "136-ultra-3",
+    "137-astralym-hard",
+    "138-arena-2",
+    "139-research-1",
+    "140-research-2",
+    "141-craft-totals",
+    "142-technology",
+    "143-last-pickups",
+    "144-panthalus-extreme",
+    "145-army-4",
+    "146-breakers-1",
+    "147-breakers-2",
+    "148-astralym-extreme"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-combat",
+    "03-capture",
+    "04-levels",
+    "05-bases",
+    "06-base-layouts",
+    "07-base-pals",
+    "08-dungeons",
+    "09-field-bosses",
+    "10-breeding",
+    "11-research-expeditions",
+    "12-raids",
+    "13-fishing",
+    "14-feybreak",
+    "15-sunreach",
+    "16-world-tree",
+    "17-perfect-pals",
+    "18-arena",
+    "19-last-fights"
+  ],
+  "databases": [
+    {
+      "id": "pals",
+      "title": "Pal list",
+      "file": "data/pals.json",
+      "checklist": true,
+      "summaryFields": [
+        "element",
+        "time",
+        "where"
+      ],
+      "searchFields": [
+        "name",
+        "number",
+        "element",
+        "work",
+        "drops"
+      ],
+      "fields": [
+        {
+          "key": "number",
+          "label": "Number",
+          "kind": "text"
+        },
+        {
+          "key": "element",
+          "label": "Element",
+          "kind": "text"
+        },
+        {
+          "key": "time",
+          "label": "When",
+          "kind": "enum"
+        },
+        {
+          "key": "level",
+          "label": "Level",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "share",
+          "label": "How common",
+          "kind": "text"
+        },
+        {
+          "key": "mood",
+          "label": "Behaviour",
+          "kind": "text"
+        },
+        {
+          "key": "work",
+          "label": "Work",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "alphas",
+      "title": "Alpha list",
+      "file": "data/alphas.json",
+      "checklist": true,
+      "summaryFields": [
+        "level",
+        "element",
+        "at"
+      ],
+      "searchFields": [
+        "name",
+        "element",
+        "at",
+        "drops"
+      ],
+      "fields": [
+        {
+          "key": "level",
+          "label": "Level",
+          "kind": "text"
+        },
+        {
+          "key": "element",
+          "label": "Element",
+          "kind": "text"
+        },
+        {
+          "key": "at",
+          "label": "Place",
+          "kind": "text"
+        },
+        {
+          "key": "place",
+          "label": "Found",
+          "kind": "enum"
+        },
+        {
+          "key": "guards",
+          "label": "Guards",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "pickups",
+      "title": "Pickups",
+      "file": "data/pickups.json",
+      "checklist": true,
+      "summaryFields": [
+        "loop",
+        "at"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "loop",
+        "at"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "loop",
+          "label": "Loop",
+          "kind": "enum"
+        },
+        {
+          "key": "at",
+          "label": "Place",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

@@ -430,7 +430,7 @@ The game rolls every 46 minutes, with a 20% chance each time [D]. World settings
 
 - **Crown of Valheim effect.** Settled from code, see endgame.md: creatures that target the wearer flee, bosses excepted. Not tested in play.
 - **Very Hard readiness.** No source used Very Hard. Gear targets are one step above what the guides call enough, where a step exists.
-- **Cart against the Dvergr ward.** Two guides report it. In the code a ward reacts only to damage that has an attacker, and a cart's impact was not seen to carry one, so the trick slips past the rule. Left out of the route as a likely loophole; Seekers or a Gjall clearing the camp is ordinary play. The owner can overrule this at the gate.
+- **Cart against the Dvergr ward.** Two guides report it. In the code a ward reacts only to damage that has an attacker, and a cart's impact carries none (data.md D17), so the trick slips past the rule. Left out of the route as a likely loophole; Seekers or a Gjall clearing the camp is ordinary play. The owner can overrule this at the gate.
 - **Aspects in Kall's second phase.** W2 says one appears for each Forsaken killed. In this route all seven are dead first, so it makes no difference.
 - **BigRockClearing** (Black Forest, one per world) has no confirmed content. The ghost called The Void belongs to a disabled Deep North location, not to this clearing.
 

@@ -1,0 +1,72 @@
+# Research state
+
+- Scope / edition / patch / active mods: see ../intake.md
+- Current stage: complete; final pass done 2027-01-01 (to-confirm.md, audit.md). The owner approved route-skeleton.md 2026-12-31 with EXP starting at 0.3
+- Last updated: 2027-01-01
+- Completed: intake, game data decode, achievements, patches, Deck research, mods, missions, missables, rates, endgame targets, systems, second-source checks, generated coverage.json
+- Current task: part 9 (World Tree) written 2027-01-01; next is part 10 (After the ending, 112 onward). Base sites and layouts were added by the owner 2026-12-31 (bases.md). EXP rate schedule added at the owner's request the same day (difficulty.md, `exp-model.mjs`)
+- Relevant research files / claim IDs: game files (data.md, missions.md, rates.md) outrank written guides
+- Open gaps: see gate.md
+- Blocked sources: none outstanding
+- World Tree positions in the guide use the ordinary map scale; the wiki uses its own (data.md)
+- Generated files: coverage.json (`source-notes/tools/coverage.mjs`, keeps step mappings), missions.md (`missions-md.mjs`), route-skeleton.md (`skeleton.mjs`, text in `skeleton-head.md`)
+
+## Where it stands (2027-01-01)
+
+- Written: 00-setup, parts 1 to 9 (01-first-camp to 111-awakening), handbook 01 to 16, base layouts (first, first grown, second, second with power, second with oil, second final, third, third final, fourth), loop maps, data/pals.json (285 kinds), data/alphas.json (90), data/pickups.json (623).
+- After writing steps, run in source-notes/tools: databases.mjs (Pal list for written hunts, pickups of the hills), link-coverage.mjs (coverage from collects= and achievement=).
+- First base is built directly at 74, -404, as in the approved outline.
+- Moved out of part 1, no safe low-level spot: Tanzee, Caprity, Swee, Finsider, Jelliette (its dungeons hold level 20 to 23 enemies).
+- Effigies, notes and statues stay unlinked in coverage until the last loop is written, or they would count as complete too early.
+- All parts are written (00 to 148) and the final pass is done.
+- Part 9 differs from the approved outline: 13 phases instead of 10. New: 102-paloxite, 108-ravine-farm, 110-level-eighty. The EXP model leaves the player near level 71 to 72 at the World Tree, so two farming phases lead to 80; their length is a budget.
+- Base layouts "final" come from layout-second-final.mjs and layout-third-final.mjs.
+- Forest hunts were regrouped by place. Moved on to part 3 or later: Gloopie, Jellroy (no spot in the region) and Mimog (at most 2% of groups anywhere). Still to catch five of: Chillet, Sweepa, Penking, Foxcicle, Foxparks Cryst, Grintale (only their Alphas are routed so far).
+- Spawn shares were wrong before 2027-01-01: day and night rows were added together. databases.mjs now counts one time of day, and part 1's texts are corrected.
+- "A Fine Day for Fishing" moved to 18-hunt-b3, "Skilled Pal Tamer" to 15-hunt-b2, "Novice Pal Dispatcher" to 21-map-forest2.
+- Second tower: levels, moves and ranges come from the game files; the dodging plan is this guide's own. No 1.0 write-up of the normal fight was found in the search.
+- Base levels are gated by technology: 12 needs 27, 13 needs 32, 14 needs 35, 15 (third base) needs 39, 25 (fourth base) needs 58. The third base is therefore 37-third-base, the factory upgrade 48, the fourth base in part 7.
+- Early-looking side missions that are not early: The Fugitive (level 40 target), Budding (level 45 Rampaging Lovander). Both are in 42-loose-ends.
+- Grizzbolt exists below level 70 only as the level 30 Alpha at 56, -697, so the first leader's chain follows the second group of Alphas.
+- Pal Bounty Tokens come from Alphas (one per kind); human targets give Successful Bounty Tokens. "Rookie Pal Slayer" is in 14, "Alpha Pal Slayer" in 27.
+- The islands south of the volcano (y below -850) are level 56 to 59; their 6 pickups and the two far west of x -950 belong to part 7.
+- Third tower: level, moves and ranges come from the game files; pillars, rider as weak point and the barrier phase also from web guides. The plan is this guide's own.
+- Sanctuary drone: front gun damage 800 per hit in the files. How far it sees is not decoded; the hiding advice is this guide's own.
+- New tools: around.mjs (spawns near points), asset.mjs (decoded defaults), near.mjs (placed actors), layout-second-grown.mjs. skeleton.mjs holds hand-made hunt lists in HAND.
+- Part 4 hunts were regrouped by place (HAND d1 to d5). Mimog, Blazehowl, Dumud Gild, Mau Cryst, Frostplume and both Shroomers moved to later parts (no good spot below level 41).
+- Element chart as used: Fire beats Grass and Ice, Water beats Fire, Electric beats Water, Ground beats Electric, Grass beats Ground, Ice beats Dragon, Dragon beats Dark, Dark beats Neutral.
+- "Predator Hunter" moved from part 7 to 42-loose-ends: the Budding target is a Rampaging Lovander, which also drops the Predator Core for the Might Remedy.
+- Fourth tower: level and moves from the game files (Normal moveset is all Fire). Written guides add lightning attacks; those belong to the Hard moveset in the files. Cover: one guide says pillars, another says none.
+- Food critic: order, dishes and rewards from paldb.cc and gamerguides.com; recipes from the files. Serenity implant is sold only in an Arena shop.
+- Raid Area: menu text in the game files; pages disagree whether the altar survives.
+- New tool: flat-sites.mjs (level ground near placed things), layout-third-base.mjs.
+- Part 5 hunts were regrouped by place (HAND e1 to e5, sanctuary3, whale). Chillet Ignis, Yakumo, Quivern Botan and Lullu moved to part 6 (level 53+), Starryon and Frostplume to later parts (level 60+).
+- "Prove the Legend!" moved to the legends phase in part 7: the Legend passive is fixed only on legendary Pals of level 60 and up.
+- Oil: the game text of the high-pressure extractor says it works without an oil field on bare ground, so the second base no longer moves. Oil now comes before the fifth tower, for the Laser Rifle and Plasteel.
+- Fifth tower: moves from the game files (Normal list is all Dark). A 2024 guide and the wiki also name Ice attacks; those are not in the Normal list. Pillars: one guide.
+- Libero second stage (heals, turns Ice): a 2024 guide and a 1.1 page agree on the Ice change, only the first on the heal and the 10 percent mark.
+- Taking Down a Bounty: the gunner's level was not found in the placed spawners or mission blocks.
+- Mimog: field share 1 to 3 percent everywhere, also a mimic room in snow caves.
+- Part 6: most kinds first planned for the second Sakurajima hunt live on Feybreak, so they moved to part 7. New phase 67 (eight level 55 Alphas: Knocklem, Astegon, Anubis, Jormuntide are new kinds). Levels 58 to 60 Alphas are phase alphas-six in part 7.
+- "A Sterile Flower" moved to sun-jobs in part 8: the opponent is level 70 (spawner). "Farewell Under the Sakura Tree" moved to alphas-six: Advanced Recovery Meds need technology 61.
+- Selyne, Blazamut Ryu, Moon Lord: moves, ranges, levels and health factors from the game files; health = (500 + 5 L + 0.5 x Hp x L) x factor, which reproduces 105,000 for the fifth boss and 422,500 for Moon Lord. Ryu also has a damage-taken factor of 0.4, stated in 68 as "less than half".
+- Ryu turns Electric: game files. The 10 percent mark and the heal of a third: one 2024 page. Moon Lord's order of eyes and open chest: two pages (2025, 2026).
+- Fishing: 2,000+ placed spots read; positions in source-notes/data/placed-fishing.json. Meaning of glows and the refill time: web only.
+- Easygoing Yakumo: about 1.4 percent per passive roll (100 of 7,360). Breeding pairs computed from the breeding ranks with pairs of other recipes left out.
+- Part 7: 14 phases instead of 12 (new: hexolite-gear, alphas-seven). The fourth base comes after the rigs and the tower because its incubator costs 20 Ancient Civilization Cores. Sunreach kinds and Dupin moved to hunts h; Jetragon, ach-18 and The Unsheathed Katana (level 70 opponent) moved to the hartalis phase.
+- Seventh boss: moves, ranges and level from the game files; health about 310,000 by the formula, one guide says 509,249. Three bounty tokens as an entry fee (one guide) are not in the 1.1.1 files. The plan is this guide's own.
+- Silvegis, Snock, Slowatt and Wistella: the last three stand in Sunreach and are kept out of the part 7 lists.
+- Part 8: 14 phases instead of 12 (new: ancient-gear, hunt-h3, hunt-h4, alphas-eight, jetragon; the three alphas-six phases are gone because most of their Alphas were done in part 7). Dupin moved to part 9: it lives only on the World Tree at level 71 and up.
+- Eighth boss: level, moves, ranges from the game files; health about 327,600 by the formula, and one guide reports the same number. Flood, whirlpool, pillars and the blue weak points: written guides. Power sources: positions from the mission files; three of them are guarded towers (camp spawners), the hole, the pond and the waterfall come from a guide.
+- Hartalis: level 70, half damage, changes to Neutral (game files). The full refill and the barriers: two guides.
+- Panthalus: the islet is at -174, 34 in the mission files and in the region names; one guide prints -814, -824. Health stops at 1: two guides, a third asks for a Ring of Mercy.
+- The Proxy and The Knight's Last Stand: the levels of Flopie and Silvegis were not found in the placed spawners or mission blocks. The Unsheathed Katana: Kitsun Noct, level 70 (spawner).
+- Xenovader and Xenogard: meteorites (supply incident tables: level 13 to 66 by region), snow base attacks, the raid.
+- Part 10: 37 phases, 112 to 148. Arena to Master comes early because its shop sells Serenity. Hard expeditions follow the Hard towers, each opened by its region's Hard boss.
+- Hard towers, Ultra raids, Extreme fights: levels, health, damage factors and moves from the game files; "counted health" = health / damage factor. Star goals for the raid crew (1 to 4 stars) are this guide's own estimate.
+- Player-damage helpers (Solenne, Vanwyrm Cryst, Cryolinx Terra) come from a guide on default settings; this world halves player damage.
+- Arena: points, rates, levels, tickets from the files; that the rate applies to opponents above your rank is inferred and agrees with the wiki. A two-minute timer is claimed by one page only and left out.
+- Warsect Terra's Belt: plan from the ruin at -665, 29 (one guide; the first-pickup table has the plan) or large oil rig chests (files); Ancient Lava at the second sanctuary (one guide; not found in the decoded tables).
+- All 541 coverage items have steps; 16 repeats are excluded. Validator: 0 errors, 0 warnings. Final pass done 2027-01-01: status complete.
+- New tools: script.mjs (prints blueprint scripts), landscape-index.mjs and terrain.mjs (ground heights), audit.mjs (recipes and field bosses against the tables).
+- Open: only Deck checks and the capture bonus question (to-confirm.md).

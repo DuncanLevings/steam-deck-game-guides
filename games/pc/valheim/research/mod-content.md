@@ -307,6 +307,8 @@ One each in Meadows (gathering, movement, production), Swamp (melee), Plains (ra
 |---|---|---|---|
 | Warfare | `2 - Gameplay` | The four `... vein chance per zone` settings | 0.15, 0.15, 0.1, 0.05 |
 | Warfare | `2 - Gameplay` | `Craft all weapons achievement` | Vanilla |
+| Warfare | `2 - Gameplay` | `Vanilla gem weapon recipes` | On (added 2027-01-01) |
+| Warfare | `4 - Balance` | `Tree tool tiers` | false (added 2027-01-01) |
 | Warfare | `4 - Balance` | `Skulds Wager failure consumes the binding` | Off |
 | Monstrum | `3 - Creatures \| Deep North` | `Remove frozen greydwarves` | Off |
 | Monstrum | `3 - Creatures \| Ocean \| Serpent (Serpent)` | `Serpent rework` | On |

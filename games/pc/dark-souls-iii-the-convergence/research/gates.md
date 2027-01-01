@@ -133,10 +133,11 @@ Chaos Pillars: 178,-287,-676 (57 m from Chaos Citadel); 122,-321,-785 (77 m, sam
 | | 14000004 | Champion Gundyr | **Untended Shrine** (271,-56,606) | 129 m |
 | m45 | 14500006 | Champion's Gravetender | **Champion's Grave** | 0 |
 
+- **Fourteen of these can't be lit** (full table: phase-notes/bonfires.md). Sunk under their own floor: Road of Sacrifices, Crystal Sage, Abyss Watchers, the second Lothric Castle (13010000), Royal Treasure Room, Dragon-Kin Mausoleum, Twin Princes, Old Demon King, Sister Friede, The Demon Prince, Slave Knight Gael. Never registered: Betrothal Chamber. Walled off: Water Reserve. Out of reach: The Sanctum.
 - Shifts under 17 m are left out (mostly the resting figure's height). All other bonfires keep name and place.
 - **Now lit without a boss kill**: Courtyard, Lothric Castle, Consumed King's Garden, Dragon Barracks, Upper Cathedral, Irithyll Cathedral, Realm of Moonlight, Catacombs, Profaned Labyrinth, Untended Shrine.
-- **Still appear only after a boss**: Great Spirit-Tree, Dragon-Kin Courtyard (King of the Storm), Abyss Watchers, Crystal Sage, Twin Princes, Old Demon King, Kindled Coliseum, Sister Friede, Champion's Grave, Demon Prince, Darkeater Midir, Slave Knight Gael. Sacrificial Chamber waits for the Deep Accursed.
-- **No bonfire right after**: Vordt, Dancer, Consumed King, Beheaded Knight, Wolnir, Deacons, Pontiff, Aldrich, Yhorm, Lilianne.
+- **Still appear only after a boss**: Great Spirit-Tree, Dragon-Kin Courtyard (King of the Storm), Kindled Coliseum, Champion's Grave, Darkeater Midir. The scripts of Abyss Watchers, Crystal Sage, Twin Princes, Old Demon King, Sister Friede, Demon Prince and Slave Knight Gael still run, but those bonfires are sunk. Sacrificial Chamber waits for the Deep Accursed.
+- **No bonfire right after**: the seven just named, Vordt, Dancer, Consumed King, Beheaded Knight, Wolnir, Deacons, Pontiff, Aldrich, Yhorm, Lilianne.
 
 ## Doors, gates, lifts, ladders, walls
 
@@ -210,8 +211,8 @@ Archives (m34; one moved object 3411392, now -179,110,198), Kiln, Ariandel, Dreg
 | Dungeon Bridge Key | 50 m from the Irithyll Dungeon bonfire | door 3903445 to the second half of the Dungeon. Nothing else opens it |
 | Jailbreaker's Key | Dungeon cell | shortcut door 3903450 |
 | Old Cell Key | Dungeon chest | Siegward's cell 3903425 |
-| Jailer's Key Ring | scripted kill, Dungeon map | six cell doors, Karla's included |
-| **Skeleton Key** | invader Hob, Farron Keep or Cathedral | **every** Dungeon door in the three rows above, but not the bridge door |
+| Jailer's Key Ring | the Gargoyle champion in the Profaned Labyrinth | six cell doors, Karla's included |
+| **Skeleton Key** | **no source**: its script needs the invader Hob, who is not placed on any map (found while writing 31) | **every** Dungeon door in the three rows above, but not the bridge door |
 | Contraption Key | Vilhelm | lift to Snowy Mountain Pass |
 | Small Envoy Banner | after the Demon Prince | Ringed City |
 | Tower, Grand Archives, Dungeon Ground Floor Key, Small Doll, Small Lothric Banner | **no source** | only the doll still blocks something (Water Reserve) |
@@ -247,7 +248,7 @@ Cell, Grave and Lift Chamber doors also accept item 2100, which has no name or t
 | Point | Sources | Used |
 |---|---|---|
 | Chaos Citadel portal | WIKI 2.0: Beheaded Knight; files: free | files |
-| Archives gate | WIKI 2.0: Consumed King; files: no check found | open question, below |
+| Archives gate | WIKI 2.0: Consumed King; files: no check found | Settled: the **Beheaded Knight** on the bridge, both fogs hang on him (13010800) |
 | Anor Londo bonfire list | WIKI 2.0 has "Aldrich"; files call that slot Realm of Moonlight, 352 m away | files |
 | Person portals | `stages.md`: dialogue probably closes them; files: nothing does | files |
 
@@ -255,7 +256,6 @@ Cell, Grave and Lift Chamber doors also accept item 2100, which has no name or t
 
 - Whether each unnumbered fog, wall or door copy blocks a path. Tried: positions, numbers, event calls; needs a walk or footage.
 - Whether the Water Reserve bonfire can be reached another way. Tried: barrier, ladder, wall and beast scripts, WIKI.
-- Whether the Consumed King really bars the way to the Archives. No flag check exists; the layout may.
 - How far you can walk from each person portal without a key, and whether Irina's tower top connects to the Archdragon portal.
 - Whether Emma is meant to be struck by you. The script only asks that she is dead.
 - How to reach The Sanctum.

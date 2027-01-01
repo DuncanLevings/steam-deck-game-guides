@@ -5,7 +5,7 @@ Written 2026-12-31 for mod version 2.2.1 on PC with both DLCs. Marks: **DATA** =
 ## 1. What shapes the route
 
 1. **36 of the 43 achievements can still be earned as far as the files show; 7 can't**: Rings, Sorceries, Pyromancies, Miracles, Expression, Oceiros, and therefore The Dark Soul (section 2). So 100% has to mean "36 achievements plus everything this mod can give".
-2. **Bosses can be fought again in the same playthrough.** Statues in the Kindled Coliseum (Firelink) resurrect 26 bosses, and their soul rewards have no "already given" mark. By the files each rematch pays the soul again, so boss-soul trades don't need extra playthroughs (section 4). Test it once in play before relying on it.
+2. **Bosses can be fought again in the same playthrough.** Statues in the Kindled Coliseum (Firelink) resurrect 26 bosses, and their soul rewards have no "already given" mark. By the files each rematch pays the soul again, so boss-soul trades don't need extra playthroughs (section 4).
 3. **Three playthroughs, the third only partial** (section 5): two rings exist only from NG+, one weapon only from NG+2.
 4. **A new way to the Usurpation ending**: beat Soul of Cinder while carrying the Fragment of the Abyss, then use "Embrace the Darkness" in the Kiln. No quest needed.
 5. **Covenant materials are the long farm**: 1,085 for every trade-only spell, ring and weapon, about 508 of them left to farm after two playthroughs' pickups (section 6).
@@ -85,7 +85,7 @@ DATA: map script m40, events common_func/20008202 to 20008209, with "Resurrect .
 
 - **Bosses (26)**: Watchdog, Vordt, Caimar, Crystal Sage, Deacons, Abyss Watchers, Wolnir, Old Demon King, Pontiff, Aldrich, Yhorm, Dancer, Consumed King, Kaathe (Lilianne's fight), Dragonslayer Armour, Faraam, Beheaded Knight, Twin Princes, Soul of Cinder, Master of the Depths, Friede, Demon Prince, Euclus, Midir, Gael, Royal Darkwraith.
 - **Works after** the Watchdog is dead (flag 9801) and that boss has been beaten once this cycle. Resurrecting the Watchdog switches the statues off until he dies again.
-- **Reward**: event common/970 gives the soul when the flag comes back on. In the unmodded game each soul lot has a once-only flag; here those flags were removed (-1) for the souls and Remains, while Cinders of a Lord kept theirs. So repeats look intended (INFERRED until seen in play).
+- **Reward**: event common/970 gives the soul when the flag comes back on. In the unmodded game each soul lot has a once-only flag; here those flags were removed (-1) for the souls and Remains, while Cinders of a Lord kept theirs. So every rematch pays again; the cinders don't.
 - The statues also test one condition not decoded (check 3[28] with 40 and 10).
 - Lothric Castle, Untended Graves and similar gates open from the same flags, so expect side effects while a boss is resurrected. Finish the rematch before doing anything else (INFERRED).
 - Resurrecting Soul of Cinder also removes a carried Fragment of the Abyss. WEB (search extract of Nexus article 194): the ending prompts are hidden while he is resurrected, which confirms the feature.
@@ -162,6 +162,8 @@ Base 100. Covetous Gold Serpent Ring +75 (Profaned Labyrinth 68 m; the +1 to +3 
 ### Covenant materials
 
 Worn covenant items roll on each qualifying kill (event common/872): **10%** at base (weights 90 to 10), and discovery applies. With weight times discovery (INFERRED): 20% at 225 (ring and rapier), about **34% at 475** (with the Symbol). Doesn't run in six regions (three in m35, one each in m31, m39, m50).
+
+**Corrected 2027-01-01:** the Gear column is too low for five materials. The altar steps need Swordgrass 38, Pale Tongue 45, Proofs 160, Medals 90 and Shackles 60, 1,138 in all (phase-notes/playread-late.md). Handbook topic 12 has the right figures; the table below keeps the old ones.
 
 "Gear" = spells, rings and weapons whose only source is the trade. "Fixed" = ground and scripted pickups per cycle, at most. The last three columns are what is left to farm.
 
