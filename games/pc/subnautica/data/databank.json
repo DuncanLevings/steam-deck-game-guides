@@ -1,0 +1,2851 @@
+{
+ "id": "databank",
+ "entries": [
+  {
+   "id": "db-precursor-lost-river-base-data-download4",
+   "name": "Bacterial Infection Report",
+   "firstSeen": "26-research-facility",
+   "type": "Alien biology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-precursor-pipe-room-incoming-pipe",
+   "name": "Peepers Entering the Containment Facility",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: Inflow Pipe",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-pipe-room-outgoing-pipe",
+   "name": "Enzyme Host Peepers Leaving the Containment Facility",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: Outflow Pipe",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-lab-emperor-fetus",
+   "name": "Sea Emperor Fetus",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: Preserved Fetus",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-lab-emperor-egg",
+   "name": "Sea Emperor Egg Casing",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: Preserved Egg Casing",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-aquarium-incubator",
+   "name": "Hatching Enzymes",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: Incubator"
+  },
+  {
+   "id": "db-precursor-prison-aquarium-incubator-eggs",
+   "name": "The Sea Emperor's Eggs",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: Sea Emperor Eggs",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-sea-emperor-life-cycle",
+   "name": "The Sea Emperor's Lifecycle",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-precursor-lost-river-base-rays",
+   "name": "Ray Species on 4546B",
+   "firstSeen": "25-lost-river",
+   "type": "Alien biology",
+   "how": "Scan: Ray Specimens",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-lost-river-base-leviathan-egg-shell-scan",
+   "name": "Sea Dragon Egg",
+   "firstSeen": "25-lost-river",
+   "type": "Alien biology",
+   "how": "Scan: Egg",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-infection",
+   "name": "Specimen with Symptoms of Infection",
+   "firstSeen": "06-aurora",
+   "type": "Alien biology",
+   "how": "Scan: a creature in that state"
+  },
+  {
+   "id": "db-hero-peeper",
+   "name": "Enzyme Host Peeper",
+   "firstSeen": "25-lost-river",
+   "type": "Alien biology",
+   "how": "Scan: a creature in that state"
+  },
+  {
+   "id": "db-aquarium-peeper",
+   "name": "Peepers Inside the Containment Facility",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: a creature in that state"
+  },
+  {
+   "id": "db-cured-creature",
+   "name": "Specimen with Infection Symptoms Inhibited",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien biology",
+   "how": "Scan: a creature in that state"
+  },
+  {
+   "id": "db-unknown-egg",
+   "name": "Alien Eggs",
+   "type": "Alien biology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-rays-advanced",
+   "name": "Alpha Ray",
+   "firstSeen": "09-jellyshroom",
+   "type": "Alien biology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-lifepod1",
+   "name": "Lifepod 2 Chief Technical Officer Yu's Voicelog (T+2min)",
+   "firstSeen": "19-mountains-north",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -481, 1324 (504 m deep)"
+  },
+  {
+   "id": "db-lifepod2",
+   "name": "Lifepod 12 Medical Officer Danby's Crew Log",
+   "firstSeen": "14-bulb-zone",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at 1116, 567 (271 m deep)"
+  },
+  {
+   "id": "db-lifepod3",
+   "name": "Lifepod 3 Crew Log",
+   "firstSeen": "02-kelp-forest",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -34, 409 (22 m deep)"
+  },
+  {
+   "id": "db-lifepod4",
+   "name": "Lifepod 13 Emissary's Voicelog",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -927, 507 (184 m deep)"
+  },
+  {
+   "id": "db-lifepod-random",
+   "name": "Lifepod 7 Crew Log",
+   "firstSeen": "15-prawn-suit",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -56, -1039 (182 m deep)"
+  },
+  {
+   "id": "db-lifepod-seaglide",
+   "name": "Lifepod 17 Crew Log",
+   "firstSeen": "04-red-grass",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -515, -56 (98 m deep)"
+  },
+  {
+   "id": "db-lifepod-keen-dialog",
+   "name": "Lifepod 19 Second Officer Keen's Voicelog",
+   "firstSeen": "16-sparse-reef",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -806, -866 (294 m deep)"
+  },
+  {
+   "id": "db-lifepod-keen-log",
+   "name": "Lifepod 19 Second Officer Keen's Crew Log",
+   "firstSeen": "16-sparse-reef",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -810, -873 (299 m deep)"
+  },
+  {
+   "id": "db-rendezvous-floating-island",
+   "name": "Rendezvous Voicelog",
+   "firstSeen": "07-floating-island",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -707, -1097 (above water)"
+  },
+  {
+   "id": "db-lifepod-crash-zone1",
+   "name": "Lifepod 6 Crew Log #1",
+   "firstSeen": "04-red-grass",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at 360, 312 (117 m deep)"
+  },
+  {
+   "id": "db-lifepod-crash-zone2",
+   "name": "Lifepod 6 Crew Log #2",
+   "firstSeen": "04-red-grass",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at 362, 310 (116 m deep)"
+  },
+  {
+   "id": "db-lifepod-decoy",
+   "name": "Lifepod 4 Crew Log",
+   "firstSeen": "06-aurora",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at 712, 162 (3 m deep)"
+  },
+  {
+   "id": "db-aurora-cargo-pda1",
+   "name": "Aurora Engineering Drone - Log",
+   "firstSeen": "06-aurora",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at 977, 83 (above water)"
+  },
+  {
+   "id": "db-inner-biome-wreck-lore7",
+   "name": "Aurora Scanner Room Voice Log",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -662, 778 (113 m deep)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore9",
+   "name": "Surveillance Log, Leisure Deck B",
+   "firstSeen": "18-grand-reef",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -888, -1423 (446 m deep)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore10",
+   "name": "Profitability Projections",
+   "firstSeen": "17-dunes",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at -1396, 730 (331 m deep)"
+  },
+  {
+   "id": "db-captain-pda",
+   "name": "Captain's Log",
+   "firstSeen": "06-aurora",
+   "type": "Survivor logs",
+   "how": "Read the log or terminal at 971, -70 (above water)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore1",
+   "name": "VR Suite Log",
+   "firstSeen": "06-aurora",
+   "type": "Aurora records",
+   "how": "Read the log or terminal at 907, 15 (1 m deep)"
+  },
+  {
+   "id": "db-aurora-drive-room-terminal1",
+   "name": "Aurora Black Box Data",
+   "firstSeen": "06-aurora",
+   "type": "Aurora records",
+   "how": "Read the log or terminal at 1041, -3 (11 m deep)"
+  },
+  {
+   "id": "db-aurora-ring-room-terminal2",
+   "name": "Alterra Safety Instructions",
+   "firstSeen": "06-aurora",
+   "type": "Aurora records",
+   "how": "Read the log or terminal at 1030, 36 (9 m deep)"
+  },
+  {
+   "id": "db-aurora-ring-room-terminal3",
+   "name": "Alterra HQ - Last Recorded Transmissions",
+   "firstSeen": "06-aurora",
+   "type": "Aurora records",
+   "how": "Read the log or terminal at 975, -77 (above water)"
+  },
+  {
+   "id": "db-aurora-breach-scan",
+   "name": "Drive Core Shielding Breach",
+   "firstSeen": "06-aurora",
+   "type": "Aurora records",
+   "how": "Scan: Breach"
+  },
+  {
+   "id": "db-aurora-office-pda1",
+   "name": "Notes to self",
+   "firstSeen": "06-aurora",
+   "type": "Codes and clues",
+   "how": "Read the log or terminal at 952, 114 (above water)"
+  },
+  {
+   "id": "db-aurora-locker-pda2",
+   "name": "Sweet Offer",
+   "firstSeen": "06-aurora",
+   "type": "Codes and clues",
+   "how": "Read the log or terminal at 952, -35 (2 m deep)"
+  },
+  {
+   "id": "db-aurora-ring-room-code-pda",
+   "name": "Lab Access",
+   "firstSeen": "06-aurora",
+   "type": "Codes and clues",
+   "how": "Read the log or terminal at 1034, 16 (8 m deep)"
+  },
+  {
+   "id": "db-precursor-gun-data-download3",
+   "name": "Alien Facility Locations",
+   "firstSeen": "26-research-facility",
+   "type": "Codes and clues",
+   "how": "Story event"
+  },
+  {
+   "id": "db-precursor-lava-castle-base-thermal-plant2",
+   "name": "Primary Containment Facility",
+   "firstSeen": "31-lava-zone",
+   "type": "Codes and clues",
+   "how": "Read the log or terminal at -39, 112 (1227 m deep)"
+  },
+  {
+   "id": "db-captain-code",
+   "name": "High Security Terminal - Captain's Quarters",
+   "firstSeen": "06-aurora",
+   "type": "Codes and clues",
+   "how": "Story event"
+  },
+  {
+   "id": "db-radio-radiation-suit-no-signal-alt-databank",
+   "name": "Lifepod 4 Transmission Origin",
+   "firstSeen": "06-aurora",
+   "type": "Codes and clues",
+   "how": "Story event"
+  },
+  {
+   "id": "db-radio-shallows22-no-signal-alt-databank",
+   "name": "Lifepod 6 Transmission Origin",
+   "firstSeen": "04-red-grass",
+   "type": "Codes and clues",
+   "how": "Story event"
+  },
+  {
+   "id": "db-radio-kelp28-no-signal-alt-databank",
+   "name": "Lifepod 7 Transmission Origin",
+   "firstSeen": "06-aurora",
+   "type": "Codes and clues",
+   "how": "Story event"
+  },
+  {
+   "id": "db-islands-pdabase1-desk",
+   "name": "Degasi Voice Log #2 - Storm!",
+   "firstSeen": "07-floating-island",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -759, -1111 (above water)"
+  },
+  {
+   "id": "db-islands-pdabase1b-desk",
+   "name": "Degasi Voice Log #1 - Habitation Location",
+   "firstSeen": "07-floating-island",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -716, -1169 (above water)"
+  },
+  {
+   "id": "db-islands-pdabase1-interior",
+   "name": "Paul Torgal's Log #1 - Marooned",
+   "firstSeen": "07-floating-island",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -765, -1115 (above water)"
+  },
+  {
+   "id": "db-islands-pdabase1a",
+   "name": "Bart Torgal's Log #3 - Return From the Deep",
+   "firstSeen": "07-floating-island",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -805, -1056 (above water)"
+  },
+  {
+   "id": "db-islands-pdaexterior",
+   "name": "Degasi Voice Log #3 - Aftermath",
+   "firstSeen": "07-floating-island",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -749, -1179 (above water)"
+  },
+  {
+   "id": "db-jelly-pdabroken-corridor",
+   "name": "Degasi Voice Log #5 - Pecking Order",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 81, -358 (269 m deep)"
+  },
+  {
+   "id": "db-jelly-pdaroom1-desk",
+   "name": "Bart Torgal's Log #1 - This World",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 78, -373 (265 m deep)"
+  },
+  {
+   "id": "db-jelly-pdaroom1-locker",
+   "name": "Paul Torgal's Log #2 - Dilemma",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 85, -373 (264 m deep)"
+  },
+  {
+   "id": "db-jelly-pdaobservatory",
+   "name": "Bart Torgal's Log #2 - Stalker Teeth",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 96, -366 (259 m deep)"
+  },
+  {
+   "id": "db-jelly-pdaroom2-desk",
+   "name": "Degasi Voice Log #6 - Deeper?!",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 112, -369 (265 m deep)"
+  },
+  {
+   "id": "db-jelly-pdaroom2-locker",
+   "name": "Degasi Voice Log #4 - Curious Discovery",
+   "firstSeen": "07-floating-island",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -755, -1109 (above water)"
+  },
+  {
+   "id": "db-jelly-pdaexterior",
+   "name": "Marguerit Maida's Log - Speaking Freely",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 83, -345 (276 m deep)"
+  },
+  {
+   "id": "db-deep-pda1",
+   "name": "Degasi Voice Log #7 - Malady",
+   "firstSeen": "18-grand-reef",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -646, -943 (509 m deep)"
+  },
+  {
+   "id": "db-deep-pda2",
+   "name": "Degasi Voice Log #8 - Risk Taking",
+   "firstSeen": "18-grand-reef",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -640, -946 (506 m deep)"
+  },
+  {
+   "id": "db-deep-pda3",
+   "name": "Degasi Voice Log #9 - Disaster",
+   "firstSeen": "18-grand-reef",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -648, -936 (502 m deep)"
+  },
+  {
+   "id": "db-deep-pda4",
+   "name": "Paul Torgal's Log #3 - The End",
+   "firstSeen": "18-grand-reef",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -630, -936 (511 m deep)"
+  },
+  {
+   "id": "db-jelly-pdabreadcrumb",
+   "name": "Environment Log",
+   "firstSeen": "09-jellyshroom",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -540, -83 (251 m deep)"
+  },
+  {
+   "id": "db-aurora-locker-pda1",
+   "name": "Aurora Auxiliary Mission Orders",
+   "firstSeen": "06-aurora",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 952, -23 (4 m deep)"
+  },
+  {
+   "id": "db-inner-biome-wreck-lore1",
+   "name": "Degasi Crew Manifest: Paul Torgal",
+   "firstSeen": "02-kelp-forest",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -44, -404 (29 m deep)"
+  },
+  {
+   "id": "db-inner-biome-wreck-lore2",
+   "name": "Degasi Crew Manifest: Bart Torgal",
+   "firstSeen": "02-kelp-forest",
+   "type": "Degasi",
+   "how": "Read the log or terminal at 63, 383 (38 m deep)"
+  },
+  {
+   "id": "db-inner-biome-wreck-lore3",
+   "name": "Degasi Crew Manifest: Marguerit Maida",
+   "firstSeen": "04-red-grass",
+   "type": "Degasi",
+   "how": "Read the log or terminal at -632, -9 (75 m deep)"
+  },
+  {
+   "id": "db-precursor-prison-artifact1",
+   "name": "Organic Matter Particulator",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Unusual Box",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact2",
+   "name": "Holographic Projector",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Circular Object",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact3",
+   "name": "Rudimentary Tablet",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Rudimentary Tablet",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact4",
+   "name": "Tracking Implant",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Crescent Artifact",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact5",
+   "name": "Alien Carving",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Strange Carving",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact6",
+   "name": "Doomsday Device",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Alien Device",
+   "areas": "Mountains"
+  },
+  {
+   "id": "db-precursor-prison-artifact7",
+   "name": "Alien Rifle",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Alien Rifle",
+   "areas": "Mountains"
+  },
+  {
+   "id": "db-precursor-prison-artifact8",
+   "name": "Ancient Earth Blade",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Ancient Blade",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact10",
+   "name": "Alien Statue",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Alien Statue",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact11",
+   "name": "Translation Device",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Alien Technology",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact12",
+   "name": "Alien Building Block",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Alien Object",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-artifact13",
+   "name": "Nanobots",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Empty Case",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-lava-castle-base-thermal-plant",
+   "name": "Alien Thermal Plant",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien data",
+   "how": "Scan: Alien Thermal Plant",
+   "areas": "Inactive Lava Zone"
+  },
+  {
+   "id": "db-ion-crystal",
+   "name": "Ion Cube",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Ion cube"
+  },
+  {
+   "id": "db-precursor-energy-core",
+   "name": "Energy Core",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Energy Core",
+   "areas": "Mountains"
+  },
+  {
+   "id": "db-precursor-key-purple",
+   "name": "Purple Tablet",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Purple tablet",
+   "areas": "Mountains"
+  },
+  {
+   "id": "db-precursor-key-blue",
+   "name": "Blue Tablet",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien data",
+   "how": "Scan: Blue tablet",
+   "areas": "Inactive Lava Zone"
+  },
+  {
+   "id": "db-precursor-key-orange",
+   "name": "Orange Tablet",
+   "firstSeen": "18-grand-reef",
+   "type": "Alien data",
+   "how": "Scan: Orange tablet"
+  },
+  {
+   "id": "db-precursor-key-terminal",
+   "name": "Forcefield Control Terminal",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Forcefield Control"
+  },
+  {
+   "id": "db-precursor-teleporter",
+   "name": "Alien Arch",
+   "firstSeen": "07-floating-island",
+   "type": "Alien data",
+   "how": "Scan: Alien Arch",
+   "areas": "Primary Containment Facility, Mountains, Mushroom Forest, Crag Field"
+  },
+  {
+   "id": "db-precursor-droid",
+   "name": "Alien Robot",
+   "firstSeen": "15-prawn-suit",
+   "type": "Alien data",
+   "how": "Scan: Alien robot",
+   "areas": "Primary Containment Facility, Crag Field, Inactive Lava Zone"
+  },
+  {
+   "id": "db-precursor-lost-river-base-warper-scan",
+   "name": "Self-Warping Quarantine Enforcer Unit",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Scan: Warper",
+   "areas": "Sea Treader's Path, Grand Reef, Lost River, Blood Kelp"
+  },
+  {
+   "id": "db-precursor-lost-river-base-scanning-cable-scan",
+   "name": "Research Probes",
+   "firstSeen": "25-lost-river",
+   "type": "Alien data",
+   "how": "Scan: Alien Sensor",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-cache-lost-river-plant-case-scan",
+   "name": "Alien Flora Research",
+   "firstSeen": "25-lost-river",
+   "type": "Alien data",
+   "how": "Scan: Alien Flora Specimen Case",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-cache-lost-river-lab-table",
+   "name": "Research Equipment",
+   "firstSeen": "25-lost-river",
+   "type": "Alien data",
+   "how": "Scan: Alien Research Equipment",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-surface-pipe",
+   "name": "Alien Vent",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Alien data",
+   "how": "Scan: Alien Vent",
+   "areas": "Mushroom Forest, Mountains, Dunes, Grand Reef"
+  },
+  {
+   "id": "db-precursor-prison-aquarium-pipe",
+   "name": "Aquarium Pipe Access Point",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Aquarium Pipe Access Point",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-prison-aquarium-final-teleporter",
+   "name": "Aquarium Arch",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Aquarium Arch",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-lost-river-base-broken-anchor",
+   "name": "Damaged Anchor Cable",
+   "firstSeen": "25-lost-river",
+   "type": "Alien data",
+   "how": "Scan: Damaged Cable",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-lost-river-base-production-line",
+   "name": "Production Line",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien data",
+   "how": "Scan: Conveyor system"
+  },
+  {
+   "id": "db-precursor-lost-river-base-warper-parts",
+   "name": "Warper Parts",
+   "firstSeen": "26-research-facility",
+   "type": "Alien data",
+   "how": "Scan: Biological matter"
+  },
+  {
+   "id": "db-precursor-prison-ion-generator",
+   "name": "Ion Cube Fabricator",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Ion Cube Fabricator"
+  },
+  {
+   "id": "db-prison-outposts",
+   "name": "Sonic Deterrent",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Scan: Alien Structure",
+   "areas": "Primary Containment Facility"
+  },
+  {
+   "id": "db-precursor-gun-data-download1",
+   "name": "Alien Data Terminal",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Read the log or terminal at 432, 1193 (above water)"
+  },
+  {
+   "id": "db-precursor-gun-data-download2",
+   "name": "Enforcement Platform Schematic",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Read the log or terminal at 474, 1224 (4 m deep)"
+  },
+  {
+   "id": "db-precursor-lost-river-base-data-download1",
+   "name": "Specimen Research Data",
+   "firstSeen": "26-research-facility",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -280, 305 (804 m deep)"
+  },
+  {
+   "id": "db-precursor-lost-river-base-data-download2",
+   "name": "Kharaa Contagion Profile",
+   "firstSeen": "26-research-facility",
+   "type": "Alien data",
+   "how": "Story event"
+  },
+  {
+   "id": "db-precursor-lost-river-base-data-download3",
+   "name": "Damage report",
+   "firstSeen": "26-research-facility",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -268, 250 (807 m deep)"
+  },
+  {
+   "id": "db-precursor-lava-castle-base-thermal-plant3",
+   "name": "Fossil Data",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -71, 105 (1227 m deep)"
+  },
+  {
+   "id": "db-precursor-lava-castle-base-data-download1",
+   "name": "Ion Power Data",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -30, 112 (1220 m deep)"
+  },
+  {
+   "id": "db-precursor-sparse-reef-cache-data-download1",
+   "name": "Alien Sanctuary Alpha",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -895, -838 (312 m deep)"
+  },
+  {
+   "id": "db-precursor-cache-data-download2",
+   "name": "Alien Sanctuary Beta",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -643, 1486 (563 m deep)"
+  },
+  {
+   "id": "db-precursor-cache-data-download3",
+   "name": "Alien Biological History",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -1224, 1058 (400 m deep)"
+  },
+  {
+   "id": "db-precursor-cache-data-download-lost-river",
+   "name": "Fauna Reproductive Data",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien data",
+   "how": "Read the log or terminal at -1112, -695 (687 m deep)"
+  },
+  {
+   "id": "db-precursor-prison-data-download1",
+   "name": "Enzyme 42 Project Data",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Read the log or terminal at 246, -311 (1431 m deep)"
+  },
+  {
+   "id": "db-precursor-prison-data-download2",
+   "name": "Sea Emperor Leviathan Research Data",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Read the log or terminal at 166, -386 (1442 m deep)"
+  },
+  {
+   "id": "db-precursor-prison-data-download3",
+   "name": "Ventilation Control",
+   "firstSeen": "32-containment-facility",
+   "type": "Alien data",
+   "how": "Read the log or terminal at 349, -292 (1443 m deep)"
+  },
+  {
+   "id": "db-aurora-office-terminal1",
+   "name": "Alterra Launches the Aurora",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 946, 115 (above water)"
+  },
+  {
+   "id": "db-aurora-living-area-pda1",
+   "name": "Trans-Gov Profile: Alterra Corp.",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 955, 3 (above water)"
+  },
+  {
+   "id": "db-aurora-living-area-pda2",
+   "name": "Responsible Autonomous Relationships",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 964, -62 (above water)"
+  },
+  {
+   "id": "db-aurora-living-area-pda2b",
+   "name": "Relationship Contract Legal Recording",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 951, -51 (above water)"
+  },
+  {
+   "id": "db-aurora-living-area-pda3",
+   "name": "Today's Menu",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 987, -49 (above water)"
+  },
+  {
+   "id": "db-inner-biome-wreck-lore4",
+   "name": "Alterra Citizen Testimonials",
+   "firstSeen": "04-red-grass",
+   "type": "Public documents",
+   "how": "Read the log or terminal at -642, -20 (111 m deep)"
+  },
+  {
+   "id": "db-inner-biome-wreck-lore5",
+   "name": "Trans-Gov Profile: Mongolian Independent States",
+   "firstSeen": "04-red-grass",
+   "type": "Public documents",
+   "how": "Read the log or terminal at -27, -607 (107 m deep)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore2",
+   "name": "Alterra Alms Pamphlet",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 967, -47 (above water)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore3",
+   "name": "The Charter",
+   "firstSeen": "14-bulb-zone",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 913, 610 (202 m deep)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore4",
+   "name": "What Can We Learn From the Hive Mind of Strader VI?",
+   "firstSeen": "06-aurora",
+   "type": "Public documents",
+   "how": "Read the log or terminal at 1033, 32 (8 m deep)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore5",
+   "name": "Corporate Profile: Torgal Corp.",
+   "firstSeen": "18-grand-reef",
+   "type": "Public documents",
+   "how": "Read the log or terminal at -272, -788 (255 m deep)"
+  },
+  {
+   "id": "db-outer-biome-wreck-lore6",
+   "name": "Join Alterra's Board of Directors",
+   "firstSeen": "16-sparse-reef",
+   "type": "Public documents",
+   "how": "Read the log or terminal at -1210, -393 (341 m deep)"
+  },
+  {
+   "id": "db-brain-coral",
+   "name": "Brain Coral",
+   "type": "Coral",
+   "how": "Scan: Brain coral",
+   "areas": "Mountains, Safe Shallows, Bulb Zone, Kelp Forest"
+  },
+  {
+   "id": "db-table-coral",
+   "name": "Table Coral",
+   "type": "Coral",
+   "how": "Scan: Table coral",
+   "areas": "Safe Shallows, Around the Aurora, Lost River"
+  },
+  {
+   "id": "db-tree-mushroom",
+   "name": "Tree Mushrooms",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Coral",
+   "how": "Scan: Tree mushroom",
+   "areas": "Mushroom Forest"
+  },
+  {
+   "id": "db-earthen-coral-tubes",
+   "name": "Earthen Coral Tubes",
+   "firstSeen": "12-containment",
+   "type": "Coral",
+   "how": "Scan: Earthen coral tubes",
+   "areas": "Underwater Islands"
+  },
+  {
+   "id": "db-coral-shell-plate",
+   "name": "Coral Shell Plate",
+   "type": "Coral",
+   "how": "Scan: Coral shell plate",
+   "areas": "Grassy Plateaus, Safe Shallows, Underwater Islands, Around the Aurora"
+  },
+  {
+   "id": "db-big-coral-tubes",
+   "name": "Giant Coral Tubes",
+   "type": "Coral",
+   "how": "Scan: Giant coral tubes",
+   "areas": "Safe Shallows, Around the Aurora, Kelp Forest"
+  },
+  {
+   "id": "db-red-tip-rock-things",
+   "name": "Pyrocoral",
+   "firstSeen": "10-mountain-island",
+   "type": "Coral",
+   "how": "Scan: Pyrocoral",
+   "areas": "Lost River, Bulb Zone, Mountains"
+  },
+  {
+   "id": "db-biter",
+   "name": "Biter",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Biter",
+   "areas": "Grassy Plateaus, Mountains, Jellyshroom Cave, Dunes"
+  },
+  {
+   "id": "db-stalker",
+   "name": "Stalker",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Stalker",
+   "areas": "Kelp Forest, Around the Aurora, Primary Containment Facility"
+  },
+  {
+   "id": "db-sand-shark",
+   "name": "Sand Shark",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Sand shark",
+   "areas": "Dunes, Grassy Plateaus, Around the Aurora"
+  },
+  {
+   "id": "db-stalker-tooth",
+   "name": "Stalker Teeth",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Stalker tooth"
+  },
+  {
+   "id": "db-crash",
+   "name": "Crashfish",
+   "type": "Creatures",
+   "how": "Scan: Crashfish"
+  },
+  {
+   "id": "db-mesmer",
+   "name": "Mesmer",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Creatures",
+   "how": "Scan: Mesmer",
+   "areas": "Bulb Zone, Mushroom Forest, Lost River, Crag Field"
+  },
+  {
+   "id": "db-crabsquid",
+   "name": "Crabsquid",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Crabsquid",
+   "areas": "Lost River, Blood Kelp, Grand Reef"
+  },
+  {
+   "id": "db-warper",
+   "name": "Warper",
+   "firstSeen": "10-mountain-island",
+   "type": "Creatures",
+   "how": "Scan: Warper",
+   "areas": "Sea Treader's Path, Grand Reef, Lost River, Blood Kelp"
+  },
+  {
+   "id": "db-crabsnake",
+   "name": "Crabsnake",
+   "firstSeen": "09-jellyshroom",
+   "type": "Creatures",
+   "how": "Scan: Crabsnake",
+   "areas": "Jellyshroom Cave"
+  },
+  {
+   "id": "db-ampeel",
+   "name": "Ampeel",
+   "firstSeen": "14-bulb-zone",
+   "type": "Creatures",
+   "how": "Scan: Ampeel",
+   "areas": "Blood Kelp, Bulb Zone"
+  },
+  {
+   "id": "db-boneshark",
+   "name": "Boneshark",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Creatures",
+   "how": "Scan: Boneshark",
+   "areas": "Mushroom Forest, Underwater Islands, Bulb Zone, Primary Containment Facility"
+  },
+  {
+   "id": "db-lava-lizard",
+   "name": "Lava Lizard",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Lava lizard",
+   "areas": "Inactive Lava Zone, Lava Lakes"
+  },
+  {
+   "id": "db-spine-eel",
+   "name": "River Prowler",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: River prowler",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-blighter",
+   "name": "Blighter",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Blighter",
+   "areas": "Blood Kelp"
+  },
+  {
+   "id": "db-precursor-lost-river-base-giant-fish-skeleton",
+   "name": "Remains of Research Specimen",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Skeletal Remains",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-lost-river-base-sea-dragon-skeleton",
+   "name": "Sea Dragon Skeleton",
+   "firstSeen": "10-mountain-island",
+   "type": "Creatures",
+   "how": "Scan: Leviathan Skeletal Remains",
+   "areas": "Lava Lakes, Inactive Lava Zone, Mountains, Lost River"
+  },
+  {
+   "id": "db-precursor-lost-river-base-cave-skeleton-scan",
+   "name": "Ancient Fossilized Skeleton",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Ancient Skeleton",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-cache-lost-river-bones-scan",
+   "name": "Mixed Leviathan Fossils",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Alien Bone Specimen Case",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-lava-zone-reaper-skeleton",
+   "name": "Reaper Leviathan Skeleton",
+   "firstSeen": "10-mountain-island",
+   "type": "Creatures",
+   "how": "Scan: Leviathan Skeletal Remains",
+   "areas": "Lava Lakes, Inactive Lava Zone, Mountains, Lost River"
+  },
+  {
+   "id": "db-lost-river-bonesfield-huge-skeleton",
+   "name": "Gargantuan Fossil",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Skeletal Remains",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-precursor-lost-river-base-bones",
+   "name": "Rib Cage Samples",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Rib Cage",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-cute-fish",
+   "name": "Cuddlefish",
+   "firstSeen": "12-containment",
+   "type": "Creatures",
+   "how": "Scan: Cuddlefish"
+  },
+  {
+   "id": "db-gasopod",
+   "name": "Gasopod",
+   "type": "Creatures",
+   "how": "Scan: Gasopod",
+   "areas": "Safe Shallows, Dunes"
+  },
+  {
+   "id": "db-rabbit-ray",
+   "name": "Rabbit Ray",
+   "type": "Creatures",
+   "how": "Scan: Rabbit ray",
+   "areas": "Safe Shallows, Primary Containment Facility, Kelp Forest"
+  },
+  {
+   "id": "db-jellyray",
+   "name": "Jellyray",
+   "firstSeen": "09-jellyshroom",
+   "type": "Creatures",
+   "how": "Scan: Jellyray",
+   "areas": "Mushroom Forest, Grand Reef"
+  },
+  {
+   "id": "db-ghost-ray",
+   "name": "Ghostray",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Ghostray",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-fire-ray",
+   "name": "Crimson Ray",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Crimson ray",
+   "areas": "Lava Lakes, Inactive Lava Zone"
+  },
+  {
+   "id": "db-skyray",
+   "name": "Skyray",
+   "firstSeen": "10-mountain-island",
+   "type": "Creatures",
+   "how": "Scan: Skyray",
+   "areas": "Mountains"
+  },
+  {
+   "id": "db-reefback",
+   "name": "Reefback Leviathan",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Reefback",
+   "areas": "Grassy Plateaus, Underwater Islands, Bulb Zone, Grand Reef"
+  },
+  {
+   "id": "db-sea-treader",
+   "name": "Sea Treader Leviathan",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Sea treader",
+   "areas": "Grand Reef, Sea Treader's Path"
+  },
+  {
+   "id": "db-reaper-leviathan",
+   "name": "Reaper Leviathan",
+   "firstSeen": "06-aurora",
+   "type": "Creatures",
+   "how": "Scan: Reaper leviathan",
+   "areas": "Around the Aurora, Dunes, Mountains, Bulb Zone"
+  },
+  {
+   "id": "db-sea-dragon",
+   "name": "Sea Dragon Leviathan",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Sea dragon leviathan",
+   "areas": "Inactive Lava Zone, Primary Containment Facility"
+  },
+  {
+   "id": "db-sea-emperor-leviathan",
+   "name": "Sea Emperor Leviathan",
+   "firstSeen": "32-containment-facility",
+   "type": "Creatures",
+   "how": "Scan: Sea emperor leviathan"
+  },
+  {
+   "id": "db-sea-emperor-baby",
+   "name": "Sea Emperor Juvenile",
+   "firstSeen": "32-containment-facility",
+   "type": "Creatures",
+   "how": "Scan: Sea emperor juvenile"
+  },
+  {
+   "id": "db-ghost-leviathan",
+   "name": "Ghost Leviathan",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Ghost Leviathan",
+   "areas": "Grand Reef, Blood Kelp"
+  },
+  {
+   "id": "db-ghost-leviathan-juvenile",
+   "name": "Ghost Leviathan Juvenile",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Ghost leviathan juvenile",
+   "areas": "Lost River, Blood Kelp"
+  },
+  {
+   "id": "db-shuttlebug",
+   "name": "Shuttlebug",
+   "type": "Creatures",
+   "how": "Scan: Shuttlebug",
+   "areas": "Kelp Forest, Safe Shallows, Grassy Plateaus, Mushroom Forest"
+  },
+  {
+   "id": "db-bleeder",
+   "name": "Bleeder",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Creatures",
+   "how": "Scan: Bleeder",
+   "areas": "Mushroom Forest, Sparse Reef, Lost River"
+  },
+  {
+   "id": "db-floater",
+   "name": "Floater",
+   "type": "Creatures",
+   "how": "Scan: Floater",
+   "areas": "Safe Shallows, Grassy Plateaus"
+  },
+  {
+   "id": "db-cave-crawler",
+   "name": "Cave Crawler",
+   "firstSeen": "06-aurora",
+   "type": "Creatures",
+   "how": "Scan: Cave crawler",
+   "areas": "Around the Aurora, Underwater Islands, Floating Island, Dunes"
+  },
+  {
+   "id": "db-lava-larva",
+   "name": "Lava Larva",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Lava larva",
+   "areas": "Inactive Lava Zone, Lava Lakes"
+  },
+  {
+   "id": "db-blue-amoeba",
+   "name": "Amoeboid",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Amoeboid",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-large-floater",
+   "name": "Ancient Floater",
+   "firstSeen": "12-containment",
+   "type": "Creatures",
+   "how": "Scan: Ancient floater",
+   "areas": "Underwater Islands, Grand Reef, Blood Kelp"
+  },
+  {
+   "id": "db-rockgrub",
+   "name": "Rockgrub",
+   "type": "Creatures",
+   "how": "Scan: Rockgrub",
+   "areas": "Safe Shallows, Grassy Plateaus, Mushroom Forest, Bulb Zone"
+  },
+  {
+   "id": "db-blood-crawler",
+   "name": "Blood Crawler",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Blood crawler",
+   "areas": "Blood Kelp, Lost River"
+  },
+  {
+   "id": "db-airsack",
+   "name": "Bladderfish",
+   "type": "Creatures",
+   "how": "Scan: Bladderfish",
+   "areas": "Safe Shallows, Kelp Forest, Mushroom Forest, Dunes"
+  },
+  {
+   "id": "db-boomerang",
+   "name": "Boomerang",
+   "type": "Creatures",
+   "how": "Scan: Boomerang",
+   "areas": "Bulb Zone, Underwater Islands, Grassy Plateaus, Kelp Forest"
+  },
+  {
+   "id": "db-garryfish",
+   "name": "Garryfish",
+   "type": "Creatures",
+   "how": "Scan: Garryfish",
+   "areas": "Underwater Islands, Dunes, Safe Shallows, Primary Containment Facility"
+  },
+  {
+   "id": "db-peeper",
+   "name": "Peeper",
+   "type": "Creatures",
+   "how": "Scan: Peeper",
+   "areas": "Safe Shallows, Mushroom Forest, Sparse Reef, Dunes"
+  },
+  {
+   "id": "db-holefish",
+   "name": "Holefish",
+   "type": "Creatures",
+   "how": "Scan: Holefish",
+   "areas": "Safe Shallows, Mushroom Forest, Around the Aurora, Primary Containment Facility"
+  },
+  {
+   "id": "db-hoopfish",
+   "name": "Hoopfish",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Hoopfish",
+   "areas": "Bulb Zone, Grand Reef, Underwater Islands, Sea Treader's Path"
+  },
+  {
+   "id": "db-eyeye",
+   "name": "Eyeye",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Eyeye",
+   "areas": "Bulb Zone, Around the Aurora, Grand Reef, Kelp Forest"
+  },
+  {
+   "id": "db-hoverfish",
+   "name": "Hoverfish",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Hoverfish",
+   "areas": "Kelp Forest, Dunes, Around the Aurora, Primary Containment Facility"
+  },
+  {
+   "id": "db-reginald",
+   "name": "Reginald",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Reginald",
+   "areas": "Grassy Plateaus, Grand Reef, Lost River, Sea Treader's Path"
+  },
+  {
+   "id": "db-spadefish",
+   "name": "Spadefish",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Spadefish",
+   "areas": "Sparse Reef, Grassy Plateaus, Mushroom Forest, Dunes"
+  },
+  {
+   "id": "db-oculus",
+   "name": "Oculus",
+   "firstSeen": "09-jellyshroom",
+   "type": "Creatures",
+   "how": "Scan: Oculus",
+   "areas": "Jellyshroom Cave, Primary Containment Facility"
+  },
+  {
+   "id": "db-lava-eyeye",
+   "name": "Red Eyeye",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Red eyeye",
+   "areas": "Inactive Lava Zone, Lava Lakes"
+  },
+  {
+   "id": "db-lava-boomerang",
+   "name": "Magmarang",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Magmarang",
+   "areas": "Inactive Lava Zone, Lava Lakes"
+  },
+  {
+   "id": "db-spinefish",
+   "name": "Spinefish",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Spinefish",
+   "areas": "Blood Kelp, Lost River"
+  },
+  {
+   "id": "db-acid-mushroom",
+   "name": "Acid Mushroom",
+   "type": "Plants",
+   "how": "Scan: Acid mushroom",
+   "areas": "Safe Shallows, Grassy Plateaus, Mushroom Forest"
+  },
+  {
+   "id": "db-creepvine",
+   "name": "Creepvine",
+   "firstSeen": "02-kelp-forest",
+   "type": "Plants",
+   "how": "Scan: Creepvine",
+   "areas": "Kelp Forest"
+  },
+  {
+   "id": "db-creepvine-seeds",
+   "name": "Creepvine Seeds",
+   "firstSeen": "02-kelp-forest",
+   "type": "Plants",
+   "how": "Scan: Creepvine seed cluster"
+  },
+  {
+   "id": "db-crash-lair",
+   "name": "Sulfur Plant",
+   "type": "Plants",
+   "how": "Scan: Sulfur plant",
+   "areas": "Safe Shallows"
+  },
+  {
+   "id": "db-hanging-fruit-tree",
+   "name": "Lantern Tree",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Lantern tree",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-bulbo-tree",
+   "name": "Bulbo Tree",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Bulbo tree",
+   "areas": "Floating Island, Mountains"
+  },
+  {
+   "id": "db-white-mushroom",
+   "name": "Deep Shroom",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Deep shroom",
+   "areas": "Blood Kelp, Sea Treader's Path, Lost River, Inactive Lava Zone"
+  },
+  {
+   "id": "db-vegetable-plant",
+   "name": "Chinese Potato Plant",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Chinese potato plant",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-melon-plant",
+   "name": "Marblemelon Plant",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Marblemelon plant",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-jelly-plant",
+   "name": "Gel Sack",
+   "firstSeen": "10-mountain-island",
+   "type": "Plants",
+   "how": "Scan: Gel sack",
+   "areas": "Sparse Reef, Dunes, Blood Kelp, Lost River"
+  },
+  {
+   "id": "db-blood-vine",
+   "name": "Bloodvine",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Blood vine",
+   "areas": "Blood Kelp, Lost River, Sparse Reef, Sea Treader's Path"
+  },
+  {
+   "id": "db-blood-root",
+   "name": "Bloodroot",
+   "firstSeen": "12-containment",
+   "type": "Plants",
+   "how": "Scan: Blood root",
+   "areas": "Blood Kelp, Sea Treader's Path, Dunes, Sparse Reef"
+  },
+  {
+   "id": "db-pink-mushroom",
+   "name": "Pink Cap",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Pink cap",
+   "areas": "Floating Island, Crag Field, Mountains"
+  },
+  {
+   "id": "db-purple-rattle",
+   "name": "Speckled Rattler",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Speckled rattler",
+   "areas": "Floating Island, Crag Field, Mountains"
+  },
+  {
+   "id": "db-purple-vase-plant",
+   "name": "Ming Plant",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Ming plant",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-orange-mushroom",
+   "name": "Jaffa Cup",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Jaffa cup",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-pink-flower",
+   "name": "Voxel Shrub",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Voxel shrub",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-fern-palm",
+   "name": "Fern Palm",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Fern palm",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-orange-petals-plant",
+   "name": "Grub Basket",
+   "firstSeen": "07-floating-island",
+   "type": "Plants",
+   "how": "Scan: Grub basket",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-hanging-stinger",
+   "name": "Drooping Stinger",
+   "type": "Plants",
+   "how": "Scan: Drooping Stinger",
+   "areas": "Kelp Forest, Grassy Plateaus, Underwater Islands, Mountains"
+  },
+  {
+   "id": "db-tiger-plant",
+   "name": "Tiger Plant",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Tiger plant",
+   "areas": "Crag Field, Grassy Plateaus"
+  },
+  {
+   "id": "db-tree-leech",
+   "name": "Tree Leech",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Plants",
+   "how": "Scan: Tree leech",
+   "areas": "Mushroom Forest"
+  },
+  {
+   "id": "db-koosh-bush",
+   "name": "Bulb Bush",
+   "firstSeen": "14-bulb-zone",
+   "type": "Plants",
+   "how": "Scan: Common bulb bush",
+   "areas": "Bulb Zone"
+  },
+  {
+   "id": "db-blue-palm",
+   "name": "Blue Palm",
+   "type": "Plants",
+   "how": "Scan: Blue palm",
+   "areas": "Mountains, Safe Shallows"
+  },
+  {
+   "id": "db-small-fan",
+   "name": "Pygmy Fan",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Plants",
+   "how": "Scan: Pygmy fan cluster",
+   "areas": "Mushroom Forest, Bulb Zone"
+  },
+  {
+   "id": "db-purple-fan",
+   "name": "Veined Nettle",
+   "type": "Plants",
+   "how": "Scan: Veined nettle",
+   "areas": "Safe Shallows, Grassy Plateaus, Mushroom Forest"
+  },
+  {
+   "id": "db-writhing-weed",
+   "name": "Writhing Weed",
+   "type": "Plants",
+   "how": "Scan: Writhing Weed",
+   "areas": "Safe Shallows, Grassy Plateaus, Mushroom Forest, Dunes"
+  },
+  {
+   "id": "db-gabe-sfeather",
+   "name": "Gabe's Feather",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Gabe's feather",
+   "areas": "Blood Kelp, Sea Treader's Path, Sparse Reef, Primary Containment Facility"
+  },
+  {
+   "id": "db-sea-crown",
+   "name": "Sea Crown",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Sea crown",
+   "areas": "Primary Containment Facility, Grassy Plateaus, Dunes, Jellyshroom Cave"
+  },
+  {
+   "id": "db-membrain-tree",
+   "name": "Membrain Tree",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Membrain tree",
+   "areas": "Grand Reef, Sea Treader's Path"
+  },
+  {
+   "id": "db-eyes-plant",
+   "name": "Eye Stalk",
+   "firstSeen": "02-kelp-forest",
+   "type": "Plants",
+   "how": "Scan: Eye stalk",
+   "areas": "Sparse Reef, Crag Field, Kelp Forest, Grassy Plateaus"
+  },
+  {
+   "id": "db-red-green-tentacle",
+   "name": "Ghost Weed",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Ghost weed",
+   "areas": "Sparse Reef, Lost River"
+  },
+  {
+   "id": "db-purple-stalk",
+   "name": "Violet Beau",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Violet beau",
+   "areas": "Sea Treader's Path, Dunes, Grassy Plateaus, Mountains"
+  },
+  {
+   "id": "db-red-basket-plant",
+   "name": "Rouge Cradle",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Rouge cradle",
+   "areas": "Blood Kelp, Primary Containment Facility, Grassy Plateaus, Dunes"
+  },
+  {
+   "id": "db-red-bush",
+   "name": "Redwort",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Redwort",
+   "areas": "Underwater Islands, Dunes, Grassy Plateaus, Sparse Reef"
+  },
+  {
+   "id": "db-red-cone-plant",
+   "name": "Regress Shell",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Regress shell",
+   "areas": "Sea Treader's Path, Blood Kelp, Dunes, Mountains"
+  },
+  {
+   "id": "db-shell-grass",
+   "name": "Spiked Horn Grass",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Spiked horn grass",
+   "areas": "Sea Treader's Path, Sparse Reef"
+  },
+  {
+   "id": "db-spotted-leaves-plant",
+   "name": "Spotted Dockleaf",
+   "firstSeen": "10-mountain-island",
+   "type": "Plants",
+   "how": "Scan: Spotted dockleaf",
+   "areas": "Bulb Zone, Mountains, Underwater Islands, Primary Containment Facility"
+  },
+  {
+   "id": "db-red-roll-plant",
+   "name": "Furled Papyrus",
+   "firstSeen": "04-red-grass",
+   "type": "Plants",
+   "how": "Scan: Furled papyrus",
+   "areas": "Dunes, Sea Treader's Path, Grassy Plateaus, Mountains"
+  },
+  {
+   "id": "db-purple-branches",
+   "name": "Cave Bush",
+   "firstSeen": "10-mountain-island",
+   "type": "Plants",
+   "how": "Scan: Cave bush",
+   "areas": "Sea Treader's Path, Mountains, Primary Containment Facility, Lost River"
+  },
+  {
+   "id": "db-snake-mushroom",
+   "name": "Jellyshroom",
+   "firstSeen": "09-jellyshroom",
+   "type": "Plants",
+   "how": "Scan: Jellyshroom",
+   "areas": "Jellyshroom Cave, Safe Shallows, Kelp Forest"
+  },
+  {
+   "id": "db-tree-cove-tree",
+   "name": "Giant Cove Tree",
+   "firstSeen": "25-lost-river",
+   "type": "Plants",
+   "how": "Scan: Giant cove tree",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-floating-stones",
+   "name": "Anchor Pods",
+   "firstSeen": "16-sparse-reef",
+   "type": "Plants",
+   "how": "Scan: Anchor Pod",
+   "areas": "Grand Reef, Sparse Reef"
+  },
+  {
+   "id": "db-blue-tip-lost-river-plant",
+   "name": "Crab Claw Kelp",
+   "firstSeen": "25-lost-river",
+   "type": "Plants",
+   "how": "Scan: Crab claw kelp",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-blue-lost-river-lilly",
+   "name": "Brine Lily",
+   "firstSeen": "25-lost-river",
+   "type": "Plants",
+   "how": "Scan: Brine lily",
+   "areas": "Lost River"
+  },
+  {
+   "id": "db-giant-koosh-bush",
+   "name": "Giant Bulb Bush",
+   "firstSeen": "14-bulb-zone",
+   "type": "Plants",
+   "how": "Scan: Giant bulb bush",
+   "areas": "Bulb Zone"
+  },
+  {
+   "id": "db-limestone-outcrops",
+   "name": "Limestone Outcrops",
+   "type": "Geology",
+   "how": "Scan: Limestone chunk",
+   "areas": "Kelp Forest, Safe Shallows, Dunes, Grassy Plateaus"
+  },
+  {
+   "id": "db-metal-salvage",
+   "name": "Scattered Wreckage",
+   "type": "Geology",
+   "how": "Scan: Metal salvage",
+   "areas": "Kelp Forest, Around the Aurora, Safe Shallows, Crag Field"
+  },
+  {
+   "id": "db-sandstone-outcrops",
+   "name": "Sandstone Outcrops",
+   "type": "Geology",
+   "how": "Scan: Sandstone chunk",
+   "areas": "Kelp Forest, Safe Shallows, Dunes, Grassy Plateaus"
+  },
+  {
+   "id": "db-shale-outcrops",
+   "name": "Shale Outcrops",
+   "firstSeen": "06-aurora",
+   "type": "Geology",
+   "how": "Scan: Shale chunk",
+   "areas": "Mountains, Mushroom Forest, Grand Reef, Bulb Zone"
+  },
+  {
+   "id": "db-kyanite",
+   "name": "Kyanite",
+   "firstSeen": "31-lava-zone",
+   "type": "Geology",
+   "how": "Scan: Kyanite",
+   "areas": "Inactive Lava Zone"
+  },
+  {
+   "id": "db-secondary-systems",
+   "name": "4546B Environment Scan",
+   "type": "Geology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-void",
+   "name": "Crater Edge",
+   "firstSeen": "35-blueprint-sweep",
+   "type": "Geology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-aluminium-oxide",
+   "name": "Ruby",
+   "firstSeen": "10-mountain-island",
+   "type": "Geology",
+   "how": "Scan: Ruby",
+   "areas": "Bulb Zone, Inactive Lava Zone, Lost River, Underwater Islands"
+  },
+  {
+   "id": "db-magnetite",
+   "name": "Magnetite",
+   "firstSeen": "09-jellyshroom",
+   "type": "Geology",
+   "how": "Scan: Magnetite",
+   "areas": "Jellyshroom Cave, Inactive Lava Zone, Mountains, Blood Kelp"
+  },
+  {
+   "id": "db-nickel",
+   "name": "Nickel Ore",
+   "firstSeen": "25-lost-river",
+   "type": "Geology",
+   "how": "Scan: Nickel ore",
+   "areas": "Lost River, Inactive Lava Zone"
+  },
+  {
+   "id": "db-uraninite",
+   "name": "Uraninite",
+   "firstSeen": "10-mountain-island",
+   "type": "Geology",
+   "how": "Scan: Uraninite crystal",
+   "areas": "Grand Reef, Lost River, Mountains, Blood Kelp"
+  },
+  {
+   "id": "db-sulphur",
+   "name": "Crystalline Sulfur",
+   "firstSeen": "25-lost-river",
+   "type": "Geology",
+   "how": "Scan: Crystalline sulfur",
+   "areas": "Lost River, Inactive Lava Zone, Lava Lakes"
+  },
+  {
+   "id": "db-stasis-rifle",
+   "name": "Stasis Rifle",
+   "type": "Technology",
+   "how": "Scan: Stasis rifle fragment",
+   "areas": "Bulb Zone, Underwater Islands, Floating Island, Kelp Forest"
+  },
+  {
+   "id": "db-propulsion-cannon",
+   "name": "Propulsion Cannon",
+   "firstSeen": "04-red-grass",
+   "type": "Technology",
+   "how": "Scan: Propulsion cannon fragment",
+   "areas": "Grassy Plateaus, Mushroom Forest, Around the Aurora, Underwater Islands"
+  },
+  {
+   "id": "db-ledlight",
+   "name": "Light Stick",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Technology",
+   "how": "Scan: Light stick fragment",
+   "areas": "Mushroom Forest, Sparse Reef"
+  },
+  {
+   "id": "db-laser-cutter",
+   "name": "Laser Cutter",
+   "firstSeen": "04-red-grass",
+   "type": "Technology",
+   "how": "Scan: Laser cutter"
+  },
+  {
+   "id": "db-welder",
+   "name": "Repair Tool",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-still-suit",
+   "name": "Water Filtration Suit",
+   "firstSeen": "14-bulb-zone",
+   "type": "Technology",
+   "how": "Read the log or terminal at 1306, 567 (223 m deep)"
+  },
+  {
+   "id": "db-rad-suit",
+   "name": "Radiation Suit",
+   "firstSeen": "02-kelp-forest",
+   "type": "Technology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-reinforced-suit",
+   "name": "Reinforced Dive Suit",
+   "firstSeen": "14-bulb-zone",
+   "type": "Technology",
+   "how": "Open its data box"
+  },
+  {
+   "id": "db-decoy",
+   "name": "Creature Decoy",
+   "firstSeen": "06-aurora",
+   "type": "Technology",
+   "how": "Open its data box"
+  },
+  {
+   "id": "db-scanner",
+   "name": "Handheld Scanner",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-airpumps",
+   "name": "Air Pumps",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-repulsion-cannon",
+   "name": "Repulsion Cannon",
+   "firstSeen": "12-containment",
+   "type": "Technology",
+   "how": "Open its data box"
+  },
+  {
+   "id": "db-time-capsule",
+   "name": "Time Capsule",
+   "firstSeen": "06-aurora",
+   "type": "Technology",
+   "how": "Scan: Time capsule",
+   "areas": "Sparse Reef, Mountains, Mushroom Forest, Dunes"
+  },
+  {
+   "id": "db-modification-station",
+   "name": "Modification Station",
+   "firstSeen": "04-red-grass",
+   "type": "Technology",
+   "how": "Scan: Modification station fragment",
+   "areas": "Bulb Zone, Jellyshroom Cave, Mushroom Forest, Sparse Reef"
+  },
+  {
+   "id": "db-moonpool",
+   "name": "Moonpool",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Technology",
+   "how": "Scan: Moonpool fragment",
+   "areas": "Blood Kelp, Grand Reef, Dunes, Jellyshroom Cave"
+  },
+  {
+   "id": "db-builder",
+   "name": "Habitat Builder",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-techlight",
+   "name": "Floodlight",
+   "firstSeen": "06-aurora",
+   "type": "Technology",
+   "how": "Scan: Floodlight",
+   "areas": "Around the Aurora, Blood Kelp"
+  },
+  {
+   "id": "db-base-planter",
+   "name": "Planters & Pots",
+   "firstSeen": "07-floating-island",
+   "type": "Technology",
+   "how": "Scan: Basic plant pot"
+  },
+  {
+   "id": "db-farming-tray",
+   "name": "Exterior Growbed",
+   "firstSeen": "07-floating-island",
+   "type": "Technology",
+   "how": "Scan: Exterior growbed",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-planter-box",
+   "name": "Interior Growbed",
+   "firstSeen": "07-floating-island",
+   "type": "Technology",
+   "how": "Scan: Indoor growbed"
+  },
+  {
+   "id": "db-water-filter",
+   "name": "Water Filtration System",
+   "firstSeen": "09-jellyshroom",
+   "type": "Technology",
+   "how": "Scan: Water filtration machine"
+  },
+  {
+   "id": "db-spotlight",
+   "name": "Spotlight",
+   "firstSeen": "07-floating-island",
+   "type": "Technology",
+   "how": "Scan: Spotlight"
+  },
+  {
+   "id": "db-map-room",
+   "name": "Scanner Room",
+   "firstSeen": "04-red-grass",
+   "type": "Technology",
+   "how": "Scan: Scanner room fragment",
+   "areas": "Bulb Zone, Grand Reef, Grassy Plateaus, Blood Kelp"
+  },
+  {
+   "id": "db-water-park",
+   "name": "Alien Containment",
+   "firstSeen": "12-containment",
+   "type": "Technology",
+   "how": "Open its data box"
+  },
+  {
+   "id": "db-fabricator",
+   "name": "Fabricator",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-aquarium",
+   "name": "Aquarium",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-bulkhead-door",
+   "name": "Bulkhead Door",
+   "firstSeen": "07-floating-island",
+   "type": "Technology",
+   "how": "Scan: Bulkhead",
+   "areas": "Floating Island"
+  },
+  {
+   "id": "db-nuclear-reactor",
+   "name": "Nuclear Reactor",
+   "firstSeen": "09-jellyshroom",
+   "type": "Technology",
+   "how": "Scan: Nuclear reactor fragment",
+   "areas": "Blood Kelp, Mountains, Jellyshroom Cave, Sea Treader's Path"
+  },
+  {
+   "id": "db-thermal-plant",
+   "name": "Thermal Plant",
+   "firstSeen": "09-jellyshroom",
+   "type": "Technology",
+   "how": "Scan: Thermal Plant fragment",
+   "areas": "Grand Reef, Jellyshroom Cave, Dunes, Sparse Reef"
+  },
+  {
+   "id": "db-bioreactor",
+   "name": "Bioreactor",
+   "firstSeen": "02-kelp-forest",
+   "type": "Technology",
+   "how": "Scan: Bioreactor fragment",
+   "areas": "Grassy Plateaus, Kelp Forest, Sparse Reef"
+  },
+  {
+   "id": "db-solar-panel",
+   "name": "Solar Panel",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-seamoth",
+   "name": "Seamoth",
+   "firstSeen": "04-red-grass",
+   "type": "Technology",
+   "how": "Scan: Seamoth fragment",
+   "areas": "Grassy Plateaus"
+  },
+  {
+   "id": "db-cyclops",
+   "name": "Cyclops",
+   "firstSeen": "06-aurora",
+   "type": "Technology",
+   "how": "Scan: Cyclops bridge fragment",
+   "areas": "Sea Treader's Path, Mushroom Forest, Around the Aurora, Underwater Islands"
+  },
+  {
+   "id": "db-exo",
+   "name": "Prawn Suit (Mk.III)",
+   "firstSeen": "06-aurora",
+   "type": "Technology",
+   "how": "Scan: Prawn suit fragment",
+   "areas": "Around the Aurora"
+  },
+  {
+   "id": "db-seaglide",
+   "name": "Seaglide",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-mvb",
+   "name": "Mobile Vehicle Bay",
+   "type": "Technology",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-rocket",
+   "name": "Neptune Escape Rocket",
+   "firstSeen": "06-aurora",
+   "type": "Technology",
+   "how": "Story event"
+  },
+  {
+   "id": "db-readme",
+   "name": "Start Here",
+   "type": "Known from the start",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-survival-checklist",
+   "name": "Survival Checklist",
+   "type": "Known from the start",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-blueprint-corruption",
+   "name": "WARNING: Blueprint Database Corrupted",
+   "type": "Known from the start",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-aurora-overview",
+   "name": "Aurora Ship Status",
+   "type": "Known from the start",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-aepsuit",
+   "name": "All-Environment Protection Suit",
+   "type": "Known from the start",
+   "how": "Known from the start"
+  },
+  {
+   "id": "db-lifepod",
+   "name": "2-Berth Emergency Lifepod",
+   "type": "Known from the start",
+   "how": "Known from the start"
+  },
+  {
+   "id": "proto-construction-terminal",
+   "name": "Construction Terminal",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Use the build terminal at 449, 1169",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-prototype-vessel-schematic",
+   "name": "Prototype Vessel Schematic",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Use the build terminal at 449, 1169",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-constructor",
+   "name": "Alien Constructor",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Scan: Alien Constructor",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-almanite-material-profile",
+   "name": "Almanite Material Profile",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Scan: almanite",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-almanite-framework",
+   "name": "Almanite Framework",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Scan: almanite framework",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-charged-almanite",
+   "name": "Charged Almanite",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Scan: charged almanite",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-facility-detection-factor",
+   "name": "Facility Detection Factor",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Use the terminal at 472, 1194",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-numerical-system-analysis",
+   "name": "Alien Numerical System Analysis",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Story event at the number puzzle",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-dive-suit-schematic",
+   "name": "Ion Dive Suit Schematic",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Use the terminal at -200, 336",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-blink-factor",
+   "name": "Blink Factor",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Use the terminal at -238, 338",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-lifepod-3-crew-log-1",
+   "name": "Lifepod 3 Crew Log #1",
+   "firstSeen": "02-kelp-forest",
+   "type": "Second storyline",
+   "how": "Take the log in Lifepod 3",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-lifepod-3-crew-log-2",
+   "name": "Lifepod 3 Crew Log #2",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Take the log behind the number puzzle",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-lifepod-3-crew-log-3",
+   "name": "Lifepod 3 Crew Log #3",
+   "firstSeen": "11-hidden-terminal",
+   "type": "Second storyline",
+   "how": "Take the log behind the number puzzle",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-prototype-facility-locations",
+   "name": "Prototype Facility Locations",
+   "firstSeen": "20-new-vessel",
+   "type": "Second storyline",
+   "how": "Story event after you build the vessel",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-bearing-system-analysis",
+   "name": "Alien Bearing System Analysis",
+   "firstSeen": "20-new-vessel",
+   "type": "Second storyline",
+   "how": "Story event at the bearing puzzle",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-tether-factor",
+   "name": "Tether Factor",
+   "firstSeen": "20-new-vessel",
+   "type": "Second storyline",
+   "how": "Use the terminal at 1247, 696",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-phasegate",
+   "name": "Alien Phasegate",
+   "firstSeen": "20-new-vessel",
+   "type": "Second storyline",
+   "how": "Use the terminal at 1302, 616",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-cube-matrix",
+   "name": "Ion Cube Matrix",
+   "firstSeen": "20-new-vessel",
+   "type": "Second storyline",
+   "how": "Scan: ion cube matrix",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-prototype-fins",
+   "name": "Prototype Fins",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Fit the first fins",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-defense-facility-tablet",
+   "name": "Defense Facility Tablet",
+   "firstSeen": "20-new-vessel",
+   "type": "Second storyline",
+   "how": "Scan: defense tablet, or learn it at the Defense Facility",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-facility-tablet",
+   "name": "Ion Facility Tablet",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Story event at the reactor site",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-reactor-testing-facility-audit-logs",
+   "name": "Ion Reactor Testing Facility Audit Logs",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Use the terminal at -544, 1551",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-overclock-protocol",
+   "name": "Overclock Protocol",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Use the terminal at -552, 1613",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-generator",
+   "name": "Ion Generator",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Use the terminal at -520, 1613",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-hydrodynamic-ventilation",
+   "name": "Hydrodynamic Ventilation",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Use the terminal at -544, 1578",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-prism",
+   "name": "Ion Prism",
+   "firstSeen": "21-ion-reactor",
+   "type": "Second storyline",
+   "how": "Scan: ion prism",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-warp-core",
+   "name": "Warp Core",
+   "firstSeen": "22-warp-core",
+   "type": "Second storyline",
+   "how": "Scan: the core at 512, 921",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-emergency-warp-protocol",
+   "name": "Emergency Warp Protocol",
+   "firstSeen": "22-warp-core",
+   "type": "Second storyline",
+   "how": "Use the terminal at 564, 1752",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-archway-override-protocol",
+   "name": "Archway Override Protocol",
+   "firstSeen": "22-warp-core",
+   "type": "Second storyline",
+   "how": "Use the terminal at 530, 1734",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-biomechanics-factor",
+   "name": "Biomechanics Factor",
+   "firstSeen": "22-warp-core",
+   "type": "Second storyline",
+   "how": "Use the terminal at 501, 1788",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-dark-energy-stabilizer",
+   "name": "Dark Energy Stabilizer",
+   "firstSeen": "22-warp-core",
+   "type": "Second storyline",
+   "how": "Scan: dark energy stabilizer",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-interceptor-facility-tablet",
+   "name": "Interceptor Facility Tablet",
+   "firstSeen": "22-warp-core",
+   "type": "Second storyline",
+   "how": "Story event on the island",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-defense-facility-lockdown-procedure",
+   "name": "Defense Facility Lockdown Procedure",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Use the terminals in the building",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-facility-barrier",
+   "name": "Facility Barrier",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Scan: the barrier",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-maternal-megafauna-aggression-research-data",
+   "name": "Maternal Megafauna Aggression Research Data",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Use the terminal at 723, -1485",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-light-distortion-field",
+   "name": "Light Distortion Field",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Use the terminal at 749, -1263",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-ion-barrier",
+   "name": "Ion Barrier",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Use the terminal at 672, -1447",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-stasis-pulse",
+   "name": "Stasis Pulse",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Use the terminal at 713, -1431",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-propulsion-gloves",
+   "name": "Alien Propulsion Gloves",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Use the terminal at 748, -1338",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-almanite-core",
+   "name": "Almanite Core",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Scan: almanite core",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-prototype-administrative-tablet",
+   "name": "Prototype Administrative Tablet",
+   "firstSeen": "24-defense-facility",
+   "type": "Second storyline",
+   "how": "Story event after three downloads",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-prototype-administrative-facility-staff",
+   "name": "Prototype Administrative Facility Staff",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -1084, -1223",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-specimen-or-ion",
+   "name": "Alien Specimen 'Or-Ion'",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -1105, -1220",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-neural-cluster-fragmentation-journal",
+   "name": "Neural Cluster Fragmentation Journal",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -1061, -1285",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-surgical-structure",
+   "name": "Alien Surgical Structure",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Scan: the surgical structure",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-depth-optimizers",
+   "name": "Depth Optimizers",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -1049, -1225",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-repair-droids",
+   "name": "Repair Droids",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -1112, -1270",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-colour-factor",
+   "name": "Colour Factor",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -119, -192",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-dead-zone-mapping-initiative-project-data",
+   "name": "Dead Zone Mapping Initiative Project Data",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Use the last terminal at -1019, -1204",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-wyrm-modified",
+   "name": "Alien Wyrm (Modified)",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Scan: the hanging wyrm",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-wyrm-dysfunctional",
+   "name": "Alien Wyrm (Dysfunctional)",
+   "firstSeen": "27-administration",
+   "type": "Second storyline",
+   "how": "Scan: a dead wyrm",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-transmission-calibration-code",
+   "name": "Transmission Calibration Code",
+   "firstSeen": "28-calibration",
+   "type": "Second storyline",
+   "how": "Story event after the calibration",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-transmission-device",
+   "name": "Transmission Device",
+   "firstSeen": "28-calibration",
+   "type": "Second storyline",
+   "how": "Use the terminal at -533, 1641",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-transmission-site-1-2",
+   "name": "Alien Transmission Site (1/2)",
+   "firstSeen": "28-calibration",
+   "type": "Second storyline",
+   "how": "Story event: fourth radio message",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-alien-transmission-site-2-2",
+   "name": "Alien Transmission Site (2/2)",
+   "firstSeen": "28-calibration",
+   "type": "Second storyline",
+   "how": "Story event: fourth radio message",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-particle-transmitter",
+   "name": "Particle Transmitter",
+   "firstSeen": "28-calibration",
+   "type": "Second storyline",
+   "how": "Scan: particle transmitter",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "proto-photon-decoy",
+   "name": "Photon Decoy",
+   "firstSeen": "35-blueprint-sweep",
+   "type": "Second storyline",
+   "how": "Scan: photon decoy",
+   "when": "mod:the-prototype"
+  },
+  {
+   "id": "silence-the-silence",
+   "name": "The Silence",
+   "firstSeen": "23-void-signal",
+   "type": "Creatures",
+   "how": "Scan: the hunter near -100, 2701",
+   "when": "mod:the-silence"
+  },
+  {
+   "id": "silence-void-boomerang",
+   "name": "Void Boomerang",
+   "firstSeen": "23-void-signal",
+   "type": "Creatures",
+   "how": "Scan: Void Boomerang",
+   "when": "mod:the-silence"
+  },
+  {
+   "id": "deex-filtorb",
+   "name": "Filtorb",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Filtorb",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-floral-filtorb",
+   "name": "Floral Filtorb",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Floral Filtorb",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-axetail",
+   "name": "Axetail",
+   "firstSeen": "04-red-grass",
+   "type": "Creatures",
+   "how": "Scan: Axetail",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-jelly-spinner",
+   "name": "Jelly Spinner",
+   "firstSeen": "12-containment",
+   "type": "Creatures",
+   "how": "Scan: Jelly Spinner",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-ribbon-ray",
+   "name": "Ribbon Ray",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Creatures",
+   "how": "Scan: Ribbon Ray",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-trianglefish",
+   "name": "Trianglefish",
+   "firstSeen": "01-first-dive",
+   "type": "Creatures",
+   "how": "Scan: Trianglefish",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-amber-clown-pincher",
+   "name": "Amber Clown Pincher",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Creatures",
+   "how": "Scan: Amber Clown Pincher",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-citrine-clown-pincher",
+   "name": "Citrine Clown Pincher",
+   "firstSeen": "16-sparse-reef",
+   "type": "Creatures",
+   "how": "Scan: Citrine Clown Pincher",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-emerald-clown-pincher",
+   "name": "Emerald Clown Pincher",
+   "firstSeen": "02-kelp-forest",
+   "type": "Creatures",
+   "how": "Scan: Emerald Clown Pincher",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-ruby-clown-pincher",
+   "name": "Ruby Clown Pincher",
+   "firstSeen": "31-lava-zone",
+   "type": "Creatures",
+   "how": "Scan: Ruby Clown Pincher",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-sapphire-clown-pincher",
+   "name": "Sapphire Clown Pincher",
+   "firstSeen": "15-prawn-suit",
+   "type": "Creatures",
+   "how": "Scan: Sapphire Clown Pincher",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-grand-glider",
+   "name": "Grand Glider",
+   "firstSeen": "15-prawn-suit",
+   "type": "Creatures",
+   "how": "Scan: Grand Glider",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-stellar-thalassacean",
+   "name": "Stellar Thalassacean",
+   "firstSeen": "14-bulb-zone",
+   "type": "Creatures",
+   "how": "Scan: Stellar Thalassacean",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-jasper-thalassacean",
+   "name": "Jasper Thalassacean",
+   "firstSeen": "25-lost-river",
+   "type": "Creatures",
+   "how": "Scan: Jasper Thalassacean",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-glacial-thalassacean",
+   "name": "Glacial Thalassacean",
+   "firstSeen": "18-grand-reef",
+   "type": "Creatures",
+   "how": "Scan: Glacial Thalassacean",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-elder-twisteel",
+   "name": "Elder Twisteel",
+   "firstSeen": "12-containment",
+   "type": "Creatures",
+   "how": "Scan: Elder Twisteel",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-pyrambassis",
+   "name": "Pyrambassis",
+   "firstSeen": "12-containment",
+   "type": "Creatures",
+   "how": "Scan: Pyrambassis",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-dragonfly",
+   "name": "Dragonfly",
+   "firstSeen": "07-floating-island",
+   "type": "Creatures",
+   "how": "Scan: Dragonfly",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-gulper-leviathan",
+   "name": "Gulper Leviathan",
+   "firstSeen": "07-floating-island",
+   "type": "Creatures",
+   "how": "Scan: Gulper Leviathan",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "deex-gulper-leviathan-baby",
+   "name": "Gulper Leviathan Baby",
+   "firstSeen": "07-floating-island",
+   "type": "Creatures",
+   "how": "Scan: Gulper Leviathan Baby",
+   "when": "mod:de-extinction"
+  },
+  {
+   "id": "bloop-blaza-leviathan",
+   "name": "Blaza Leviathan",
+   "firstSeen": "17-dunes",
+   "type": "Creatures",
+   "how": "Scan: Blaza Leviathan",
+   "when": "mod:bloop-and-blaza"
+  },
+  {
+   "id": "bloop-bloop",
+   "name": "Bloop",
+   "firstSeen": "08-mushroom-forest",
+   "type": "Creatures",
+   "how": "Scan: Bloop",
+   "when": "mod:bloop-and-blaza"
+  },
+  {
+   "id": "bloop-deep-bloop",
+   "name": "Deep Bloop",
+   "firstSeen": "19-mountains-north",
+   "type": "Creatures",
+   "how": "Scan: Deep Bloop",
+   "when": "mod:bloop-and-blaza"
+  },
+  {
+   "id": "bloop-grand-bloop",
+   "name": "Grand Bloop",
+   "firstSeen": "36-new-life",
+   "type": "Creatures",
+   "how": "Scan: Grand Bloop",
+   "when": "mod:bloop-and-blaza"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "id": "valheim",
+  "title": "Valheim",
+  "series": "valheim",
+  "platform": "pc",
+  "edition": "Steam, version 1.0.32 (build 27032906)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Proton (Windows version), forced in Steam",
+    "compat": "unknown",
+    "notes": "Rated Verified by Valve and Platinum on ProtonDB. Mods installed by hand, with one Steam launch option. Not yet checked on the Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Very Hard combat",
+    "notes": "Other world modifiers stay at their defaults."
+  },
+  "theme": {
+    "family": "valheim"
+  },
+  "mods": [
+    {
+      "id": "community-patch",
+      "name": "Valheim Community Patch",
+      "aliases": [
+        "Community Patch"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/MidnightMods/ValheimCommunityPatch/",
+      "summary": "Fixes bugs in the game, including miscounted achievement statistics.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "jotunn"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "achievement-enabler",
+      "name": "Achievement Enabler",
+      "aliases": [
+        "AchievementEnabler"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/MidnightMods/AchievementEnabler/",
+      "summary": "Keeps achievements working with mods, with an option to count only original content.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "equipment-quick-slots",
+      "name": "Equipment and Quick Slots",
+      "aliases": [
+        "EquipmentAndQuickSlots",
+        "EAQS"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/RandyKnapp/EquipmentAndQuickSlots/",
+      "summary": "Adds slots for worn gear and quick items.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "jotunn"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "quick-stack",
+      "name": "Quick Stack, Store, Sort, Trash, Restock",
+      "aliases": [
+        "Quick Stack Store"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/",
+      "summary": "Stacks and restocks items with nearby chests.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "plant-easily",
+      "name": "Plant Easily",
+      "aliases": [
+        "PlantEasily"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/Advize/PlantEasily/",
+      "summary": "Plants and harvests crops in grids.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "plant-everything",
+      "name": "Plant Everything",
+      "aliases": [
+        "PlantEverything"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/Advize/PlantEverything/",
+      "summary": "Lets you grow berries, mushrooms and extra trees.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "multicraft",
+      "name": "MultiCraft",
+      "url": "https://thunderstore.io/c/valheim/p/MaxiMods/MultiCraft/",
+      "summary": "Crafts several of an item at once.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "vnei",
+      "name": "VNEI",
+      "aliases": [
+        "Valheim Not Enough Items"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/MSchmoecker/VNEI/",
+      "summary": "Shows items and recipes in the game.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "jotunn",
+        "yamldotnet"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "gizmo",
+      "name": "Gizmo",
+      "aliases": [
+        "ComfyGizmo"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/ComfyMods/Gizmo/",
+      "summary": "Rotates building pieces on any axis.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "monstrum",
+      "name": "Monstrum",
+      "url": "https://thunderstore.io/c/valheim/p/Therzie/Monstrum/",
+      "summary": "Adds creatures and mini-bosses.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "therzie-library"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "warfare",
+      "name": "Warfare",
+      "url": "https://thunderstore.io/c/valheim/p/Therzie/Warfare/",
+      "summary": "Adds 244 weapons, runes and elite enemies.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "therzie-library"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "armory",
+      "name": "Armory",
+      "url": "https://thunderstore.io/c/valheim/p/Therzie/Armory/",
+      "summary": "Adds upgraded versions of armour sets.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "therzie-library"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "wizardry",
+      "name": "Wizardry",
+      "url": "https://thunderstore.io/c/valheim/p/Therzie/Wizardry/",
+      "summary": "Adds magic from the Black Forest onwards.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "therzie-library"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "more-world-locations",
+      "name": "More World Locations",
+      "aliases": [
+        "MWL"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/warpalicious/More_World_Locations_AIO/",
+      "summary": "Adds 238 locations and 3 dungeons.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "jsondotnet",
+        "yamldotnet",
+        "jotunn"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "missing-pieces",
+      "name": "Missing Pieces",
+      "aliases": [
+        "MissingPieces"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/BentoG/MissingPieces/",
+      "summary": "Adds building pieces.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "jotunn",
+        "jsondotnet"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "epic-loot",
+      "name": "Epic Loot",
+      "aliases": [
+        "EpicLoot"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/",
+      "summary": "Adds magic loot, enchanting, bounties and treasure maps.",
+      "changes": [
+        "content"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex",
+        "jsondotnet",
+        "jotunn"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "bepinex",
+      "name": "BepInExPack Valheim",
+      "aliases": [
+        "BepInEx"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/",
+      "summary": "Loads the other mods.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "jotunn",
+      "name": "Jotunn",
+      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/",
+      "summary": "Library that other mods need.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "yamldotnet",
+      "name": "YamlDotNet",
+      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/YamlDotNet/",
+      "summary": "Library that other mods need.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "jsondotnet",
+      "name": "Json.NET",
+      "aliases": [
+        "JsonDotNET"
+      ],
+      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/JsonDotNET/",
+      "summary": "Library that other mods need.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "therzie-library",
+      "name": "TherzieLibrary",
+      "url": "https://thunderstore.io/c/valheim/p/Therzie/TherzieLibrary/",
+      "summary": "Library that other mods need.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [
+        "bepinex"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

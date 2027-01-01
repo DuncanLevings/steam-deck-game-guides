@@ -250,7 +250,7 @@ Main evidence for this section: the story goals in [P:PrototypeSubMod/Registrati
 | Left | 5 |
 | Bottom left | 6 |
 
-  This is the order of the calibration run. Sources: [P:PrototypeSubAssets/Assets/Prefabs/NonScenePrefabs/TransmissionDevice/ProtoTransmissionTab.prefab]. The values are positions in the tab's six-symbol list. That symbol 1 is the digit 1 from the number puzzle is likely but not proven.
+  This is the order of the calibration run. Sources: [P:PrototypeSubAssets/Assets/Prefabs/NonScenePrefabs/TransmissionDevice/ProtoTransmissionTab.prefab]. The values are positions in the tab's six-symbol list. That symbol 1 is the digit 1 from the number puzzle was confirmed on 2026-12-31 from `TransmissionDeviceNumber.prefab` and the symbol sheet.
 - **MR-P45, dead zone (bad) ending.** When all four upgrade sets, including the administrative one, are downloaded **and** the wyrm terminal has been used, the terminal places a final marker at 858, −800, 3116 and **saves the game by itself**. Within 1,000 m in the Prototype, saving is blocked. At 150 m the controls lock and the ending runs for about 70 s to the credits.
 - **MR-P46** Both endings run credits and then load the main menu, so neither ends the save: load the last in-game save and carry on. Save in the normal way just before deploying the device, and again just outside the 1,000 m no-save zone. Code [P:PrototypeSubMod/Credits/ProtoCreditsManager.cs]. Not tested in play.
 
@@ -430,3 +430,19 @@ Harmless. Food values are food / water.
 - **MR-A10** With the 5× radius, a Deep Bloop's 200 m sight could reach far beyond its area. This follows from the code of both mods; nobody was found reporting it.
 - **MR-A11** Night only (day off, night on) is a built-in milder mode, and the only one that uses the mod's warnings. Restart after changing settings, as the author advises.
 - **MR-A12** Not compatible with DeathRun, which isn't in the set. [1309] page.
+
+
+## Read from the mod files, 2026-12-31
+
+Read as data with `source-notes/tools/ildump`; no mod code was run. These win over the rows above.
+
+| ID | Fact | Evidence |
+|---|---|---|
+| MR-Z1 | The Silence's signal and terminal: **-50, -681, 3221**, not 800, -650, 3200. That is about 920 m from The Prototype's end point (858, -800, 3116), not 180 m, but still inside its 1,000 m no-save zone. Corrects MR-X2 and MR-S5 | `PrefabPatcher::.cctor` |
+| MR-Z2 | The leviathan spawns at -100, -658, 2701 and keeps within a 250 m leash. The signal is about 520 m north of it. Health 100,000. Confirms MR-S6 and S8 | `SilenceUtil::.cctor`, `Silence::CreateTemplate` |
+| MR-Z3 | It **kills a swimming player outright** (scene, then `Kill` after 1.2 s). A grab destroys a Seamoth or Prawn Suit. A grab does 500 damage to a Cyclops, which has 1,500 | `SilenceMeleeAttack`, `SilenceSmallVehicleGrab`, `SilenceCyclopsGrab` |
+| MR-Z4 | It hears you up to 300 m. Volume doubles in a powered vehicle or on a Seaglide; inside a Cyclops you make none yourself. A Cyclops at 30% noise or less is silent to it. Corrects MR-S7: it does attack swimmers | `PlayerNoiseEmitter`, `CyclopsSilenceNoiseEmitter` |
+| MR-Z5 | Databank texts: The Silence (scan), Void boomerang (scan), Precursor Data Terminal (use the terminal). Cooked void boomerang: 18 food, 9 water. Whether the terminal's entry really appears in the databank wasn't checked | `English.json`, `CreaturePatcher::PatchAll` |
+| MR-Z6 | The Prototype's locks use the game's own tablet lock, which **removes the tablet**. Settles MR-P48: bring one tablet per lock | `MultipurposeKeyTerminal`, the game's `PrecursorKeyTerminal` |
+| MR-Z7 | Lateral Thrusters and the deployables terminal are installed when the vessel is built; nothing to find. Fin set 1 and relay 1 unlock when it is built, and each one installed unlocks the next. Settles most of MR-P50 | `ProtoUpgrade::Start`, `PrototypeSub.prefab` (public source, 2026-07-29), `InstallNewFin`, `InstallRelay` |
+| MR-Z8 | Docking needs no unlock: it always counts as installed. Its button shows only with at least one fin set fitted and a vehicle docked. Settles the rest of MR-P50 | `DockingRadialAbility::GetIsInstalled`, `GetShouldShow` |

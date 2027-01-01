@@ -1,4 +1,443 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "dive-first",
+      "name": "Getting Your Feet Wet",
+      "steps": [
+        "01-first-dive-gather"
+      ],
+      "desc": "Dive under water for the first time"
+    },
+    {
+      "id": "build-base",
+      "name": "Settling in for the Long Haul",
+      "steps": [
+        "03-first-base-build"
+      ],
+      "desc": "Build a habitat"
+    },
+    {
+      "id": "build-seamoth",
+      "name": "Personal Propulsion",
+      "steps": [
+        "05-seamoth-build"
+      ],
+      "desc": "Build a Seamoth"
+    },
+    {
+      "id": "repair-aurora",
+      "name": "Extinction Event Avoided",
+      "steps": [
+        "06-aurora-reactor"
+      ],
+      "desc": "Repair the Aurora reactor"
+    },
+    {
+      "id": "degasi-1",
+      "name": "Seaside Living with an Ocean View",
+      "steps": [
+        "07-floating-island-base"
+      ],
+      "desc": "Find the Degasi habitat on the Floating Island"
+    },
+    {
+      "id": "degasi-2",
+      "name": "Follow the Degasi",
+      "steps": [
+        "09-jellyshroom-base"
+      ],
+      "desc": "Find the Degasi habitat in the Jellyshroom Caves"
+    },
+    {
+      "id": "precursor-gun",
+      "name": "Ancient Technologies",
+      "steps": [
+        "10-mountain-island-enter"
+      ],
+      "desc": "Find the Enforcement Platform"
+    },
+    {
+      "id": "cuddlefish",
+      "name": "Man's Best Friend",
+      "steps": [
+        "12-containment-cuddlefish"
+      ],
+      "desc": "Release a Cuddlefish"
+    },
+    {
+      "id": "build-cyclops",
+      "name": "40-foot Sub For One",
+      "steps": [
+        "13-cyclops-build"
+      ],
+      "desc": "Build a Cyclops"
+    },
+    {
+      "id": "build-prawn",
+      "name": "Ordered the Prawn",
+      "steps": [
+        "15-prawn-suit-build"
+      ],
+      "desc": "Build a Prawn Suit"
+    },
+    {
+      "id": "degasi-3",
+      "name": "Seamonsters",
+      "steps": [
+        "18-grand-reef-logs"
+      ],
+      "desc": "Find the Degasi habitat in the Deep Grand Reef"
+    },
+    {
+      "id": "lost-river-lab",
+      "name": "Follow the Lost River",
+      "steps": [
+        "26-research-facility-enter"
+      ],
+      "desc": "Find the Disease Research Facility"
+    },
+    {
+      "id": "thermal-plant",
+      "name": "Thermal Activity",
+      "steps": [
+        "31-lava-zone-castle"
+      ],
+      "desc": "Find the Thermal Plant"
+    },
+    {
+      "id": "containment",
+      "name": "Fourteen Thousand Leagues Under the Sea",
+      "steps": [
+        "32-containment-facility-moonpool"
+      ],
+      "desc": "Find the Primary Containment Facility"
+    },
+    {
+      "id": "cure",
+      "name": "Optimal Health",
+      "steps": [
+        "33-cure-heal"
+      ],
+      "desc": "Cure the infection"
+    },
+    {
+      "id": "time-capsule",
+      "name": "Leave Only Time Capsules",
+      "steps": [
+        "38-launch-capsule"
+      ],
+      "desc": "Create and deploy a Time Capsule"
+    },
+    {
+      "id": "launch",
+      "name": "Go Among the Stars",
+      "steps": [
+        "38-launch-go"
+      ],
+      "desc": "Launch the Neptune rocket"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "lifepod-4",
+      "name": "Lifepod 4",
+      "steps": [
+        "06-aurora-lifepod-4"
+      ]
+    },
+    {
+      "id": "lifepod-3",
+      "name": "Lifepod 3",
+      "steps": [
+        "02-kelp-forest-lifepod-3"
+      ]
+    },
+    {
+      "id": "lifepod-17",
+      "name": "Lifepod 17",
+      "steps": [
+        "04-red-grass-lifepod-17"
+      ]
+    },
+    {
+      "id": "lifepod-6",
+      "name": "Lifepod 6",
+      "steps": [
+        "04-red-grass-lifepod-6"
+      ]
+    },
+    {
+      "id": "lifepod-7",
+      "name": "Lifepod 7",
+      "steps": [
+        "15-prawn-suit-lifepod-7"
+      ]
+    },
+    {
+      "id": "lifepod-13",
+      "name": "Lifepod 13",
+      "steps": [
+        "08-mushroom-forest-lifepod-13"
+      ]
+    },
+    {
+      "id": "lifepod-12",
+      "name": "Lifepod 12",
+      "steps": [
+        "14-bulb-zone-lifepod-12"
+      ]
+    },
+    {
+      "id": "lifepod-19",
+      "name": "Lifepod 19",
+      "steps": [
+        "16-sparse-reef-lifepod-19"
+      ]
+    },
+    {
+      "id": "lifepod-2",
+      "name": "Lifepod 2",
+      "steps": [
+        "19-mountains-north-lifepod-2"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-16",
+      "name": "Safe Shallows wreck 16",
+      "steps": [
+        "02-kelp-forest-far-shallows"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-38",
+      "name": "Safe Shallows wreck 38",
+      "steps": [
+        "01-first-dive-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-41",
+      "name": "Safe Shallows wreck 41",
+      "steps": [
+        "01-first-dive-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-36",
+      "name": "Safe Shallows wreck 36",
+      "steps": [
+        "02-kelp-forest-far-shallows"
+      ]
+    },
+    {
+      "id": "wreck-kelp-forest-17",
+      "name": "Kelp Forest wreck 17",
+      "steps": [
+        "05-seamoth-kelp-door"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-15",
+      "name": "Safe Shallows wreck 15",
+      "steps": [
+        "02-kelp-forest-far-shallows"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-40",
+      "name": "Safe Shallows wreck 40",
+      "steps": [
+        "01-first-dive-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-37",
+      "name": "Safe Shallows wreck 37",
+      "steps": [
+        "02-kelp-forest-far-shallows"
+      ]
+    },
+    {
+      "id": "wreck-safe-shallows-39",
+      "name": "Safe Shallows wreck 39",
+      "steps": [
+        "01-first-dive-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-kelp-forest-18",
+      "name": "Kelp Forest wreck 18",
+      "steps": [
+        "02-kelp-forest-wreck-18"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-2",
+      "name": "Grassy Plateaus wreck 2",
+      "steps": [
+        "04-red-grass-west-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-32",
+      "name": "Grassy Plateaus wreck 32",
+      "steps": [
+        "05-seamoth-south-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-35",
+      "name": "Grassy Plateaus wreck 35",
+      "steps": [
+        "04-red-grass-east-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-33",
+      "name": "Grassy Plateaus wreck 33",
+      "steps": [
+        "04-red-grass-west-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-1",
+      "name": "Grassy Plateaus wreck 1",
+      "steps": [
+        "05-seamoth-north-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-14",
+      "name": "Grassy Plateaus wreck 14",
+      "steps": [
+        "05-seamoth-south-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-31",
+      "name": "Grassy Plateaus wreck 31",
+      "steps": [
+        "05-seamoth-north-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-34",
+      "name": "Grassy Plateaus wreck 34",
+      "steps": [
+        "04-red-grass-east-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-mushroom-forest-9",
+      "name": "Mushroom Forest wreck 9",
+      "steps": [
+        "08-mushroom-forest-wreck-9"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-13",
+      "name": "Grassy Plateaus wreck 13",
+      "steps": [
+        "05-seamoth-south-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-grassy-plateaus-12",
+      "name": "Grassy Plateaus wreck 12",
+      "steps": [
+        "05-seamoth-north-wrecks"
+      ]
+    },
+    {
+      "id": "wreck-sea-treader-s-path-7",
+      "name": "Sea Treader's Path wreck 7",
+      "steps": [
+        "16-sparse-reef-wreck-7"
+      ]
+    },
+    {
+      "id": "wreck-bulb-zone-3",
+      "name": "Bulb Zone wreck 3",
+      "steps": [
+        "14-bulb-zone-wreck-3"
+      ]
+    },
+    {
+      "id": "wreck-underwater-islands-4",
+      "name": "Underwater Islands wreck 4",
+      "steps": [
+        "12-containment-wreck-4"
+      ]
+    },
+    {
+      "id": "wreck-sparse-reef-20",
+      "name": "Sparse Reef wreck 20",
+      "steps": [
+        "16-sparse-reef-wreck-20"
+      ]
+    },
+    {
+      "id": "wreck-bulb-zone-1",
+      "name": "Bulb Zone wreck 1",
+      "steps": [
+        "14-bulb-zone-wreck-1"
+      ]
+    },
+    {
+      "id": "wreck-dunes-a1",
+      "name": "Dunes wreck a1",
+      "steps": [
+        "17-dunes-wreck-a1"
+      ]
+    },
+    {
+      "id": "wreck-grand-reef-10",
+      "name": "Grand Reef wreck 10",
+      "steps": [
+        "18-grand-reef-wreck-10"
+      ]
+    },
+    {
+      "id": "wreck-mountains-19",
+      "name": "Mountains wreck 19",
+      "steps": [
+        "19-mountains-north-wreck-19"
+      ]
+    },
+    {
+      "id": "wreck-dunes-6",
+      "name": "Dunes wreck 6",
+      "steps": [
+        "17-dunes-wreck-6"
+      ]
+    },
+    {
+      "id": "wreck-blood-kelp-8",
+      "name": "Blood Kelp wreck 8",
+      "steps": [
+        "16-sparse-reef-wreck-8"
+      ]
+    },
+    {
+      "id": "wreck-dunes-a2",
+      "name": "Dunes wreck a2",
+      "steps": [
+        "17-dunes-wreck-a2"
+      ]
+    },
+    {
+      "id": "wreck-mountains-5",
+      "name": "Mountains wreck 5",
+      "steps": [
+        "19-mountains-north-wreck-5"
+      ]
+    },
+    {
+      "id": "wreck-grand-reef-11",
+      "name": "Grand Reef wreck 11",
+      "steps": [
+        "18-grand-reef-wreck-11"
+      ]
+    }
+  ]
 }

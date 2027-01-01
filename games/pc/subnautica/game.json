@@ -5,23 +5,425 @@
   "series": "subnautica",
   "platform": "pc",
   "edition": "Steam, build 83031 (October 2025)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "38-launch",
   "goal": "full-100",
   "device": {
     "runsVia": "Steam (Proton)",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Deck Verified without mods. Start with Medium and a 40 fps limit. Modded performance is untested.",
     "verified": false
   },
   "difficulty": {
     "setting": "Survival",
-    "notes": ""
+    "notes": "Survival is the hardest mode with more than one life. Hardcore is not covered."
   },
-  "theme": { "family": "default" },
-  "mods": [],
-  "phases": ["00-setup"],
-  "handbook": ["01-basics"],
-  "databases": [],
-  "glossary": {}
+  "theme": {
+    "family": "subnautica"
+  },
+  "mods": [
+    {
+      "id": "the-prototype",
+      "name": "The Prototype Expansion",
+      "version": "2.1.1",
+      "url": "https://www.nexusmods.com/subnautica/mods/2461",
+      "summary": "A second alien storyline with its own submarine, sites and two endings.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "the-silence",
+      "name": "The Silence",
+      "version": "2.1.0",
+      "url": "https://www.nexusmods.com/subnautica/mods/1455",
+      "summary": "A dangerous void area with a leviathan that hunts by sound.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "de-extinction",
+      "name": "De-Extinction 2.0",
+      "version": "2.4.1",
+      "url": "https://www.nexusmods.com/subnautica/mods/640",
+      "summary": "Twenty more creatures to scan.",
+      "changes": [
+        "new-content"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "bloop-and-blaza",
+      "name": "Bloop and Blaza Leviathans",
+      "version": "1.1.3",
+      "url": "https://www.nexusmods.com/subnautica/mods/1604",
+      "summary": "Giant new leviathans at fixed places.",
+      "changes": [
+        "new-content",
+        "difficulty"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "aggressive-fauna",
+      "name": "Aggressive Fauna",
+      "version": "1.0.0",
+      "url": "https://www.nexusmods.com/subnautica/mods/1309",
+      "summary": "Creatures notice, chase and bite more.",
+      "changes": [
+        "difficulty"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "tweaks-and-fixes",
+      "name": "Tweaks and Fixes",
+      "version": "4.23.1",
+      "url": "https://www.nexusmods.com/subnautica/mods/722",
+      "summary": "Bug fixes and many small options.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "easycraft",
+      "name": "EasyCraft",
+      "version": "1.1.6",
+      "url": "https://www.nexusmods.com/subnautica/mods/24",
+      "summary": "Crafting takes materials from nearby lockers.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "autosort-lockers",
+      "name": "AutoSortLockersSN",
+      "version": "1.0.9",
+      "url": "https://www.nexusmods.com/subnautica/mods/1504",
+      "summary": "Lockers that sort items by themselves.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "resource-monitor",
+      "name": "Resource Monitor",
+      "version": "1.0.0.0c",
+      "url": "https://www.nexusmods.com/subnautica/mods/2531",
+      "summary": "A wall screen that lists everything stored in a base.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "quick-slots-plus",
+      "name": "Quick Slots Plus",
+      "version": "4.0.2",
+      "url": "https://www.nexusmods.com/subnautica/mods/984",
+      "summary": "More quick slots and an item wheel for controllers.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "pinup",
+      "name": "Pinup",
+      "version": "2.8.0",
+      "url": "https://www.nexusmods.com/subnautica/mods/2749",
+      "summary": "Pins any number of recipes with a material total.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    },
+    {
+      "id": "drillable-scan",
+      "name": "Drillable Scan",
+      "version": "3.0.0",
+      "url": "https://www.nexusmods.com/subnautica/mods/2857",
+      "summary": "The scanner room lists large ore deposits separately.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "Still unlock",
+      "defaultOn": true
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-first-dive",
+    "02-kelp-forest",
+    "03-first-base",
+    "04-red-grass",
+    "05-seamoth",
+    "06-aurora",
+    "07-floating-island",
+    "08-mushroom-forest",
+    "09-jellyshroom",
+    "10-mountain-island",
+    "11-hidden-terminal",
+    "12-containment",
+    "13-cyclops",
+    "14-bulb-zone",
+    "15-prawn-suit",
+    "16-sparse-reef",
+    "17-dunes",
+    "18-grand-reef",
+    "19-mountains-north",
+    "20-new-vessel",
+    "21-ion-reactor",
+    "22-warp-core",
+    "23-void-signal",
+    "24-defense-facility",
+    "25-lost-river",
+    "26-research-facility",
+    "27-administration",
+    "28-calibration",
+    "29-transmission",
+    "30-dead-zone",
+    "31-lava-zone",
+    "32-containment-facility",
+    "33-cure",
+    "34-life-scans",
+    "35-blueprint-sweep",
+    "36-new-life",
+    "37-rocket",
+    "38-launch"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-mod-changes",
+    "03-survival",
+    "04-oxygen-and-depth",
+    "05-scanning",
+    "06-materials",
+    "07-bases",
+    "08-power",
+    "09-tools",
+    "10-seamoth",
+    "11-cyclops",
+    "12-prawn-suit",
+    "13-dangers",
+    "14-leviathans",
+    "15-eggs",
+    "16-map",
+    "17-alien-technology",
+    "18-infection",
+    "19-alien-vessel",
+    "20-alien-symbols",
+    "21-alien-suit",
+    "22-added-creatures"
+  ],
+  "databases": [
+    {
+      "id": "databank",
+      "title": "Databank",
+      "file": "data/databank.json",
+      "checklist": true,
+      "summaryFields": [
+        "type",
+        "how"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "areas"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "how",
+          "label": "How to get it",
+          "kind": "text"
+        },
+        {
+          "key": "areas",
+          "label": "Areas",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "sites",
+      "title": "Lifepods and wrecks",
+      "file": "data/sites.json",
+      "checklist": true,
+      "summaryFields": [
+        "area",
+        "place",
+        "depth"
+      ],
+      "searchFields": [
+        "name",
+        "area",
+        "boxes"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "kind": "enum"
+        },
+        {
+          "key": "place",
+          "label": "Position (east, north)",
+          "kind": "text"
+        },
+        {
+          "key": "depth",
+          "label": "Depth",
+          "kind": "text"
+        },
+        {
+          "key": "boxes",
+          "label": "Data boxes",
+          "kind": "text"
+        },
+        {
+          "key": "doors",
+          "label": "Doors to cut open",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "recipes",
+      "title": "Recipes",
+      "file": "data/recipes.json",
+      "summaryFields": [
+        "needs"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "needs"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "needs",
+          "label": "Needs",
+          "kind": "text"
+        },
+        {
+          "key": "unlock",
+          "label": "How to unlock",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Materials",
+      "file": "data/materials.json",
+      "summaryFields": [
+        "areas"
+      ],
+      "searchFields": [
+        "name",
+        "areas"
+      ],
+      "fields": [
+        {
+          "key": "areas",
+          "label": "Areas, best first",
+          "kind": "text"
+        },
+        {
+          "key": "notes",
+          "label": "Source",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "fragments",
+      "title": "Fragments by area",
+      "file": "data/fragments.json",
+      "summaryFields": [
+        "areas"
+      ],
+      "searchFields": [
+        "name",
+        "areas"
+      ],
+      "fields": [
+        {
+          "key": "areas",
+          "label": "Areas, best first",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "cover": "media/cover.webp"
 }

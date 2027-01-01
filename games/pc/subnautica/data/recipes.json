@@ -1,0 +1,1457 @@
+{
+ "id": "recipes",
+ "entries": [
+  {
+   "id": "rec-fiber-mesh",
+   "name": "Fiber mesh",
+   "type": "Materials",
+   "needs": "2 creepvine sample",
+   "unlock": "Pick up or unlock: Creepvine sample"
+  },
+  {
+   "id": "rec-glass",
+   "name": "Glass",
+   "type": "Materials",
+   "needs": "2 quartz",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-titanium",
+   "name": "Titanium ×4",
+   "type": "Materials",
+   "needs": "1 metal salvage",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-silicone",
+   "name": "Silicone rubber ×2",
+   "type": "Materials",
+   "needs": "1 creepvine seed cluster",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-bleach",
+   "name": "Bleach",
+   "type": "Materials",
+   "needs": "1 salt deposit, 1 coral tube sample",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-titanium-ingot",
+   "name": "Titanium ingot",
+   "type": "Materials",
+   "needs": "10 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-copper-wire",
+   "name": "Copper wire",
+   "type": "Materials",
+   "needs": "2 copper ore",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-wiring-kit",
+   "name": "Wiring kit",
+   "type": "Materials",
+   "needs": "2 silver ore",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-advanced-wiring-kit",
+   "name": "Advanced wiring kit",
+   "type": "Materials",
+   "needs": "1 wiring kit, 2 gold, 1 computer chip",
+   "unlock": "Craft: Computer chip"
+  },
+  {
+   "id": "rec-plasteel-ingot",
+   "name": "Plasteel ingot",
+   "type": "Materials",
+   "needs": "1 titanium ingot, 2 lithium",
+   "unlock": "Pick up or unlock: Cyclops"
+  },
+  {
+   "id": "rec-enameled-glass",
+   "name": "Enameled glass",
+   "type": "Materials",
+   "needs": "1 stalker tooth, 1 glass",
+   "unlock": "Pick up or unlock: Stalker tooth"
+  },
+  {
+   "id": "rec-power-cell",
+   "name": "Power cell",
+   "type": "Materials",
+   "needs": "2 battery, 1 silicone rubber",
+   "unlock": "Craft: Battery"
+  },
+  {
+   "id": "rec-computer-chip",
+   "name": "Computer chip",
+   "type": "Materials",
+   "needs": "2 table coral sample, 1 gold, 1 copper wire",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-hydrochloric-acid",
+   "name": "Hydrochloric acid",
+   "type": "Materials",
+   "needs": "3 deep shroom, 1 salt deposit",
+   "unlock": "Pick up or unlock: Deep shroom"
+  },
+  {
+   "id": "rec-polyaniline",
+   "name": "Polyaniline",
+   "type": "Materials",
+   "needs": "1 gold, 1 hydrochloric acid",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-aramid-fibers",
+   "name": "Synthetic fibers",
+   "type": "Materials",
+   "needs": "1 benzene, 1 fiber mesh",
+   "unlock": "Pick up or unlock: Blood oil"
+  },
+  {
+   "id": "rec-aerogel",
+   "name": "Aerogel",
+   "type": "Materials",
+   "needs": "1 gel sack, 1 ruby",
+   "unlock": "Pick up or unlock: Gel sack"
+  },
+  {
+   "id": "rec-benzene",
+   "name": "Benzene",
+   "type": "Materials",
+   "needs": "3 blood oil",
+   "unlock": "Pick up or unlock: Blood oil"
+  },
+  {
+   "id": "rec-lubricant",
+   "name": "Lubricant",
+   "type": "Materials",
+   "needs": "1 creepvine seed cluster",
+   "unlock": "Pick up or unlock: Creepvine seed cluster"
+  },
+  {
+   "id": "rec-reactor-rod",
+   "name": "Reactor rod",
+   "type": "Materials",
+   "needs": "3 uraninite crystal, 1 lead, 1 titanium, 1 glass",
+   "unlock": "Pick up or unlock: Nuclear reactor"
+  },
+  {
+   "id": "rec-fins",
+   "name": "Fins",
+   "type": "Tools and equipment",
+   "needs": "2 silicone rubber",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-tank",
+   "name": "Standard O₂ Tank",
+   "type": "Tools and equipment",
+   "needs": "3 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-battery",
+   "name": "Battery",
+   "type": "Materials",
+   "needs": "2 acid mushroom, 1 copper ore",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-knife",
+   "name": "Survival knife",
+   "type": "Tools and equipment",
+   "needs": "1 silicone rubber, 1 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-flashlight",
+   "name": "Flashlight",
+   "type": "Base",
+   "needs": "1 battery, 1 glass",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-beacon",
+   "name": "Beacon",
+   "type": "Tools and equipment",
+   "needs": "1 copper ore, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-builder",
+   "name": "Habitat builder",
+   "type": "Tools and equipment",
+   "needs": "1 computer chip, 1 wiring kit, 1 battery",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-compass",
+   "name": "Compass",
+   "type": "Tools and equipment",
+   "needs": "1 copper wire, 1 wiring kit",
+   "unlock": "Data box"
+  },
+  {
+   "id": "rec-air-bladder",
+   "name": "Air bladder",
+   "type": "Tools and equipment",
+   "needs": "1 silicone rubber, 1 bladderfish",
+   "unlock": "Pick up or unlock: Bladderfish"
+  },
+  {
+   "id": "rec-pipe",
+   "name": "Pipe ×5",
+   "type": "Tools and equipment",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-dive-reel",
+   "name": "Pathfinder tool",
+   "type": "Tools and equipment",
+   "needs": "2 creepvine seed cluster, 1 copper wire, 1 titanium",
+   "unlock": "Pick up or unlock: Creepvine sample"
+  },
+  {
+   "id": "rec-rebreather",
+   "name": "Rebreather",
+   "type": "Tools and equipment",
+   "needs": "1 wiring kit, 1 fiber mesh",
+   "unlock": "Craft: High Capacity O₂ Tank"
+  },
+  {
+   "id": "rec-radiation-suit",
+   "name": "Radiation suit",
+   "type": "Tools and equipment",
+   "needs": "2 fiber mesh, 2 lead",
+   "unlock": "Story"
+  },
+  {
+   "id": "rec-reinforced-dive-suit",
+   "name": "Reinforced dive suit",
+   "type": "Tools and equipment",
+   "needs": "1 synthetic fibers, 2 diamond, 2 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-scanner",
+   "name": "Scanner",
+   "type": "Tools and equipment",
+   "needs": "1 battery, 1 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-fire-extinguisher",
+   "name": "Fire extinguisher",
+   "type": "Tools and equipment",
+   "needs": "3 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-map-room-hudchip",
+   "name": "Scanner room HUD chip",
+   "type": "Tools and equipment",
+   "needs": "1 computer chip, 1 magnetite",
+   "unlock": "Pick up or unlock: Scanner room"
+  },
+  {
+   "id": "rec-pipe-surface-floater",
+   "name": "Floating air pump",
+   "type": "Tools and equipment",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-cyclops-decoy",
+   "name": "Creature decoy ×3",
+   "firstSeen": "13-cyclops",
+   "type": "Tools and equipment",
+   "needs": "3 titanium, 1 wiring kit",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-double-tank",
+   "name": "High Capacity O₂ Tank",
+   "type": "Tools and equipment",
+   "needs": "1 standard O₂ tank, 2 glass, 4 titanium, 1 silver ore",
+   "unlock": "Craft: Standard O₂ Tank"
+  },
+  {
+   "id": "rec-welder",
+   "name": "Repair tool",
+   "type": "Tools and equipment",
+   "needs": "1 silicone rubber, 1 cave sulfur, 1 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-seaglide",
+   "name": "Seaglide",
+   "type": "Vehicles",
+   "needs": "1 battery, 1 lubricant, 1 copper wire, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-constructor",
+   "name": "Mobile vehicle bay",
+   "type": "Vehicles",
+   "needs": "1 titanium ingot, 1 lubricant, 1 power cell",
+   "unlock": "Scan 3 fragments"
+  },
+  {
+   "id": "rec-flare",
+   "name": "Flare ×5",
+   "type": "Tools and equipment",
+   "needs": "1 cave sulfur",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-stasis-rifle",
+   "name": "Stasis rifle",
+   "type": "Tools and equipment",
+   "needs": "1 computer chip, 1 battery, 2 magnetite, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-propulsion-cannon",
+   "name": "Propulsion cannon",
+   "type": "Tools and equipment",
+   "needs": "1 wiring kit, 1 battery, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-gravsphere",
+   "name": "Grav trap",
+   "type": "Tools and equipment",
+   "needs": "1 battery, 1 copper ore, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-small-storage",
+   "name": "Waterproof Locker",
+   "type": "Tools and equipment",
+   "needs": "4 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-laser-cutter",
+   "name": "Laser cutter",
+   "type": "Tools and equipment",
+   "needs": "2 diamond, 1 battery, 1 titanium, 1 cave sulfur",
+   "unlock": "Scan 3 fragments"
+  },
+  {
+   "id": "rec-ledlight",
+   "name": "Light stick",
+   "type": "Base",
+   "needs": "1 battery, 1 titanium, 1 glass",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-diamond-blade",
+   "name": "Hardened blade",
+   "type": "Tools and equipment",
+   "needs": "1 survival knife, 1 diamond",
+   "unlock": "Story"
+  },
+  {
+   "id": "rec-heat-blade",
+   "name": "Thermoblade",
+   "type": "Tools and equipment",
+   "needs": "1 survival knife, 1 battery",
+   "unlock": "Pick up or unlock: Modification station"
+  },
+  {
+   "id": "rec-plasteel-tank",
+   "name": "Lightweight High Capacity Tank",
+   "type": "Tools and equipment",
+   "needs": "1 high capacity O₂ tank, 1 plasteel ingot",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-high-capacity-tank",
+   "name": "Ultra High Capacity Tank",
+   "type": "Tools and equipment",
+   "needs": "1 high capacity O₂ tank, 4 lithium",
+   "unlock": "Data box"
+  },
+  {
+   "id": "rec-ultra-glide-fins",
+   "name": "Ultra glide fins",
+   "type": "Tools and equipment",
+   "needs": "1 fins, 2 silicone rubber, 1 titanium, 1 lithium",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-swim-charge-fins",
+   "name": "Swim charge fins",
+   "type": "Tools and equipment",
+   "needs": "1 fins, 1 polyaniline, 1 wiring kit",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-repulsion-cannon",
+   "name": "Repulsion cannon",
+   "type": "Tools and equipment",
+   "needs": "1 propulsion cannon, 1 computer chip, 2 magnetite",
+   "unlock": "Story"
+  },
+  {
+   "id": "rec-water-filtration-suit",
+   "name": "Water filtration suit",
+   "type": "Tools and equipment",
+   "needs": "1 synthetic fibers, 1 aerogel, 1 copper wire",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-workbench",
+   "name": "Modification station",
+   "type": "Base",
+   "needs": "1 computer chip, 1 titanium, 1 diamond, 1 lead",
+   "unlock": "Scan 3 fragments"
+  },
+  {
+   "id": "rec-fabricator",
+   "name": "Fabricator",
+   "type": "Base",
+   "needs": "1 titanium, 1 gold, 1 table coral sample",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-aquarium",
+   "name": "Aquarium",
+   "type": "Base",
+   "needs": "2 glass, 1 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-locker",
+   "name": "Locker",
+   "type": "Base",
+   "needs": "1 quartz, 2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-spotlight",
+   "name": "Spotlight",
+   "type": "Base",
+   "needs": "1 glass, 2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-power-upgrade-module",
+   "name": "Cyclops engine efficiency module",
+   "type": "Vehicles",
+   "needs": "1 computer chip, 1 benzene, 1 polyaniline",
+   "unlock": "Found in the world"
+  },
+  {
+   "id": "rec-solar-panel",
+   "name": "Solar panel",
+   "type": "Base",
+   "needs": "2 quartz, 2 titanium, 1 copper ore",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-sign",
+   "name": "Sign",
+   "type": "Base",
+   "needs": "1 copper wire",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-power-transmitter",
+   "name": "Power transmitter",
+   "type": "Base",
+   "needs": "1 gold, 1 titanium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-thermal-plant",
+   "name": "Thermal plant",
+   "type": "Base",
+   "needs": "5 titanium, 2 magnetite, 1 aerogel",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-small-locker",
+   "name": "Wall locker",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-bench",
+   "name": "Bench",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-picture-frame",
+   "name": "Picture Frame",
+   "type": "Base",
+   "needs": "1 copper wire",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-planter-pot",
+   "name": "Basic plant pot",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-planter-box",
+   "name": "Indoor growbed",
+   "type": "Base",
+   "needs": "4 titanium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-planter-shelf",
+   "name": "Plant shelf",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-farming-tray",
+   "name": "Exterior growbed",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-techlight",
+   "name": "Floodlight",
+   "type": "Base",
+   "needs": "1 glass, 1 titanium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-radio",
+   "name": "Radio",
+   "type": "Base",
+   "needs": "1 titanium, 1 copper ore",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-planter-pot2",
+   "name": "Composite plant pot",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-planter-pot3",
+   "name": "Chic plant pot",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-medical-cabinet",
+   "name": "Medical Kit Fabricator",
+   "type": "Base",
+   "needs": "1 computer chip, 1 fiber mesh, 1 silver ore, 1 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-cyclops-hull-module1",
+   "name": "Cyclops depth module MK1",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "1 plasteel ingot, 3 ruby",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-cyclops-hull-module2",
+   "name": "Cyclops depth module MK2",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "1 cyclops depth module mk1, 1 plasteel ingot, 3 nickel ore",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-single-wall-shelf",
+   "name": "Single wall shelf",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-wall-shelves",
+   "name": "Wall shelves",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-bed1",
+   "name": "Basic Double bed",
+   "type": "Base",
+   "needs": "2 titanium, 1 fiber mesh",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-bed2",
+   "name": "Quilted double bed",
+   "type": "Base",
+   "needs": "2 titanium, 1 fiber mesh",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-narrow-bed",
+   "name": "Single bed",
+   "type": "Base",
+   "needs": "1 titanium, 1 fiber mesh",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-battery-charger",
+   "name": "Battery charger",
+   "type": "Base",
+   "needs": "1 wiring kit, 1 copper wire, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-power-cell-charger",
+   "name": "Power cell charger",
+   "type": "Base",
+   "needs": "1 advanced wiring kit, 2 ruby, 2 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-hatching-enzymes",
+   "name": "Hatching enzymes",
+   "firstSeen": "33-cure",
+   "type": "Alien",
+   "needs": "1 eye stalk seed, 1 sea crown seed, 1 fungal sample, 1 ghost weed seed, 1 bulb bush sample",
+   "unlock": "Story"
+  },
+  {
+   "id": "rec-cyclops-shield-module",
+   "name": "Cyclops shield generator",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "1 advanced wiring kit, 1 polyaniline, 1 power cell",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-cyclops-sonar-module",
+   "name": "Cyclops sonar upgrade",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "1 computer chip, 3 magnetite",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-cyclops-seamoth-repair-module",
+   "name": "Cyclops docking bay repair module",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "1 repair tool, 1 copper wire",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-cyclops-decoy-module",
+   "name": "Cyclops Decoy Tube Upgrade",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "3 titanium, 2 lithium, 1 aerogel",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-cyclops-fire-suppression-module",
+   "name": "Cyclops fire suppression system",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "2 aerogel, 2 crystalline sulfur",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-cyclops-thermal-reactor-module",
+   "name": "Cyclops thermal reactor module",
+   "firstSeen": "13-cyclops",
+   "type": "Base",
+   "needs": "2 polyaniline, 4 kyanite, 1 wiring kit",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-cyclops-hull-module3",
+   "name": "Cyclops depth module MK3",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "1 cyclops depth module mk2, 1 plasteel ingot, 3 kyanite",
+   "unlock": "Needs earlier parts"
+  },
+  {
+   "id": "rec-starship-desk",
+   "name": "Desk",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-starship-chair",
+   "name": "Swivel chair",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-starship-chair2",
+   "name": "Office chair",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-starship-chair3",
+   "name": "Command chair",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-coffee-vending-machine",
+   "name": "Coffee vending machine",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-bar-table",
+   "name": "Bar table",
+   "type": "Base",
+   "needs": "1 glass, 1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-trashcans",
+   "name": "Trash can",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-lab-trashcan",
+   "name": "Nuclear waste disposal",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-vending-machine",
+   "name": "Vending machine",
+   "type": "Base",
+   "needs": "1 glass, 2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-lab-counter",
+   "name": "Counter",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-seamoth",
+   "name": "Seamoth",
+   "type": "Vehicles",
+   "needs": "1 titanium ingot, 1 power cell, 2 glass, 1 lubricant, 1 lead",
+   "unlock": "Scan 3 fragments"
+  },
+  {
+   "id": "rec-exosuit",
+   "name": "Prawn suit",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "2 plasteel ingot, 2 aerogel, 1 enameled glass, 2 diamond, 2 lead",
+   "unlock": "Scan 4 fragments"
+  },
+  {
+   "id": "rec-cyclops",
+   "name": "Cyclops",
+   "firstSeen": "13-cyclops",
+   "type": "Vehicles",
+   "needs": "3 plasteel ingot, 3 enameled glass, 1 lubricant, 1 advanced wiring kit, 3 lead",
+   "unlock": "Needs earlier parts"
+  },
+  {
+   "id": "rec-vehicle-power-upgrade-module",
+   "name": "Engine efficiency module",
+   "type": "Vehicles",
+   "needs": "1 computer chip, 1 polyaniline",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-seamoth-solar-charge",
+   "name": "Seamoth solar charger",
+   "type": "Base",
+   "needs": "1 advanced wiring kit, 1 enameled glass",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-vehicle-storage-module",
+   "name": "Storage module",
+   "type": "Vehicles",
+   "needs": "3 titanium, 1 lithium",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-seamoth-electrical-defense",
+   "name": "Seamoth perimeter defense system",
+   "type": "Tools and equipment",
+   "needs": "1 polyaniline, 1 wiring kit",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-vehicle-armor-plating",
+   "name": "Hull reinforcement",
+   "type": "Vehicles",
+   "needs": "3 titanium, 1 lithium, 4 diamond",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-seamoth-torpedo-module",
+   "name": "Seamoth torpedo system",
+   "type": "Vehicles",
+   "needs": "3 titanium, 1 lithium, 1 aerogel",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-seamoth-sonar-module",
+   "name": "Seamoth sonar",
+   "type": "Vehicles",
+   "needs": "1 copper wire, 2 magnetite",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-whirlpool-torpedo",
+   "name": "Vortex torpedo ×2",
+   "type": "Vehicles",
+   "needs": "1 titanium, 1 magnetite",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-vehicle-hull-module1",
+   "name": "Seamoth depth module MK1",
+   "type": "Vehicles",
+   "needs": "1 titanium ingot, 2 glass",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-vehicle-hull-module2",
+   "name": "Seamoth depth module MK2",
+   "type": "Vehicles",
+   "needs": "1 seamoth depth module mk1, 1 plasteel ingot, 2 magnetite, 1 enameled glass",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-vehicle-hull-module3",
+   "name": "Seamoth depth module MK3",
+   "type": "Vehicles",
+   "needs": "1 seamoth depth module mk2, 1 plasteel ingot, 3 ruby",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-exosuit-jet-upgrade-module",
+   "name": "Prawn suit jump jet upgrade",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "2 nickel ore, 3 crystalline sulfur, 5 titanium, 1 lithium",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-exosuit-drill-arm-module",
+   "name": "Prawn suit drill arm",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "5 titanium, 1 lithium, 4 diamond",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-exosuit-thermal-reactor-module",
+   "name": "Prawn suit thermal reactor",
+   "firstSeen": "15-prawn-suit",
+   "type": "Base",
+   "needs": "2 polyaniline, 2 kyanite, 1 wiring kit",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-gas-torpedo",
+   "name": "Gas torpedo ×2",
+   "type": "Vehicles",
+   "needs": "1 titanium, 1 gas pod",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-exosuit-propulsion-arm-module",
+   "name": "Prawn suit propulsion cannon",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "1 computer chip, 5 titanium, 2 magnetite, 1 lithium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-exosuit-grappling-arm-module",
+   "name": "Prawn suit grappling arm",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "1 advanced wiring kit, 1 benzene, 5 titanium, 1 lithium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-exosuit-torpedo-arm-module",
+   "name": "Prawn suit torpedo arm",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "5 titanium, 1 lithium, 1 aerogel",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-exo-hull-module1",
+   "name": "Prawn suit depth module MK1",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "1 plasteel ingot, 3 nickel ore, 2 ruby",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-exo-hull-module2",
+   "name": "Prawn suit depth module MK2",
+   "firstSeen": "15-prawn-suit",
+   "type": "Vehicles",
+   "needs": "1 prawn suit depth module mk1, 5 titanium, 2 lithium, 3 kyanite",
+   "unlock": "Pick up or unlock: Vehicle upgrade console"
+  },
+  {
+   "id": "rec-map-room-upgrade-scan-range",
+   "name": "Scanner room range upgrade",
+   "type": "Tools and equipment",
+   "needs": "1 copper ore, 1 magnetite",
+   "unlock": "Pick up or unlock: Scanner room"
+  },
+  {
+   "id": "rec-map-room-upgrade-scan-speed",
+   "name": "Scanner room speed upgrade",
+   "type": "Tools and equipment",
+   "needs": "1 silver ore, 1 gold",
+   "unlock": "Pick up or unlock: Scanner room"
+  },
+  {
+   "id": "rec-precursor-key-blue",
+   "name": "Blue tablet",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien",
+   "needs": "1 ion cube, 2 kyanite",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-precursor-key-orange",
+   "name": "Orange tablet",
+   "firstSeen": "18-grand-reef",
+   "type": "Alien",
+   "needs": "1 ion cube, 2 nickel ore",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-precursor-key-purple",
+   "name": "Purple tablet",
+   "firstSeen": "10-mountain-island",
+   "type": "Alien",
+   "needs": "1 ion cube, 2 diamond",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-precursor-ion-power-cell",
+   "name": "Ion power cell",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien",
+   "needs": "2 ion battery, 1 silicone rubber",
+   "unlock": "Alien terminal"
+  },
+  {
+   "id": "rec-precursor-ion-battery",
+   "name": "Ion battery",
+   "firstSeen": "31-lava-zone",
+   "type": "Alien",
+   "needs": "1 ion cube, 1 gold, 1 silver ore",
+   "unlock": "Alien terminal"
+  },
+  {
+   "id": "rec-filtered-water",
+   "name": "Filtered water",
+   "type": "Food and medicine",
+   "needs": "1 bladderfish",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-disinfected-water",
+   "name": "Disinfected water ×2",
+   "type": "Food and medicine",
+   "needs": "1 bleach",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-cooked-peeper",
+   "name": "Cooked peeper",
+   "type": "Food and medicine",
+   "needs": "1 peeper",
+   "unlock": "Pick up or unlock: Peeper"
+  },
+  {
+   "id": "rec-cooked-hole-fish",
+   "name": "Cooked holefish",
+   "type": "Food and medicine",
+   "needs": "1 holefish",
+   "unlock": "Pick up or unlock: Holefish"
+  },
+  {
+   "id": "rec-cooked-garry-fish",
+   "name": "Cooked garryfish",
+   "type": "Food and medicine",
+   "needs": "1 garryfish",
+   "unlock": "Pick up or unlock: Garryfish"
+  },
+  {
+   "id": "rec-cooked-reginald",
+   "name": "Cooked reginald",
+   "type": "Food and medicine",
+   "needs": "1 reginald",
+   "unlock": "Pick up or unlock: Reginald"
+  },
+  {
+   "id": "rec-cooked-bladderfish",
+   "name": "Cooked bladderfish",
+   "type": "Food and medicine",
+   "needs": "1 bladderfish",
+   "unlock": "Pick up or unlock: Bladderfish"
+  },
+  {
+   "id": "rec-cooked-hoverfish",
+   "name": "Cooked hoverfish",
+   "type": "Food and medicine",
+   "needs": "1 hoverfish",
+   "unlock": "Pick up or unlock: Hoverfish"
+  },
+  {
+   "id": "rec-cooked-spadefish",
+   "name": "Cooked spadefish",
+   "type": "Food and medicine",
+   "needs": "1 spadefish",
+   "unlock": "Pick up or unlock: Spadefish"
+  },
+  {
+   "id": "rec-cooked-boomerang",
+   "name": "Cooked boomerang",
+   "type": "Food and medicine",
+   "needs": "1 boomerang",
+   "unlock": "Pick up or unlock: Boomerang"
+  },
+  {
+   "id": "rec-cooked-eyeye",
+   "name": "Cooked eyeye",
+   "type": "Food and medicine",
+   "needs": "1 eyeye",
+   "unlock": "Pick up or unlock: Eyeye"
+  },
+  {
+   "id": "rec-cooked-oculus",
+   "name": "Cooked oculus",
+   "type": "Food and medicine",
+   "needs": "1 oculus",
+   "unlock": "Pick up or unlock: Oculus"
+  },
+  {
+   "id": "rec-cooked-hoopfish",
+   "name": "Cooked hoopfish",
+   "type": "Food and medicine",
+   "needs": "1 hoopfish",
+   "unlock": "Pick up or unlock: Hoopfish"
+  },
+  {
+   "id": "rec-first-aid-kit",
+   "name": "First aid kit",
+   "type": "Food and medicine",
+   "needs": "1 fiber mesh",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-cooked-spinefish",
+   "name": "Cooked spinefish",
+   "type": "Food and medicine",
+   "needs": "1 spinefish",
+   "unlock": "Pick up or unlock: Spinefish"
+  },
+  {
+   "id": "rec-cooked-lava-eyeye",
+   "name": "Cooked Red eyeye",
+   "type": "Food and medicine",
+   "needs": "1 red eyeye",
+   "unlock": "Pick up or unlock: Red eyeye"
+  },
+  {
+   "id": "rec-cooked-lava-boomerang",
+   "name": "Cooked magmarang",
+   "type": "Food and medicine",
+   "needs": "1 magmarang",
+   "unlock": "Pick up or unlock: Magmarang"
+  },
+  {
+   "id": "rec-cured-peeper",
+   "name": "Cured peeper",
+   "type": "Food and medicine",
+   "needs": "1 peeper, 1 salt deposit",
+   "unlock": "Pick up or unlock: Peeper"
+  },
+  {
+   "id": "rec-cured-hole-fish",
+   "name": "Cured holefish",
+   "type": "Food and medicine",
+   "needs": "1 holefish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Holefish"
+  },
+  {
+   "id": "rec-cured-garry-fish",
+   "name": "Cured garryfish",
+   "type": "Food and medicine",
+   "needs": "1 garryfish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Garryfish"
+  },
+  {
+   "id": "rec-cured-reginald",
+   "name": "Cured reginald",
+   "type": "Food and medicine",
+   "needs": "1 reginald, 1 salt deposit",
+   "unlock": "Pick up or unlock: Reginald"
+  },
+  {
+   "id": "rec-cured-bladderfish",
+   "name": "Cured bladderfish",
+   "type": "Food and medicine",
+   "needs": "1 bladderfish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Bladderfish"
+  },
+  {
+   "id": "rec-cured-hoverfish",
+   "name": "Cured hoverfish",
+   "type": "Food and medicine",
+   "needs": "1 hoverfish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Hoverfish"
+  },
+  {
+   "id": "rec-cured-spadefish",
+   "name": "Cured spadefish",
+   "type": "Food and medicine",
+   "needs": "1 spadefish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Spadefish"
+  },
+  {
+   "id": "rec-cured-boomerang",
+   "name": "Cured boomerang",
+   "type": "Food and medicine",
+   "needs": "1 boomerang, 1 salt deposit",
+   "unlock": "Pick up or unlock: Boomerang"
+  },
+  {
+   "id": "rec-cured-eyeye",
+   "name": "Cured eyeye",
+   "type": "Food and medicine",
+   "needs": "1 eyeye, 1 salt deposit",
+   "unlock": "Pick up or unlock: Eyeye"
+  },
+  {
+   "id": "rec-cured-oculus",
+   "name": "Cured oculus",
+   "type": "Food and medicine",
+   "needs": "1 oculus, 1 salt deposit",
+   "unlock": "Pick up or unlock: Oculus"
+  },
+  {
+   "id": "rec-cured-hoopfish",
+   "name": "Cured hoopfish",
+   "type": "Food and medicine",
+   "needs": "1 hoopfish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Hoopfish"
+  },
+  {
+   "id": "rec-cured-spinefish",
+   "name": "Cured spinefish",
+   "type": "Food and medicine",
+   "needs": "1 spinefish, 1 salt deposit",
+   "unlock": "Pick up or unlock: Spinefish"
+  },
+  {
+   "id": "rec-cured-lava-eyeye",
+   "name": "Cured red eyeye",
+   "type": "Food and medicine",
+   "needs": "1 red eyeye, 1 salt deposit",
+   "unlock": "Pick up or unlock: Red eyeye"
+  },
+  {
+   "id": "rec-cured-lava-boomerang",
+   "name": "Cured magmarang",
+   "type": "Food and medicine",
+   "needs": "1 magmarang, 1 salt deposit",
+   "unlock": "Pick up or unlock: Magmarang"
+  },
+  {
+   "id": "rec-base-room",
+   "name": "Multipurpose room",
+   "type": "Base",
+   "needs": "6 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-hatch",
+   "name": "Hatch",
+   "type": "Base",
+   "needs": "1 quartz, 2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-ladder",
+   "name": "Ladder",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-window",
+   "name": "Window",
+   "type": "Base",
+   "needs": "1 glass",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-foundation",
+   "name": "Foundation",
+   "type": "Base",
+   "needs": "2 titanium, 2 lead",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-corridor-i",
+   "name": "I compartment",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-corridor-l",
+   "name": "L compartment",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-corridor-t",
+   "name": "T compartment",
+   "type": "Base",
+   "needs": "3 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-corridor-x",
+   "name": "X compartment",
+   "type": "Base",
+   "needs": "3 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-reinforcement",
+   "name": "Reinforcement",
+   "type": "Base",
+   "needs": "1 lithium, 3 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-bulkhead",
+   "name": "Bulkhead",
+   "type": "Base",
+   "needs": "3 titanium, 1 silicone rubber",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-corridor-glass-i",
+   "name": "I Glass compartment",
+   "type": "Base",
+   "needs": "2 glass",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-corridor-glass-l",
+   "name": "L Glass compartment",
+   "type": "Base",
+   "needs": "2 glass",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-observatory",
+   "name": "Observatory",
+   "type": "Base",
+   "needs": "2 enameled glass, 1 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-connector",
+   "name": "Vertical connector",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-moonpool",
+   "name": "Moonpool",
+   "type": "Base",
+   "needs": "2 titanium ingot, 1 lubricant, 2 lead",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-upgrade-console",
+   "name": "Vehicle upgrade console",
+   "type": "Base",
+   "needs": "3 titanium, 1 computer chip, 1 copper wire",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-planter",
+   "name": "Wall planter",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-base-filtration-machine",
+   "name": "Water filtration machine",
+   "type": "Base",
+   "needs": "3 titanium, 1 copper wire, 1 aerogel",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-water-park",
+   "name": "Alien containment",
+   "type": "Base",
+   "needs": "5 glass, 2 titanium",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-map-room",
+   "name": "Scanner room",
+   "type": "Base",
+   "needs": "5 titanium, 2 copper ore, 1 gold, 1 table coral sample",
+   "unlock": "Scan 3 fragments"
+  },
+  {
+   "id": "rec-map-room-camera",
+   "name": "Camera drone",
+   "type": "Vehicles",
+   "needs": "1 computer chip, 1 battery, 1 glass, 1 titanium",
+   "unlock": "Pick up or unlock: Scanner room"
+  },
+  {
+   "id": "rec-base-bio-reactor",
+   "name": "Bioreactor",
+   "type": "Base",
+   "needs": "3 titanium, 1 wiring kit, 1 lubricant",
+   "unlock": "Scan 2 fragments"
+  },
+  {
+   "id": "rec-base-nuclear-reactor",
+   "name": "Nuclear reactor",
+   "type": "Base",
+   "needs": "1 plasteel ingot, 1 advanced wiring kit, 3 lead",
+   "unlock": "Scan 3 fragments"
+  },
+  {
+   "id": "rec-base-pipe-connector",
+   "name": "Base-attached air pump",
+   "type": "Base",
+   "needs": "2 titanium",
+   "unlock": "Known from the start"
+  },
+  {
+   "id": "rec-base-large-room",
+   "name": "Large room",
+   "type": "Base",
+   "needs": "2 plasteel ingot",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-base-partition-door",
+   "name": "Large room partition door",
+   "type": "Base",
+   "needs": "1 titanium, 1 quartz",
+   "unlock": "Pick up or unlock: Large room"
+  },
+  {
+   "id": "rec-base-glass-dome",
+   "name": "Multipurpose room glass dome",
+   "type": "Base",
+   "needs": "2 enameled glass, 2 titanium, 1 lithium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-base-partition",
+   "name": "Large room partition",
+   "type": "Base",
+   "needs": "1 titanium",
+   "unlock": "Pick up or unlock: Large room"
+  },
+  {
+   "id": "rec-base-large-glass-dome",
+   "name": "Large room glass dome",
+   "type": "Base",
+   "needs": "4 enameled glass, 4 titanium, 2 lithium",
+   "unlock": "Scan 1 fragment"
+  },
+  {
+   "id": "rec-rocket-base",
+   "name": "Neptune Launch Platform",
+   "firstSeen": "06-aurora",
+   "type": "Vehicles",
+   "needs": "2 titanium ingot, 1 computer chip, 4 lead",
+   "unlock": "Scan one you find"
+  },
+  {
+   "id": "rec-rocket-base-ladder",
+   "name": "Neptune Gantry",
+   "firstSeen": "37-rocket",
+   "type": "Vehicles",
+   "needs": "1 plasteel ingot, 1 copper wire, 1 lubricant",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-rocket-stage1",
+   "name": "Neptune Boosters",
+   "firstSeen": "37-rocket",
+   "type": "Vehicles",
+   "needs": "1 plasteel ingot, 3 nickel ore, 2 aerogel, 1 wiring kit",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-rocket-stage2",
+   "name": "Neptune Fuel Reserve",
+   "firstSeen": "37-rocket",
+   "type": "Vehicles",
+   "needs": "1 plasteel ingot, 4 crystalline sulfur, 4 kyanite, 2 ion power cell",
+   "unlock": "Data box or story"
+  },
+  {
+   "id": "rec-rocket-stage3",
+   "name": "Neptune Cockpit",
+   "firstSeen": "37-rocket",
+   "type": "Vehicles",
+   "needs": "1 cyclops shield generator, 1 plasteel ingot, 1 enameled glass, 1 computer chip",
+   "unlock": "Data box or story"
+  }
+ ]
+}

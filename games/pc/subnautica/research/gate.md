@@ -1,6 +1,6 @@
 # Research gate — Subnautica
 
-Prepared 2026-12-31. **Waiting for the owner's approval.**
+Prepared 2026-12-31. **Approved by the owner 2026-12-31**, with all three recommendations below: Cyclops Docking out, Aggressive Fauna toned down as proposed, Drillable Scan in with a test.
 
 - [x] Core sources in the manifest with status and gaps (`source-manifest.md`, `walkthrough-manifest.md`)
 - [x] Game data read from the owner's build and checked (`data.md`)
@@ -18,7 +18,7 @@ Prepared 2026-12-31. **Waiting for the owner's approval.**
 - [x] No relay requests needed
 - [x] Source registry updated
 
-## Decisions for the owner
+## Decisions (approved)
 
 1. **Cyclops Docking Mod:** recommended out. Open reports say the hatch, the docked state or the routes break after a reload, and it only adds convenience (MR-C4).
 2. **Aggressive Fauna:** recommended night only, with milder values. This is the project's own advice; no source gives values (MR-A3).
@@ -40,13 +40,13 @@ Prepared 2026-12-31. **Waiting for the owner's approval.**
 
 3. **Drillable Scan:** recommended in, with a quick test. One player on this build says it does nothing, a later one says it works. Removing it should be harmless (MR-V2, V4).
 
-## Open gaps to accept
+## Open gaps, accepted
 
 - G-01: nothing has been run in the game, with or without mods. No report names this full mod set, and most mods have none naming build 83031.
-- G-02: The Silence has no public source. Its databank entries and the leviathan's damage are unknown.
-- G-03: The Prototype: the unlock spots for two upgrades and the later fins and relays, and whether tablets are used up, weren't traced (MR-P48, P50). An open report says an ending scene didn't play in 2.1.0 (MR-P15).
+- G-02: **settled 2026-12-31** from the mod files (MR-Z1 to Z5): three databank texts, and one bite kills.
+- G-03: **mostly settled 2026-12-31** (MR-Z6 to Z8). Tablets are used up; thrusters come with the vessel; fins and relays unlock one after another. Still open: the report of an ending scene not playing in 2.1.0 (MR-P15).
 - G-04: whether the Sea Emperor, her eggs and infected creatures can be scanned after the hatching and cure. The route scans them first.
 - G-05: whether this build still offers the creator hull plates.
-- G-06: EasyCraft's default settings are published nowhere; read them on first launch.
+- G-06: **settled 2026-12-31**: Auto Craft on, lockers within 100 m, surplus to inventory (MR-G16, G17).
 
 Most of G-03, G-05 and G-06 can be settled from the mod files once the owner has downloaded them into `mods/`.

@@ -67,7 +67,7 @@ No approved mod names another approved mod as incompatible. Mods outside the set
 |---|---|---|
 | MR-E1 | 1.1.6, 2025-08-15, built for the 2025 game. Needs only the BepInEx pack. Closed source | [24] files |
 | MR-E2 | Pulls ingredients from storage when crafting: fabricators, Modification Station, scanner room fabricator, Mobile Vehicle Bay, Habitat Builder | [24] page |
-| MR-E3 | Settings, visible only inside a loaded game: storage mode (Inside = the same base or Cyclops; InRange = 100 m), AutoCraft (makes missing parts too), and where surplus goes. **Defaults weren't stated anywhere** | [24] page, posts |
+| MR-E3 | Settings, visible only inside a loaded game: storage mode (Inside = the same base or Cyclops; InRange = 100 m), AutoCraft (makes missing parts too), and where surplus goes. Defaults read from the 1.1.6 code on 2026-12-31: see MR-G16 to G17b | [24] page, posts |
 | MR-E4 | A small locker whose label ends in `*` is ignored. `easycraft.json` can block recipes from AutoCraft | [24] page |
 | MR-E5 | Open on 1.1.6: breaks the Habitat Builder (2026-06-25); AutoCraft not working (2026-06-19); crafted gear equips itself and jams the fabricator (2026-05-24); some settings unreachable (2026-05-10); chained crafts losing materials; one "bricked my save" post without detail (2026-05-20) | [24] bugs, posts |
 | MR-E6 | "Not enough power" can show in bases using unusual power sources | [24] page |
@@ -139,7 +139,7 @@ No approved mod names another approved mod as incompatible. Mods outside the set
 
 ---
 
-## Cyclops Docking Mod, Continued (2799)
+## Cyclops Docking Mod, Continued (2799) — dropped by the owner, 2026-12-31
 
 | ID | Fact | Evidence |
 |---|---|---|
@@ -184,15 +184,16 @@ No approved mod names another approved mod as incompatible. Mods outside the set
 | MR-G6 | Bloop and Blaza | Blaza spawns | On | On |
 | MR-G7 | Bloop and Blaza | Shallow, early-game bloops | Off | Off |
 | MR-G8 | Bloop and Blaza | Deep bloops | On | On |
-| MR-G9 | Aggressive Fauna | 21 settings | See `mods-story.md`, MR-A2 | Owner's choice: no source supports values, and the shipped ones are extreme |
+| MR-G9 | Aggressive Fauna | 21 settings | See `mods-story.md`, MR-A2 | Approved values in `gate.md` (owner, 2026-12-31) |
 | MR-G10 | Tweaks and Fixes | All menu sliders | Vanilla | Leave |
 | MR-G11 | Tweaks and Fixes | Tutorial messages | Off | On for a first playthrough |
 | MR-G12 | Tweaks and Fixes | Fix collision inside Cyclops | Off | Off (reported clipping) |
 | MR-G13 | Tweaks and Fixes | Simplify carry-all UI | Off | Off (reported bugs) |
 | MR-G14 | Tweaks and Fixes | Disable gravity for Prawn Suit | Off | On only if the Prawn falls through the ground |
 | MR-G15 | Tweaks and Fixes | Press Shift to open console | On | On: it guards against using the console, which blocks achievements |
-| MR-G16 | EasyCraft | Storage mode | Not stated | Inside |
-| MR-G17 | EasyCraft | AutoCraft | Not stated | Off, because of the lost-material reports |
+| MR-G16 | EasyCraft | Use Lockers At Distance | **Range100** (100 m) | Inside |
+| MR-G17 | EasyCraft | Auto Craft | **On** | Off, because of the lost-material reports |
+| MR-G17b | EasyCraft | Return Surplus To | Inventory | Keep |
 | MR-G18 | AutoSortLockers | Easy Build | Off (older code) | Off |
 | MR-G19 | AutoSortLockers | Unlocked at start | Off (older code) | Off |
 | MR-G20 | Resource Monitor | Idle screen; take items from screen | On; on | Keep |

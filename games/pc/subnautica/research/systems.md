@@ -34,7 +34,7 @@ SYS-28, depth with one module fitted. Modules don't stack: only the best one cou
 
 [`SeaMoth::OnUpgradeModuleChange`, `Exosuit::.cctor`, `SubRoot::.cctor`, `CrushDamage` prefabs]
 
-SYS-29: Cyclops speeds are 4.68, 6.27 and 7.3, noise 55, 70 and 100, power use 0.075, 0.165 and 0.33 for the three engine settings. Silent running lasts 90 s. [`CyclopsMotorMode`, `CyclopsNoiseManager` in the Cyclops scene]
+SYS-29: Cyclops speeds are 4.68, 6.27 and 7.3, noise 55, 70 and 100, power use 0.075, 0.165 and 0.33 for the three engine settings. Silent running has no timer: it charges power every 5 s until switched off (corrected 2026-12-31, `CyclopsSilentRunningAbilityButton`). [`CyclopsMotorMode`, `CyclopsNoiseManager` in the Cyclops scene]
 
 ## Creatures
 
@@ -72,3 +72,20 @@ Health, basic bite and special damage from each prefab.
 | SYS-25 | 1.5 game days (30 min) | Ampeel, Boneshark, Crabsnake, Crabsquid, Gasopod, Jellyray, Lava Lizard, Sand Shark, Stalker | same |
 
 SYS-26: those 14 match the written list (`stages.md` STG-186), which gave 1 to 3 days. Reefback eggs take 3 days in the data, but the written source says they can't be taken.
+
+## Radiation and the explosion (decoded 2026-12-31)
+
+| Fact | Value | Source |
+|---|---|---|
+| Centre of the zone | 774, -31, -85 | `LeakingRadiation` in `aurora.unity` |
+| Radius | starts 675, grows 0.1 m/s to 950, fades 0.25 m/s once sealed | same object |
+| Damage | 4 every 3 s | `DamagePlayerInRadius` on it |
+| Cap from the distance tracker | 1000, so none | `PlayerDistanceTracker` on it |
+| Exempt | only the Prawn Suit, or all three suit pieces | `DamageSystem.CalculateDamage`, `RadiatePlayerInRange.Radiate` |
+| Explosion | 2,000 damage falling to 0 at 500 m from 764, -70, -139 | `CrashedShipExploder.Update` |
+
+Read from the files, not tested in play.
+
+## Hull strength (decoded 2026-12-31)
+
+Base starts at 10 (`BaseHullStrength.OnPostRebuildGeometry`). Values in handbook 07 come from `Base.CellHullStrength` and `Base.FaceHullStrength`. `Base.ApplyDepthScaling` multiplies negative values only, by 1 + (depth - 100) / 1000. Scanner room range 300 m, up to 500 m with upgrades (`MapRoomFunctionality.UpdateScanRangeAndInterval`).

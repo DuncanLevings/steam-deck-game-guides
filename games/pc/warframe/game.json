@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "warframe",
+  "title": "Warframe",
+  "series": "warframe",
+  "platform": "pc",
+  "edition": "Steam, Update 45: Tau (December 2026)",
+  "status": "in-progress",
+  "writtenThrough": "03-venus",
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "great",
+    "notes": "Rated Verified by Valve. Freezing the game while the guide is open, and frame rates in the Tau areas, still need a test on this Deck. Details in the Setup phase.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Steel Path and the hardest weekly missions",
+    "notes": "Warframe has no overall difficulty setting. The normal star chart comes first because Steel Path requires it."
+  },
+  "theme": {
+    "family": "warframe"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-awakening",
+    "02-teacher",
+    "03-venus",
+    "71-market",
+    "72-clan-items",
+    "73-quest-items",
+    "74-boss-items",
+    "75-mission-items",
+    "76-vendor-items",
+    "77-modular",
+    "78-pets",
+    "79-primes-now",
+    "80-primes-vaulted",
+    "81-adversary",
+    "82-limited",
+    "83-tribute"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [
+    {
+      "id": "items",
+      "title": "Items to master",
+      "file": "data/items.json",
+      "checklist": true,
+      "summaryFields": [
+        "type",
+        "source"
+      ],
+      "searchFields": [
+        "name",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "mr",
+          "label": "Mastery Rank needed",
+          "kind": "number"
+        },
+        {
+          "key": "source",
+          "label": "Where",
+          "kind": "text"
+        },
+        {
+          "key": "build",
+          "label": "To build",
+          "kind": "text"
+        },
+        {
+          "key": "keep",
+          "label": "Keep it",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {}
+}

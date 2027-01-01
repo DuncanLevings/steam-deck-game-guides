@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "dark-souls-iii-the-convergence",
+  "title": "Dark Souls III: The Convergence",
+  "series": "dark-souls",
+  "platform": "pc",
+  "edition": "The Convergence 2.2.1 on Dark Souls III (Steam), both DLCs required",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam, Proton",
+    "compat": "unknown",
+    "notes": "Not yet checked on this Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "As shipped (no difficulty menu)",
+    "notes": "As many New Game Plus cycles as 100% needs."
+  },
+  "theme": {
+    "family": "dark-souls"
+  },
+  "cover": "media/cover.jpg",
+  "variant": {
+    "of": "dark-souls-iii",
+    "ofTitle": "Dark Souls III",
+    "label": "The Convergence",
+    "summary": "A large overhaul: reworked areas and bosses, over 200 new spells, and covenants that shape your build.",
+    "order": 1
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

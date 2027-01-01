@@ -207,10 +207,10 @@ Each base has an achievement tied to one log. Collect every log and the question
 |---|---|---|
 | STG-150 | Two ways down to the Lava Lakes: about -300, -1270, -150 and 90, -1240, 360. WS07 gives -288, -1290, -96 for the first | WS06, WS07, WS09 |
 | STG-151 | Main door 219, -1453, -272 takes a **blue tablet**. The moonpool door, 276, -1438, -367, takes a **second**. Make it from 2 kyanite and 1 ion cube after scanning the first | DATA; WS01, WS09 |
-| STG-152 | Inside: an ion cube deposit that grows back about 2 minutes after it is emptied, 11 relics to scan, Egg Lab, Pipe Room, Dissection Lab, and terminals at 166, -1442, -386; 246, -1431, -311; 349, -1443, -292 | WS09, DATA |
+| STG-152 | Inside: an ion cube deposit that grows back about 2 minutes after it is emptied, 10 relics to scan, Egg Lab, Pipe Room, Dissection Lab, and terminals at 166, -1442, -386; 246, -1431, -311; 349, -1443, -292 | WS09, DATA |
 | STG-153 | Four arches, one ion cube each, lead to the Bulb Zone, Crag Field, Lost River Ghost Forest and Mushroom Forest: the hatching plants | WS01, WS09 |
 | STG-154 | The achievement fires on entering the Aquarium through the moonpool | DATA `Prison_Aquarium`; WS01 |
-| STG-155 | Put an ion cube in the terminal beside the incubator. The Hatching Enzymes recipe follows about 25 s later | DATA `UnlockHatchingEnzymes`; WS01, WS09 |
+| STG-155 | Put an ion cube in the terminal beside the incubator. Then a second in the arch terminal at 243, -1590, -307: that one starts the 25 s wait for the recipe (corrected 2026-12-31, tables.txt) | DATA `UnlockHatchingEnzymes`; WS01, WS09 |
 | STG-156 | Recipe: Ghost Weed seed, Eye Stalk seed, Bulb Bush sample, Fungal Sample, Sea Crown seed, one each. **Sea Crown grows only in the Aquarium** | DATA, WS01, WS09 |
 | STG-157 | Make it at a Fabricator, insert it, follow the young out through the arch, then touch the enzyme orb and **let the animation finish**. That is the cure and its achievement | WS01, WS09 |
 | STG-158 | After the cure, Warpers no longer attack | WS01, WS09 Warper |

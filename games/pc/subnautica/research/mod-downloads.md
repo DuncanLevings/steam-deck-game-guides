@@ -1,6 +1,6 @@
 # Mod download list
 
-Checked 2026-12-31 on each file page. The owner downloads these; nothing was downloaded or opened during research. Nexus needs a free account to download. Versions move quickly here: several files are from the last two days, so take the newest main file, but never one marked legacy, 2023 or pre-2025.
+Checked 2026-12-31 on each file page. All 19 zips are in `mods/`: nine from the authors' GitHub releases, ten added from Nexus by the owner. Nexus needs a free account to download. Versions move quickly here: several files are from the last two days, so take the newest main file, but never one marked legacy, 2023 or pre-2025.
 
 - `Game` is the folder with `Subnautica.exe`. All mods end up under `Game/BepInEx/plugins`.
 - Nexus link: https://www.nexusmods.com/subnautica/mods/<id>?tab=files
@@ -29,7 +29,6 @@ Checked 2026-12-31 on each file page. The owner downloads these; nothing was dow
 | MR-W18 | 17 | AutoSortLockersSN | 1504 | AutosortLockers(2025), **not** 2023 | 1.0.9, 2026-11-01 | 2.3 MB | 1, 2 | Extract into `plugins` |
 | MR-W19 | 18 | Resource Monitor | 2531 | Resource Monitor(2025 Build), **not** the 2023 file, although that one has a later date | 1.0.0.0c, 2025-09-03 | 369 KB | 1, 2 | Extract into `plugins` |
 | MR-W20 | 19 | Drillable Scan | 2857 | Drillable Scan | 3.0.0, 2025-12-11 | 3 KB | 1, 2 (page; the code uses only 1) | Folder `DrillableScan` |
-| MR-W21 | 20 | Cyclops Docking Mod (Continued) | 2799 | Cyclops Docking Mod with Assets, **not** the 58 KB file | 1.0.1, 2025-11-22 | 4.4 MB | 1, 2 | Folder* |
 
 **MR-W22** No further libraries: the chain ends at the BepInEx pack and Nautilus. Optional extras mentioned by mod pages and left out: Vortex or Mod Manager, BepInEx Tweaks (Pinup), Visible Locker Interior (AutoSortLockers).
 
@@ -44,3 +43,27 @@ Checked 2026-12-31 on each file page. The owner downloads these; nothing was dow
 **If loading never finishes:** update the BepInEx pack, Nautilus and Terrain Patcher first ([2461] sticky, [1455] sticky). The log is `Game/BepInEx/LogOutput.log`.
 
 Evidence: the Files and Description tab of each Nexus page above, GitHub release pages for 2, 3 and 6, and each mod's plugin declaration where source is public.
+
+## Saved in the pack (`mods/`, git-ignored)
+
+| ID | Folder | From |
+|---|---|---|
+| MR-W2 | `1-loader` | GitHub toebeann/BepInEx.Subnautica |
+| MR-W3 | `2-libraries` | GitHub SubnauticaModding/Nautilus |
+| MR-W4 | `2-libraries` | GitHub Esper89 |
+| MR-W5 | `2-libraries` | GitHub LeeTwentyThree/ECCLibrary |
+| MR-W7 | `2-libraries` | GitHub Indigocoder1/SubLibrary |
+| MR-W8 | `2-libraries` | GitHub Indigocoder1/Indigocoder_SubnauticaMods |
+| MR-W9 | `3-story-and-creatures` | GitHub Indigocoder1/PrototypeSub |
+| MR-W13 | `3-story-and-creatures` | GitHub 32Kallies/SubnauticaMods |
+| MR-W15 | `4-convenience` | GitHub celvro/QuickSlotsPlus. This zip holds `BepInEx/plugins`: extract it into `Game` |
+
+The other ten (MR-W6, W10, W11, W12, W14, W16 to W20) came from Nexus and are in the same folders. All ten pass a zip test.
+
+## Real zip layouts (read from the zips, 2026-12-31; they win over the Install column)
+
+| First folder | Extract into | Zips |
+|---|---|---|
+| `BepInEx` | Game folder | BepInEx pack, Quick Slots Plus, Tweaks and Fixes |
+| `plugins` | `BepInEx` | Nautilus, ECC Library, Epic Structure Loader, Bloop and Blaza, De-Extinction, Aggressive Fauna, Pinup |
+| Own folder | `BepInEx/plugins` | Terrain Patcher, Sub Library, Suit Library, The Prototype, The Silence, AutoSortLockers, Drillable Scan, EasyCraft, Resource Monitor |
