@@ -29,7 +29,7 @@ These additions are **separate recruits**. Their names do not mean that your exi
 
 ## Other imported recruits
 
-- **Majin:** a sustained attacker that maintains Revenge Mode but cannot use an Overload. Useful for regular fighting; do not build an Overload strategy around it.
+- **Majin:** a sustained attacker that maintains Revenge Mode but cannot use an Overload. Useful for regular fighting; do not build an Overload strategy around it. Full Evility set: [Majin's build step](step:056-support-build-majin).
 - **Android:** an attacker with switchable unique Evilities. Its **One-Woman Army** is a solo option, so do not evaluate that setup as though the full support team can stay deployed beside it.
 - **Battle Suit:** an imported combat unit with added Specials. Its special animations are skipped. Its bill opens when **Dark Knight rank 1 is unlocked**, by completing **Black Knight**; it has no fixed episode-clear gate. Check its available attacks and equipment when recruited before assigning it a slot.
 - **Stella:** has a **−25% aura that also affects allies**. Positioning matters: keep friendly units outside it when using her to weaken enemies.

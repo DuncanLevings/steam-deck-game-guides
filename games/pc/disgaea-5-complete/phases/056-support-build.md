@@ -3,36 +3,118 @@ id: 056-support-build
 title: "Support and attacker builds"
 spoilerTitle: "Support and attacker builds"
 summary: "Equip attacker loadouts, support passives and role skills for the later Carnage fights."
-est: 95m
+est: 2h15m
 ---
 
-Keep your five attackers and five trained supports. Mastering a class unlocks learning options; it does not equip a passive or turn every unit into a Maid. Work in saved sessions if bill Mana, boss finishers or Chara World offerings take longer than the 75m allocation.
+Keep your five attackers and five trained supports. Mastering a class unlocks learning options; it does not equip a passive or turn every unit into a Maid. Work in saved sessions if Mana, boss finishers or Chara World offers take a while.
 
 ::area[At the base]{ends="you start the test battle"}
 
-:::step{#056-support-build-slots at="First, with Overture repeats as needed" kind=unlock priority=required est=20m learn="hb:12-dark-assembly,hb:07-evilities#slots-and-how-to-get-more"}
+:::step{#056-support-build-slots at="First, with Overture repeats as needed" kind=unlock priority=required est=45m learn="hb:12-dark-assembly,hb:07-evilities#slots-and-how-to-get-more"}
 ### Open the team's acquired Unique Evility slots
 1. At the **Strategy Assembly**, select each of the **five attackers** and pass **Equip Unique Evility** for **10,000 Mana** if not already passed on that unit. Repeat for supports needing acquired Unique passives. Record each unit separately; the bill is not a party-wide unlock.
-2. For a support whose active setup needs **Angel Song and Evil Eye as acquired Unique Evilities** besides its native one, also earn its direct killing-blow slot from [Overture of Downfall](step:045-carnage-dimension-overture). Repeat the map with your trained damage carry, weaken the Prinny Overlord, then have the intended support land the final blow. Keep it healed and finish normally; never use an explosion shortcut for this reward.
-3. Do not repeat the kill for a unit already credited; that boss gives each character only one slot. Count a native Angel Song/Evil Eye already active rather than buying a duplicate.
-4. Heal and save between finishers. If a support cannot finish the boss safely, train/improve its gear using the existing loop before returning; do not claim a slot from another unit's kill.
-5. The last Unique slot comes later, from [the final Carnage quest](step:063-evil-god-void-dark). For more **Common** slots, pick **Evility Slot +1** in each unit's own Chara World bonus room, up to five times. [Miss Evil](step:064-aptitude-1-miss-evil) adds up to three more.
+2. For a **second** added slot, give each attacker, then each support, its own killing blow in [Overture of Downfall](step:045-carnage-dimension-overture). Repeat the map with your trained damage carry, weaken the Prinny Overlord, then have the intended unit land the final blow. Start with the **Sage**, who needs Twin Heads and Bullying together. Keep it healed and finish normally; never use an explosion shortcut for this reward.
+3. Do not repeat the kill for a unit already credited; that boss gives each character only one slot.
+4. Heal and save between finishers. If a unit cannot finish the boss safely, improve its gear first; do not claim a slot from another unit's kill.
+5. The last Unique slot comes later, from the killing blow in [the final Carnage quest](step:063-evil-god-void-dark). Replay it with a different finisher for each unit. For more **Common** slots, pick **Evility Slot +1** in each unit's own Chara World bonus room, up to five times. [Miss Evil](step:064-aptitude-1-miss-evil) adds up to three more.
 
-Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
+Done when: all five attackers and five supports have the Assembly and Overture slots. Record which Overture finishers are complete.
 :::
 
-::::step{#056-support-build-attackers at="After opening the Unique slots" kind=prep priority=required est=15m learn="hb:24-endgame-builds#damage-builds,hb:07-evilities#learning-and-converting"}
+::::step{#056-support-build-attackers at="After opening the Unique slots" kind=prep priority=required est=30m learn="hb:24-endgame-builds#damage-builds,hb:07-evilities#learning-and-converting" verify="Sources disagree on whether Killia and Usalia, who have two built-in Uniques, reach five Unique slots or four. The picks are in priority order, so drop the last one if you only have four. To be confirmed while playing"}
 ### Equip your attackers for their roles
-1. Open **Skill Shop → Learn Evility** on each attacker. Use their subclass mastery to buy the picks below, then equip them in the **Evility** menu. Start with one acquired Unique per attacker. Add the second pick if the unit has another slot.
+Each set below fills **every Unique slot** and **17 Common slots**: 12 at Lv 9999 plus five from Chara World. Commons go in two rows, **10 on top and 7 below**, and the number after each name is its slot cost.
+
+1. Buy the picks at **Skill Shop → Learn Evility** on each attacker, then equip them in the **Evility** menu.
+2. Equip added Uniques **in the order written**. The bill opens the first, Overture the second and the last Carnage quest the third.
+3. Short on Common slots or still missing a Chara World pick? Use the stand-ins under the sets.
+4. Store each one with **Save Evility Settings** before putting training or Item World passives back on.
+
+**Crits:** every set uses **Purgatory**, so [cook a curry](hb:15-curry#homemade-curry) with **100 Thimbles** for a 100% crit rate.
 
 :::variant{when="!mod:classic-enhanced"}
-2. Start with **[Heavy Stance](db:evilities/evility-1224)** (4 Common slots, +30% stats) and **[Purgatory](db:evilities/evility-1222)** (4 slots, +50% critical damage) on each attacker except the map-clearing Sage, whose setup is below. Leave Heavy Stance off anyone you need to lift. Use Purgatory when crits are reliable. For repeat clears or a hard fight, [cook a curry](hb:15-curry#homemade-curry) with **100 Thimbles** as other ingredients for 100% crit rate.
-3. Pick the **Unique** loadout for the attacks you actually use. Each of the listed class Uniques costs **10,000 Mana** once the subclass is fully mastered.
-   - **Sage, stationary map clear:** keep native **Mass Blaster**. Add **[Twin Heads](db:evilities/evility-2200)** (Twin Dragon), then **[Bullying](db:evilities/evility-2020)** (Imp), then **[Magic Bundle](db:evilities/evility-1030)** (Magician) if there is a fourth slot and enough SP. For crowded maps such as Double Fake, use the [Sage's Common setup from the Asagi farm](step:050-extracts-10m-setup): **[Shaking Excitement](db:evilities/evility-1014)**, **Purgatory** and **[Desperation](db:evilities/evility-2123)** first, then **[Mana Scarcity](db:evilities/evility-4052)** and **[Unstable Power](db:evilities/evility-4080)**. On maps with about 10 enemies or fewer, Heavy Stance matches or beats Shaking Excitement. Keep **Megaphone** in the secondary slot for the Asagi farm.
-   - **Killia, mobile melee:** add **[Assault Attack](db:evilities/evility-1020)** (Valkyrie) and move before attacking. Use **[Bushido](db:evilities/evility-1140)** (Lady Samurai) as the second pick for single-target fights, or first when the map gives you little room to move.
-   - **Usalia, group damage:** keep **[Precious People](db:evilities/evility-71)** active once learned and position allies next to her. Add **[Mass Blaster](db:evilities/evility-1210)** (Sage) for attacks that catch several enemies. For a single target, swap that slot to **Bushido**.
-   - **Metallia or Pram, spell damage:** add **Magic Bundle**, then **Mass Blaster** for groups or **Bushido** for one target. Bring **Magic Boost** support. Keep Metallia available for capture when she is in Revenge Mode.
-4. Use remaining Common slots for **Softening Aura** if the attacker stands inside allied attacks or **Explorer** for Item World trips. For a damage-only preset, add **[Magical Boost](db:evilities/evility-4054)** from *Demon Lord Chara World* on casters, or **[Desperation](db:evilities/evility-2123)** (Felynn, 4 slots) on a unit that can finish safely before taking hits. Once other bonuses already put your attack stat at its cap, swap out Heavy Stance for damage or utility.
+**Unique Evilities**
+
+- **Sage** (map clear, don't move her): built-in **Mass Blaster**, then **[Twin Heads](db:evilities/evility-2200)**, **[Bullying](db:evilities/evility-2020)**, **[Magic Bundle](db:evilities/evility-1030)**. Magic Bundle raises SP costs by 50%; leave it out if she runs dry.
+- **Killia** (melee, move before you hit): both built-ins, then **[Assault Attack](db:evilities/evility-1020)**, **[Bushido](db:evilities/evility-1140)**, **Bullying**. Against groups, use **Mass Blaster** instead of Bushido.
+- **Usalia** (Murmur of Rage, allies next to her): built-in **Anti-Bully Aura** and **[Precious People](db:evilities/evility-71)**, then **Assault Attack**, **Bullying**, **Magic Bundle**. For one target with normal skills, use **Bushido** instead of Magic Bundle.
+- **Metallia** and **Pram** (spells from as far away as possible): the built-in one, then **[Elemental Force](db:evilities/evility-1160)**, **[Acceleration Shot](db:evilities/evility-1200)**, and last **[Mass Blaster](db:evilities/evility-1210)** for groups or **Bushido** for one target. Elemental Force adds the caster's own resistance to attack power: Metallia has **75%** in every element. Pram has **99%** in ice, so cast ice with her.
+:::
+
+:::variant{when="vanilla"}
+**Common Evilities, 17 slots**
+
+- **Sage**
+  - Top: **Purgatory** 4, **Mana Scarcity** 4, **Ambush** 2
+  - Bottom: **Desperation** 4, **Unstable Power** 1, **Convert Force** 1, **Bounty Hunter** 1
+- **Killia**
+  - Top: **To the Death** 5, **Purgatory** 4, **Unstable Power** 1
+  - Bottom: **Head-to-Head** 4, **Ambush** 2, **Convert Force** 1
+  - Bosses: swap Head-to-Head for **King's Dignity** 4
+- **Usalia**
+  - Top: **To the Death** 5, **Purgatory** 4, **Unstable Power** 1
+  - Bottom: **Heavy Stance** 4, **Ambush** 2, **Convert Force** 1
+- **Metallia and Pram, groups**
+  - Top: **Purgatory** 4, **Heavy Stance** 4, **Unstable Power** 1, the **Blessing** of the element you cast 1
+  - Bottom: **Mana Scarcity** 4, **Magical Boost** 3
+- **Metallia and Pram, one target**
+  - Top: **Concentration** 6, **Purgatory** 4
+  - Bottom: **Mana Scarcity** 4, **Ambush** 2, **Unstable Power** 1
+
+**Final 20 slots.** [Miss Evil](step:064-aptitude-1-miss-evil) adds the last three, all in the bottom row:
+
+- **Sage:** replace Bounty Hunter with **Boar Charge** 4. It lowers HIT, so keep Christo next to her
+- **Killia:** add **Physical Boost** 3
+- **Usalia:** add **Physical Boost** 3, or **Magical Boost** 3 if you attack with magic skills
+- **Metallia and Pram, groups:** add **Ambush** 2 and **Bounty Hunter** 1
+- **Metallia and Pram, one target:** add **Magical Boost** 3
+:::
+
+:::variant{when="mod:overlord-v3"}
+Using Majin or Android in place of Metallia or Pram? Skip that caster's set: [Majin](step:056-support-build-majin) and [Android](step:056-support-build-android) have their own.
+
+**Common Evilities, 17 slots**
+
+- **Sage**
+  - Top: **Purgatory** 4, **Mana Scarcity** 4, **Ambush** 1, **Convert Force** 1
+  - Bottom: **Desperation** 4, **Unstable Power** 1, **Taste of Victory** 1, **Bounty Hunter** 1
+- **Killia**
+  - Top: **To the Death** 5, **Purgatory** 4, **Unstable Power** 1
+  - Bottom: **King's Dignity** 4, **Head-to-Head** 2, **Convert Force** 1
+  - No boss on the map: swap King's Dignity for **Heavy Stance** 4
+- **Usalia**
+  - Top: **To the Death** 5, **Purgatory** 4, **Unstable Power** 1
+  - Bottom: **Heavy Stance** 4, **Ambush** 1, **Convert Force** 1, **Taste of Victory** 1
+- **Metallia and Pram, groups**
+  - Top: **Purgatory** 4, **Heavy Stance** 4, **Unstable Power** 1, the **Blessing** of the element you cast 1
+  - Bottom: **Mana Scarcity** 4, **Magical Boost** 2, **Ambush** 1
+- **Metallia and Pram, one target**
+  - Top: **Concentration** 6, **Purgatory** 4
+  - Bottom: **Mana Scarcity** 4, **Magical Boost** 2, **Unstable Power** 1
+
+**Final 20 slots.** [Miss Evil](step:064-aptitude-1-miss-evil) adds the last three, all in the bottom row:
+
+- **Sage:** replace Bounty Hunter with **Boar Charge** 4. It lowers HIT, so keep Christo next to her
+- **Killia:** add **Physical Boost** 2 and **Ambush** 1
+- **Usalia:** add **Bounty Hunter** 1, plus **Physical Boost** 2, or **Magical Boost** 2 if you attack with magic skills
+- **Metallia and Pram, groups:** add **Taste of Victory** 1 and the stronger **Blessing** 2 of your element, such as **[Snow Blessing](db:evilities/evility-4022)** or **[Meteor Blessing](db:evilities/evility-4030)** (Demon Lord Chara World or harder)
+- **Metallia and Pram, one target:** add **Ambush** 1 and the same **Blessing** 2
+
+**Head-to-Head** gives **+50%** here for only 2 slots, so attack from the front with Killia.
+:::
+
+:::variant{when="!mod:classic-enhanced"}
+**Swaps and stand-ins**
+
+- **Not starting in Revenge Mode?** To the Death does nothing outside it. Swap it for **Mana Scarcity** 4 on Killia and Usalia.
+- **Dying to counters?** Desperation and To the Death cut DEF. Swap Desperation for **Heavy Stance** 4, and To the Death for **Mana Scarcity** 4.
+- **No Mana Scarcity yet:** **Heavy Stance** 4 on the Sage, **Desperation** 4 on the others.
+- **Missing a 1- or 2-slot pick:** leave the space empty until it's offered.
+- **Only 12 to 14 slots:** fill the top row, then the first pick of the bottom row that fits.
+- **Long fights:** Unstable Power fades each turn and Ambush lasts one turn. Use **Heavy Stance** 4 in their place if it fits.
+- **Lifting:** nobody can lift a unit with Heavy Stance, so take it off for towers and throws.
+- **Casters skip Convert Force:** its −50% resistance weakens Elemental Force.
+- **Double Fake farm:** keep **Megaphone** in the Sage's secondary slot. [The Asagi setup](step:050-extracts-10m-setup) has her sets for other slot counts.
 
 **Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest. [Finding one in a long list](hb:07-evilities#finding-one-in-a-long-list) gives the menu order.
 
@@ -43,79 +125,147 @@ Done when: all five attackers have the Assembly slot, and each intended support 
   - **Mass Blaster**: Sage (Genius → Fortuna)
   - **Assault Attack**: Valkyrie (Lady Fighter → Iron Maiden)
   - **Bushido**: Lady Samurai (Exorcist → Blade Master)
+  - **Elemental Force**: Magic Knight (Magic Knight → Space Knight)
+  - **Acceleration Shot**: Pirate (Pirate → Jolly Roger)
 - **Common, Skill Shop → Learn Evility:**
-  - **Shaking Excitement**: Warrior (Fighter → Battle Master) rank 5, **2,500 Mana**, 4 slots
-  - **Heavy Stance**: Dark Knight (Devil Fencer → Dark Paladin) rank 5, **2,500 Mana**, 4 slots
-  - **Purgatory**: Dark Knight (Devil Fencer → Dark Paladin) rank 3, **250 Mana**, 4 slots
-  - **Desperation**: Felynn (Nekomata → Bastet) rank 4, **1,000 Mana**, 4 slots
-- **Common, Chara World bonus room → Learn Evility.** The room offers **five random Commons** per run, so take these if they appear and don't hold up a preset for them:
-  - **Mana Scarcity**: Overlord or harder, 4 slots. [16-3](step:027-final-episode-map-16-3) also gives one scroll
-  - **Unstable Power**: Demon Lord or harder, 1 slot
-  - **Magical Boost**: Demon Lord or harder
+  - **[Purgatory](db:evilities/evility-1222)**: Dark Knight (Devil Fencer → Dark Paladin) rank 3, **250 Mana**
+  - **[Heavy Stance](db:evilities/evility-1224)**: Dark Knight rank 5, **2,500 Mana**
+  - **[Desperation](db:evilities/evility-2123)**: Felynn (Nekomata → Bastet) rank 4, **1,000 Mana**
+  - **[Head-to-Head](db:evilities/evility-1142)**: Lady Samurai rank 3, **250 Mana**
+  - **[To the Death](db:evilities/evility-1145)**: Lady Samurai rank 6, **5,000 Mana**
+  - **[King's Dignity](db:evilities/evility-2204)**: Twin Dragon rank 5, **2,500 Mana**
+  - **[Concentration](db:evilities/evility-1215)**: Sage rank 6, **5,000 Mana**
+  - **[Boar Charge](db:evilities/evility-2035)**: Orc (Petite Orc → Shadow Orc) rank 6, **5,000 Mana**
+  - **Fire**, **[Cold](db:evilities/evility-4021)** and **Wind Blessing**: anyone, **1,000 Mana** each. **[Star Blessing](db:evilities/evility-4029)**: anyone, **2,000 Mana**
+- **Common, Chara World bonus room → Learn Evility.** The room offers **five random Commons** per run, so take these as they appear while you run for slots:
+  - **[Ambush](db:evilities/evility-4055)**, **[Bounty Hunter](db:evilities/evility-4305)** and **[Taste of Victory](db:evilities/evility-4090)**: Demon or harder
+  - **[Unstable Power](db:evilities/evility-4080)**, **[Convert Force](db:evilities/evility-4081)**, **[Physical Boost](db:evilities/evility-4053)** and **[Magical Boost](db:evilities/evility-4054)**: Demon Lord or harder
+  - **[Mana Scarcity](db:evilities/evility-4052)**: Overlord or harder. [16-3](step:027-final-episode-map-16-3) also gives one scroll
 :::
 
 :::variant{when="mod:classic-enhanced"}
-2. Start with the unit's native Unique Evility. Use the Sage's **Wormhole** for groups, **Killia** for melee and your **INT casters** for spell damage. Use extra Unique slots for compatible damage picks the Skill Shop actually offers on that unit.
-3. At **Overlord Chara World**, look for **[Heavy Stance](db:evilities/evility-1224)** (2 slots, +10% stats) and **[Purgatory](db:evilities/evility-1222)** (2 slots, +40% critical damage). Use Purgatory on attackers who crit often. For casters, **[Magical Boost](db:evilities/evility-4054)** (2 slots) comes from **Demon Lord Chara World**. Save a preset with your current Evilities and slot in those rewards as you get them.
+**Unique Evilities:** start with the unit's native one. Use the Sage's **Wormhole** for groups, **Killia** for melee and your **INT casters** for spell damage. Fill the extra slots with the damage picks the Skill Shop actually offers on that unit.
+
+**Common Evilities, 17 slots**
+
+- **Killia and Usalia**
+  - Top: **[Purgatory](db:evilities/evility-1222)** 2, **[Mana Scarcity](db:evilities/evility-4052)** 2, **[Heavy Stance](db:evilities/evility-1224)** 2, **[Physical Boost](db:evilities/evility-4053)** 2, **[Boar Charge](db:evilities/evility-2035)** 2
+  - Bottom: **[King's Dignity](db:evilities/evility-2204)** 3, **[Desperation](db:evilities/evility-2123)** 1, **[To the Death](db:evilities/evility-1145)** 1, **[Ambush](db:evilities/evility-4055)** 1, **[Dark Song](db:evilities/evility-1242)** 1
+- **Sage, Metallia and Pram**
+  - Top: **Purgatory** 2, **Mana Scarcity** 2, **Heavy Stance** 2, **[Magical Boost](db:evilities/evility-4054)** 2, **Boar Charge** 2
+  - Bottom for one target: **[Overflowing Magic](db:evilities/evility-1045)** 3, **[Concentration](db:evilities/evility-1215)** 2, **Desperation** 1, **Ambush** 1
+  - Bottom for groups: swap Concentration for **To the Death** 1 and **Dark Song** 1
+
+**Final 20 slots:** [Miss Evil](step:064-aptitude-1-miss-evil) adds the last three. Put **[Shaking Excitement](db:evilities/evility-1014)** 3 in the bottom row on everyone.
+
+All of these are random **Learn Evility** offers in the Chara World bonus room. Equip each as you get it:
+
+- **Demon Lord or harder:** Physical Boost, Magical Boost, Boar Charge, Ambush, Dark Song, Overflowing Magic, Shaking Excitement
+- **Overlord or harder:** Purgatory, Mana Scarcity, Heavy Stance, King's Dignity, Desperation, To the Death, Concentration
 :::
 
-:::variant{when="vanilla"}
-**Magical Boost** takes **3 slots**.
-:::
-
-:::variant{when="mod:overlord-v3"}
-**Magical Boost** takes **2 slots**.
-:::
-
-Use **Save Evility Settings** to store each combat preset before putting training or Item World passives back on.
-
-Done when: each attacker has a saved preset with its role's damage picks and a combat-appropriate Common setup that fits its current slots.
+Done when: each attacker has a saved preset that fills its open Unique and Common slots from its set, with stand-ins for anything still missing.
 ::::
 
 :::step{#056-support-build-android at="With the attacker presets" kind=prep priority=recommended est=5m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits,hb:06-stats#the-stats"}
 ### Set up Android as a gun attacker
 1. Keep the gun equipped. In **Skill Shop → Learn Evility**, buy **[Firepower Mode](db:evilities/evility-20012)** for **10,000 Mana** and equip it in the extra Unique slot from **[Modular Body](db:evilities/evility-20010)**. It gives **+50% attack power** at **−2 Move**. Prioritize **HIT and SPD** for gun attacks and use her already learned skills.
-2. With another acquired Unique slot, add **[Acceleration Shot](db:evilities/evility-1200)** (Pirate, **10,000 Mana**) and shoot from farther away when the attack's range allows it. Add **Bushido** if another slot is open and you mostly shoot one target at a time.
-3. Start with **Heavy Stance + Purgatory** (8 Common slots total) when crits are reliable. If you regularly use normal shots, add **[Sniping](db:evilities/evility-1122)** (Gunner rank 3, 3 slots) for **+2 normal gun range**. For skill damage on safe clears, add **Desperation** instead if you can take the defensive penalty. This preset uses no Magichange or Gun Mastery 100 unlock.
+2. Fill her other Unique slots in this order: **[Acceleration Shot](db:evilities/evility-1200)** (Pirate) and shoot from as far away as you can, **[Bushido](db:evilities/evility-1140)** (Lady Samurai) for single targets, then **[Bullying](db:evilities/evility-2020)** (Imp). Each costs **10,000 Mana**.
+3. Fill **17 Common slots**. The pick locations are in [the attackers' step](step:056-support-build-attackers):
+   - Top: **Purgatory** 4, **Desperation** 4, **Ambush** 1, **Unstable Power** 1
+   - Bottom: **Mana Scarcity** 4, **Head-to-Head** 2, **Convert Force** 1
+   - At 20 slots: add **[Sniping](db:evilities/evility-1122)** 3 to the bottom row
+   - Mostly normal shots: swap Head-to-Head and Convert Force for **[Sniping](db:evilities/evility-1122)** 3 (Gunner rank 3), for **+2 normal gun range**
+   - Taking hits: swap Desperation for **Heavy Stance** 4
 4. Save it as her team preset. Swap Firepower Mode for **[Nanite Shell](db:evilities/evility-20013)** if she needs to survive incoming hits, or **[One-Woman Army](db:evilities/evility-20011)** for a separate solo preset where she's the only ally on the field. Test the team preset with the same gun attack on an easy map and check both damage and reach.
 
 Done when: if Android is on your team, her saved gun preset has Firepower Mode, and you have confirmed she can reach and damage her intended targets.
+:::
+
+:::step{#056-support-build-majin at="With the attacker presets" kind=prep priority=recommended est=5m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits,hb:04-revenge-overloads"}
+### Set up Majin as a melee attacker
+Use this set if Majin has Metallia's or Pram's place. His built-in **[Divine General](db:evilities/evility-20500)** keeps him in Revenge Mode all the time, so Evilities that need Revenge Mode always work. He can't use Overloads.
+
+1. Give him his strongest physical weapon. He's equally good with every type except staves, where he's slightly weaker.
+2. At **Skill Shop → Learn Evility**, buy his three own Commons for **1,000 Mana** each. All three work only in Revenge Mode, which for him is always:
+   - **God-Smashing Blow**, 2 slots: +50% attack power
+   - **Crowned with Fury**, 2 slots: +30% stats
+   - **Scar-Writ Saga**, 1 slot: −25% damage taken
+3. Fill his Unique slots in this order: built-in **Divine General**, **[Assault Attack](db:evilities/evility-1020)**, **[Bushido](db:evilities/evility-1140)**, **[Bullying](db:evilities/evility-2020)**. Move before you hit. Against groups, use **[Mass Blaster](db:evilities/evility-1210)** instead of Bushido.
+4. Fill **17 Common slots**. The pick locations are in [the attackers' step](step:056-support-build-attackers):
+   - Top: **Purgatory** 4, **King's Dignity** 4, **God-Smashing Blow** 2
+   - Bottom: **Crowned with Fury** 2, **Head-to-Head** 2, **Scar-Writ Saga** 1, **Unstable Power** 1, **Convert Force** 1
+   - No boss on the map: swap King's Dignity for **Mana Scarcity** 4
+   - Final 20 slots: add **Physical Boost** 2 and **Ambush** 1 to the bottom row
+5. Attack from the **front** for Head-to-Head's +50%, with **Angel Song** supports next to him.
+6. Any class he hasn't mastered yet needs [the mastery method](step:051-class-master-1-master) before its picks show up. Save the set as his team preset.
+
+Done when: if Majin is on your team, his saved preset has his three own Commons and fills every slot he has open.
 :::
 
 ::::step{#056-support-build-passives at="Then" kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Learn and equip the support passives
 
 :::variant{when="!mod:classic-enhanced"}
-1. For each support with the [role mastery](step:054-class-master-2-supports), open **Skill Shop → Learn Evility** and purchase the unlocked **Angel Song** (Celestial Host) and **Evil Eye** (Chimera) where not already native. Pay the displayed Mana cost, then equip them in the actual available Unique slots.
-2. Learn/equip **Softening Aura** from Slumber Cat on supports exposed to allied area attacks. It prevents allied damage. For Item World loadouts, also learn/equip **Explorer** from Pirate (**1,000 Mana**, **2 common slots**). Save the role loadout so temporary training passives do not replace it unnoticed.
-3. Keep the **Professor** available for **Magic Boost/Braveheart**. At **Strengthen Skill**, raise the useful buff while checking its displayed SP cost remains affordable. The Professor's native **Medical Insertion** strengthens support magic.
-4. For the **Sage's two-support farm**, give both the **Professor** and the **Maid** acquired **Angel Song**, **Softening Aura** and **[Relaxation](db:evilities/evility-2113)** (Flora Beast rank 4). Train Flora Beast with [the mastery method](step:051-class-master-1-master) if needed. Next to the Sage, the pair gives **+50% attack** and cuts Land Decimator's SP cost to a **quarter**. **Magic Boost +4** is enough: Medical Insertion doubles it to the **100%** cap. Save this as a separate preset on both.
-5. Keep a **Maid Lv30+** with **Afternoon Tea** for another ally action. This is an active class skill, not a Common Evility automatically learned through mastery on every support. Keep **Christo** for adjacency support and healing; his accuracy effect helps ordinary attacks.
-6. If a trained second **Sage Lv50+** already owns **Multi Attack**, it can add another attack to farming rotations. It is an optional role swap, not a prerequisite that forces another class change here.
+1. Equip the sets below in order; a support with fewer slots fills the top row first. Each support needs its [role mastery](step:054-class-master-2-supports). Sorcerer, Sea Angel, Flora Beast and the other extra classes use [the same mastery method](step:051-class-master-1-master), and can be added later.
+2. **Unique Evilities:**
+   - **Professor:** built-in **Medical Insertion**, then **[Angel Song](db:evilities/evility-1170)**, **[Evil Eye](db:evilities/evility-2150)**, **[Cursed Dance](db:evilities/evility-6090)**
+   - **Maid:** built-in **Efficient Work**, then **Angel Song**, **Evil Eye**, **Cursed Dance**
+   - **Christo:** built-in **Tactician** and **Superlative Ally**, then **Angel Song**, **Evil Eye**, **Cursed Dance**
+   - **Celestial Host:** built-in **Angel Song**, then **Evil Eye**, **Cursed Dance**, **[Lovely Song](db:evilities/evility-2130)**
+   - **Chimera:** built-in **Evil Eye**, then **Angel Song**, **Cursed Dance**, **Lovely Song**
+3. At **Strengthen Skill**, raise the Professor's **Magic Boost** and **Braveheart** to **+4**. Medical Insertion doubles that to the **100%** cap. Check that the SP cost stays affordable.
+4. For the **Sage's two-support farm**, bring the **Professor** and the **Maid**. Next to her, the pair gives **+50% attack** and cuts Land Decimator's SP cost to a **quarter**.
+5. Keep a **Maid Lv30+** with **Afternoon Tea** for another ally action. It's an active class skill, so mastery doesn't teach it to other supports.
+6. If a trained second **Sage Lv50+** already owns **Multi Attack**, it can add another attack to farming rotations. That's an optional role swap.
+:::
 
+:::variant{when="vanilla"}
+**Common Evilities, 17 slots**
+
+- **Top row, all five:** **Softening Aura** 3, **Relaxation** 5, **Explorer** 2
+- **Bottom row:**
+  - **Professor** and **Celestial Host**: **Tension Booster** 4, **Charismatic Novice** 3
+  - **Maid**: **Tension Booster** 4, **Licensed Caregiver** 3
+  - **Christo**: **Heavy Stance** 4 (more INT for Superlative Ally), **Charismatic Novice** 3
+  - **Chimera**: **Power Aroma** 4, **Charismatic Novice** 3
+:::
+
+:::variant{when="mod:overlord-v3"}
+**Common Evilities, 17 slots**
+
+- **Top row, all five:** **Softening Aura** 2, **Relaxation** 3, **Explorer** 2, **Charismatic Novice** 2, **Unstable Power** 1
+- **Bottom row:**
+  - **Professor** and **Celestial Host**: **Power Aroma** 4, **Tension Booster** 3
+  - **Maid**: **Power Aroma** 4, **Licensed Caregiver** 3
+  - **Christo**: **Heavy Stance** 4 (more INT for Superlative Ally), **Tension Booster** 3
+  - **Chimera**: **Power Aroma** 4, **Survival Instincts** 3
+:::
+
+:::variant{when="!mod:classic-enhanced"}
 **Where to find each Evility.** The Skill Shop only lists what the selected unit's own subclasses have unlocked. A class may appear under a tier name, shown here lowest → highest. [Finding one in a long list](hb:07-evilities#finding-one-in-a-long-list) gives the menu order.
 
-- **Unique, Skill Shop → Learn Evility.** Each costs **10,000 Mana**, needs **six filled stars** in the class and goes in a Unique slot:
-  - **Angel Song**: Celestial Host (Angel Page → Angel Lord)
-  - **Evil Eye**: Chimera (Anubis → Ra)
+- **Unique, Skill Shop → Learn Evility.** Each needs **six filled stars** in the class and a Unique slot:
+  - **Angel Song**: Celestial Host (Angel Page → Angel Lord), **10,000 Mana**
+  - **Evil Eye**: Chimera (Anubis → Ra), **10,000 Mana**
+  - **Lovely Song**: Sea Angel (Clio → Erato), **10,000 Mana**
+  - **Cursed Dance**: Sorcerer, **50,000 Mana**
 - **Common, Skill Shop → Learn Evility:**
-  - **Softening Aura**: Slumber Cat (Catsaber → Lord Cat God) rank 3, **250 Mana**
-  - **Relaxation**: Flora Beast (Alraune → Parthenocissus) rank 4, **1,000 Mana**
-  - **Explorer**: Pirate (Pirate → Jolly Roger) rank 4, **1,000 Mana**, 2 slots
+  - **[Softening Aura](db:evilities/evility-2072)**: Slumber Cat (Catsaber → Lord Cat God) rank 3, **250 Mana**
+  - **[Relaxation](db:evilities/evility-2113)**: Flora Beast (Alraune → Parthenocissus) rank 4, **1,000 Mana**
+  - **[Power Aroma](db:evilities/evility-2114)**: Flora Beast rank 5, **2,500 Mana**
+  - **[Explorer](db:evilities/evility-1203)**: Pirate (Pirate → Jolly Roger) rank 4, **1,000 Mana**
+  - **[Tension Booster](db:evilities/evility-1183)**: Professor (Professor → Mother Brain) rank 4, **1,000 Mana**
+  - **[Licensed Caregiver](db:evilities/evility-1105)**: Maid (Maid → Maid-of-All-Work) rank 6, **5,000 Mana**
+  - **[Heavy Stance](db:evilities/evility-1224)**: Dark Knight (Devil Fencer → Dark Paladin) rank 5, **2,500 Mana**
+  - **[Survival Instincts](db:evilities/evility-2173)**: Bear (Grizzly → Orangadang) rank 4, **1,000 Mana**
+- **Charismatic Novice** (+10% stats to adjacent allies) is **Emizel's** own. Buy it on him for **500 Mana**, then pick **Transfer Evility** in his Chara World bonus room to make a scroll for each support. It's an upgrade, so don't wait for it.
 :::
 
 :::variant{when="mod:classic-enhanced"}
 Keep native Angel Song active or buy its unlocked acquired form from the mastered Celestial Host at the Skill Shop, paying the displayed cost, then equip a free Unique slot. **Angel Song** is reduced from 25 to 10 in the author's effect data. **Evil Eye** becomes a **2-common-slot Demon Lord Chara World** option with reduction 3 rather than 5; **Explorer** is also in that tier. Use **Learn Evility** after normal completed runs, then transfer a learned Common Evility through **Transfer Evility** scrolls when needed. Do not reload an offer.
 
 **Softening Aura** uses **1 slot**; use the acquisition record from the weapon-mastery setup rather than assuming the vanilla shop. Professor has **Chemical Reaction**, not Medical Insertion. **Afternoon Tea becomes Stat Barrier** and **Multi Attack becomes Magic Syphon**; their names do not establish another ally action. This plan uses ordinary turns, buffs and healing instead. Christo's removed Tactician does not provide vanilla guaranteed accuracy.
-:::
-
-:::variant{when="vanilla"}
-**Softening Aura** takes **3 slots** and **Relaxation** takes **5**.
-:::
-
-:::variant{when="mod:overlord-v3"}
-**Softening Aura** takes **2 slots** and **Relaxation** takes **3**.
 :::
 
 Done when: the five supports have their planned passives learned/equipped (including native ones), and the healer/buffer/role skills actually available in the active setup are recorded and restored.

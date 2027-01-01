@@ -74,7 +74,7 @@ CD5E: 15 units, no Afternoon Tea and no Overloads; its stat caps are lower too. 
 Overlord rebalances many Evilities, Void Dark's among them. Read the boss's actual Evilities and numbers in prep before trusting the default reference.
 :::
 
-**Rewards:** the finisher learns **Eclipse Power** and gains an extra **Unique Evility slot**. The **Dimensional Devastation** achievement unlocks. The Cheat Shop gains **More Carnage Gear** on its second page, which gives Carnage Item World enemies more equipment; leave it off unless a later phase says otherwise. A **Raise Max Item Level** bill also appears in the Item Assembly; the Trapezohedron phases use it.
+**Rewards:** the finisher learns **Eclipse Power** and gains an extra **Unique Evility slot**. Fill it with the last Unique in its [final sets](step:056-support-build-attackers), and replay the battle later with each other attacker as the finisher. The **Dimensional Devastation** achievement unlocks. The Cheat Shop gains **More Carnage Gear** on its second page, which gives Carnage Item World enemies more equipment; leave it off unless a later phase says otherwise. A **Raise Max Item Level** bill also appears in the Item Assembly; the Trapezohedron phases use it.
 
 Done when: Carnage Void Dark falls to your chosen finisher, King of Carnage is turned in and Dimensional Devastation shows as unlocked. Save in your main slot.
 ::::
