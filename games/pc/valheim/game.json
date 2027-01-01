@@ -5,8 +5,8 @@
   "series": "valheim",
   "platform": "pc",
   "edition": "Steam, version 1.0.32 (build 27032906)",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "complete",
+  "writtenThrough": "109-strongest-state",
   "goal": "full-100",
   "device": {
     "runsVia": "Proton (Windows version), forced in Steam",
@@ -371,11 +371,293 @@
     }
   ],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "01-first-day",
+    "02-meadows-hunt",
+    "03-old-villages",
+    "04-eikthyr",
+    "05-black-forest",
+    "06-burial-chambers",
+    "07-bronze",
+    "08-portals-and-kitchen",
+    "09-haldor",
+    "10-craft-halls",
+    "11-forest-hunt",
+    "12-forest-workshop",
+    "13-first-deaths",
+    "14-the-elder",
+    "15-swamp-landing",
+    "16-sunken-crypts",
+    "17-iron-tools",
+    "18-longship",
+    "19-iron-armour",
+    "20-stone-hall",
+    "21-trolls",
+    "22-hildir-and-brenna",
+    "23-bog-witch",
+    "24-swamp-hunt",
+    "25-swamp-workshop",
+    "26-bonemass",
+    "27-open-sea",
+    "28-buried-treasure",
+    "29-fishing-one",
+    "30-mountain",
+    "31-silver",
+    "32-wolf-armour",
+    "33-frost-caves",
+    "34-geirrhafa",
+    "35-drake-hunt",
+    "36-high-places",
+    "37-mountain-workshop",
+    "38-moder",
+    "39-plains",
+    "40-homestead-one",
+    "41-homestead-two",
+    "42-homestead-three",
+    "43-homestead-four",
+    "44-black-metal",
+    "45-padded-armour",
+    "46-lox-and-tar",
+    "47-sealed-tower",
+    "48-plains-hunt",
+    "49-plains-workshop",
+    "50-yagluth",
+    "51-into-the-mist",
+    "52-infested-mines",
+    "53-black-forge",
+    "54-sap-and-eitr",
+    "55-deep-mines",
+    "56-carapace",
+    "57-mistlands-hunt-one",
+    "58-mistlands-hunt-two",
+    "59-mistlands-workshop",
+    "60-the-queen",
+    "61-the-drakkar",
+    "62-burning-shore",
+    "63-stone-portal",
+    "64-flametal",
+    "65-fortress-one",
+    "66-fortress-two",
+    "67-lord-reto",
+    "68-dyrnwyn",
+    "69-ashlands-hunt-one",
+    "70-ashlands-hunt-two",
+    "71-ashlands-workshop-one",
+    "72-ashlands-workshop-two",
+    "73-late-deaths",
+    "74-fader",
+    "75-voyage-one",
+    "76-voyage-two",
+    "77-voyage-three",
+    "78-frozen-coast",
+    "79-winding-tunnels",
+    "80-gammeltrolls",
+    "81-frost-foundry",
+    "82-morkhalla-one",
+    "83-invasion-one",
+    "84-nord-armour",
+    "85-morkhalla-two",
+    "86-morkhalla-three",
+    "87-fallen-warriors",
+    "88-northern-farm",
+    "89-northern-hunt-one",
+    "90-northern-hunt-two",
+    "91-last-trees",
+    "92-kall",
+    "93-valhalla",
+    "94-bloodgold-one",
+    "95-bloodgold-two",
+    "96-bloodgold-three",
+    "97-essences",
+    "110-last-fortresses-one",
+    "111-last-fortresses-two",
+    "98-northern-workshop-one",
+    "99-northern-workshop-two",
+    "100-last-feast",
+    "101-hunter-round",
+    "102-trophy-round-one",
+    "103-trophy-round-two",
+    "104-fishing-two",
+    "105-four-stars",
+    "106-forester",
+    "107-sailing-top-up",
+    "108-sailing-finish",
+    "109-strongest-state"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-very-hard",
+    "03-mods",
+    "04-food",
+    "05-rested",
+    "06-combat",
+    "07-weapons",
+    "08-gear-path",
+    "09-skills-and-death",
+    "10-building",
+    "11-base-and-raids",
+    "32-base-layouts",
+    "12-stations",
+    "13-farming",
+    "14-taming",
+    "15-fishing",
+    "16-travel",
+    "17-traders",
+    "18-powers",
+    "19-bosses",
+    "20-magic",
+    "21-mistlands",
+    "22-ashlands",
+    "23-deep-north",
+    "24-lists",
+    "25-enchanting",
+    "26-warfare",
+    "27-armory",
+    "28-monstrum",
+    "29-wizardry",
+    "30-more-world-locations",
+    "31-forge-of-potential"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "creatures",
+      "title": "Creatures",
+      "file": "data/creatures.json",
+      "summaryFields": [
+        "region",
+        "health",
+        "weak"
+      ],
+      "searchFields": [
+        "name",
+        "region",
+        "drops"
+      ],
+      "fields": [
+        {
+          "key": "region",
+          "label": "Region",
+          "kind": "enum"
+        },
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weak to",
+          "kind": "text"
+        },
+        {
+          "key": "resists",
+          "label": "Resists",
+          "kind": "text"
+        },
+        {
+          "key": "immune",
+          "label": "Immune to",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "how",
+          "label": "Where or how",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "recipes",
+      "title": "Recipes",
+      "file": "data/recipes.json",
+      "summaryFields": [
+        "kind",
+        "needs"
+      ],
+      "searchFields": [
+        "name",
+        "needs",
+        "station"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "enum"
+        },
+        {
+          "key": "station",
+          "label": "Station",
+          "kind": "text"
+        },
+        {
+          "key": "needs",
+          "label": "Needs",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "At quality 1",
+          "kind": "text"
+        },
+        {
+          "key": "upgrade",
+          "label": "Upgrade",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "file": "data/food.json",
+      "summaryFields": [
+        "health",
+        "stamina",
+        "eitr",
+        "minutes"
+      ],
+      "searchFields": [
+        "name"
+      ],
+      "fields": [
+        {
+          "key": "health",
+          "label": "Health",
+          "kind": "number"
+        },
+        {
+          "key": "stamina",
+          "label": "Stamina",
+          "kind": "number"
+        },
+        {
+          "key": "eitr",
+          "label": "Eitr",
+          "kind": "number"
+        },
+        {
+          "key": "healing",
+          "label": "Healing a tick",
+          "kind": "number"
+        },
+        {
+          "key": "minutes",
+          "label": "Minutes",
+          "kind": "number"
+        },
+        {
+          "key": "recipe",
+          "label": "Recipe",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

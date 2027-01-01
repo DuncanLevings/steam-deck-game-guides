@@ -4,301 +4,397 @@
       "id": "all-bosses",
       "name": "The Viking",
       "desc": "Kill all eight bosses",
-      "steps": []
+      "steps": [
+        "92-kall-boss"
+      ]
     },
     {
       "id": "all-bosses-hard",
       "name": "The Toughest Viking",
       "desc": "Kill all eight bosses with combat set to Hard or Very Hard",
-      "steps": []
+      "steps": [
+        "92-kall-boss"
+      ]
     },
     {
       "id": "all-bosses-normal",
       "name": "The Tough Viking",
       "desc": "Kill all eight bosses on Normal combat or harder",
-      "steps": []
+      "steps": [
+        "92-kall-boss"
+      ]
     },
     {
       "id": "all-build-pieces",
       "name": "The Carpenter",
       "desc": "Place every building piece",
-      "steps": []
+      "excluded": "Needs seven pieces that can only be built on certain calendar dates; the owner does not want them"
     },
     {
       "id": "all-food-cooked",
       "name": "The Master Chef",
       "desc": "Make every dish",
-      "steps": []
+      "steps": [
+        "100-last-feast-cook"
+      ]
     },
     {
       "id": "all-food-eaten",
       "name": "The Gourmet",
       "desc": "Eat every kind of food",
-      "steps": []
+      "steps": [
+        "100-last-feast-eat"
+      ]
     },
     {
       "id": "all-item-craft",
       "name": "The Artisan",
       "desc": "Craft every item",
-      "steps": []
+      "steps": [
+        "104-fishing-two-hat"
+      ]
     },
     {
       "id": "all-mini-bosses",
       "name": "Odin is Pleased",
       "desc": "Kill every mini-boss",
-      "steps": []
+      "steps": [
+        "67-lord-reto-boss"
+      ]
     },
     {
       "id": "all-weapon-craft",
       "name": "The Blacksmith",
       "desc": "Craft every weapon",
-      "steps": []
+      "steps": [
+        "99-northern-workshop-two-essence"
+      ]
     },
     {
       "id": "arrived",
       "name": "I Have Arrived!",
       "desc": "Enter the world",
-      "steps": []
+      "steps": [
+        "00-setup-world"
+      ]
     },
     {
       "id": "big-fish",
       "name": "A Catch Worthy of Njord",
       "desc": "Catch a fish of the top star rating",
-      "steps": []
+      "steps": [
+        "105-four-stars-catch"
+      ]
     },
     {
       "id": "boss-1-eikthyr",
       "name": "Eikthyr",
       "desc": "Kill the first boss",
-      "steps": []
+      "steps": [
+        "04-eikthyr-boss"
+      ]
     },
     {
       "id": "boss-2-elder",
       "name": "The Elder",
       "desc": "Kill the second boss",
-      "steps": []
+      "steps": [
+        "14-the-elder-boss"
+      ]
     },
     {
       "id": "boss-3-bonemass",
       "name": "Bonemass",
       "desc": "Kill the third boss",
-      "steps": []
+      "steps": [
+        "26-bonemass-boss"
+      ]
     },
     {
       "id": "boss-4-moder",
       "name": "Moder",
       "desc": "Kill the fourth boss",
-      "steps": []
+      "steps": [
+        "38-moder-boss"
+      ]
     },
     {
       "id": "boss-5-yagluth",
       "name": "Yagluth",
       "desc": "Kill the fifth boss",
-      "steps": []
+      "steps": [
+        "50-yagluth-boss"
+      ]
     },
     {
       "id": "boss-6-queen",
       "name": "The Seeker Queen",
       "desc": "Kill the sixth boss",
-      "steps": []
+      "steps": [
+        "60-the-queen-boss"
+      ]
     },
     {
       "id": "boss-7-fader",
       "name": "Fader",
       "desc": "Kill the seventh boss",
-      "steps": []
+      "steps": [
+        "74-fader-boss"
+      ]
     },
     {
       "id": "boss-8-frozen-king",
       "name": "Kall Fimbulbringer",
       "desc": "Kill the eighth boss",
-      "steps": []
+      "steps": [
+        "92-kall-boss"
+      ]
     },
     {
       "id": "build-dyrnwyn",
       "name": "The Chosen One",
       "desc": "Craft the sword Dyrnwyn",
-      "steps": []
+      "steps": [
+        "68-dyrnwyn-forge"
+      ]
     },
     {
       "id": "build-high",
       "name": "Mighty Halls",
       "desc": "Build a structure at least 49 m tall",
-      "steps": []
+      "steps": [
+        "36-high-places-halls"
+      ]
     },
     {
       "id": "build-high-world",
       "name": "Top of the World",
       "desc": "Build a piece at a world height of 432 m or more",
-      "steps": []
+      "steps": [
+        "36-high-places-world"
+      ]
     },
     {
       "id": "build-house",
       "name": "The Homesteader",
       "desc": "Build a furnished, lit house with storage",
-      "steps": []
+      "steps": [
+        "01-first-day-house"
+      ]
     },
     {
       "id": "build-village",
       "name": "The Architect",
       "desc": "Build a village of at least 10 buildings",
-      "steps": []
+      "steps": [
+        "20-stone-hall-village"
+      ]
     },
     {
       "id": "child-of-odin",
       "name": "Child of Odin",
       "desc": "Earn The Toughest Viking, The Master Hunter, The Survivor and The Pathfinder",
-      "steps": []
+      "steps": [
+        "101-hunter-round-rest"
+      ]
     },
     {
       "id": "death-by-all-types",
       "name": "Are You Alright?",
       "desc": "Die in each of 16 ways",
-      "steps": []
+      "steps": [
+        "77-voyage-three-edge"
+      ]
     },
     {
       "id": "death-by-obliterator",
       "name": "Obliterated",
       "desc": "Die to an Obliterator",
-      "steps": []
+      "steps": [
+        "73-late-deaths-home"
+      ]
     },
     {
       "id": "death-by-tree",
       "name": "Accidents Happen",
       "desc": "Die to a falling tree",
-      "steps": []
+      "steps": [
+        "13-first-deaths-trees"
+      ]
     },
     {
       "id": "death-by-tree-all",
       "name": "That Can't Be an Accident",
       "desc": "Die to each of 10 kinds of tree",
-      "steps": []
+      "steps": [
+        "91-last-trees-fall"
+      ]
     },
     {
       "id": "explore-nsew",
       "name": "The Explorer",
       "desc": "Go 10,350 m north, south, east and west of the centre",
-      "steps": []
+      "steps": [
+        "77-voyage-three-east"
+      ]
     },
     {
       "id": "explore-nsewno-map",
       "name": "The Pathfinder",
       "desc": "Go 10,350 m north, south, east and west of the centre with the No Map setting on",
-      "steps": []
+      "steps": [
+        "77-voyage-three-east"
+      ]
     },
     {
       "id": "find-all-trophies",
       "name": "The Trophy Collector",
       "desc": "Pick up every trophy",
-      "steps": []
+      "steps": [
+        "103-trophy-round-two-late"
+      ]
     },
     {
       "id": "first-death",
       "name": "The First of Many",
       "desc": "Die once",
-      "steps": []
+      "steps": [
+        "13-first-deaths-causes"
+      ]
     },
     {
       "id": "grind-build",
       "name": "The Builder",
       "desc": "Place 500 building pieces",
-      "steps": []
+      "steps": [
+        "20-stone-hall-count"
+      ]
     },
     {
       "id": "grind-comfort",
       "name": "Comfort is King",
       "desc": "Reach comfort level 20",
-      "steps": []
+      "steps": [
+        "53-black-forge-comfort"
+      ]
     },
     {
       "id": "grind-cook",
       "name": "The Cook",
       "desc": "Make 100 dishes",
-      "steps": []
+      "steps": [
+        "42-homestead-three-cook"
+      ]
     },
     {
       "id": "grind-days",
       "name": "The Survivor",
       "desc": "Survive 30 days in a row",
-      "steps": []
+      "steps": [
+        "43-homestead-four-days"
+      ]
     },
     {
       "id": "grind-eat",
       "name": "No Adventuring On an Empty Stomach",
       "desc": "Eat 500 food items",
-      "steps": []
+      "steps": [
+        "100-last-feast-count"
+      ]
     },
     {
       "id": "grind-fish",
       "name": "The Fisherman",
       "desc": "Catch all 12 kinds of fish",
-      "steps": []
+      "steps": [
+        "104-fishing-two-catch"
+      ]
     },
     {
       "id": "grind-forager",
       "name": "The Forager",
       "desc": "Pick 250 berries and 250 mushrooms",
-      "steps": []
+      "steps": [
+        "106-forester-pick"
+      ]
     },
     {
       "id": "grind-harvest",
       "name": "The Farmer",
       "desc": "Harvest 500 crops",
-      "steps": []
+      "steps": [
+        "42-homestead-three-farmer"
+      ]
     },
     {
       "id": "grind-honey",
       "name": "The Beekeeper",
       "desc": "Collect 500 honey",
-      "steps": []
+      "steps": [
+        "43-homestead-four-honey"
+      ]
     },
     {
       "id": "grind-leviathan",
       "name": "No Time For Snoozing",
       "desc": "Make a Leviathan sink",
-      "steps": []
+      "steps": [
+        "27-open-sea-leviathan"
+      ]
     },
     {
       "id": "grind-sail",
       "name": "The Sailor",
       "desc": "Sail 131,946 m",
-      "steps": []
+      "steps": [
+        "108-sailing-finish-sail"
+      ]
     },
     {
       "id": "grind-sail-helm",
       "name": "The Captain",
       "desc": "Sail 65,973 m while steering",
-      "steps": []
+      "steps": [
+        "77-voyage-three-steer"
+      ]
     },
     {
       "id": "grind-treasure",
       "name": "The Treasure Hunter",
       "desc": "Find 10 buried treasure chests",
-      "steps": []
+      "steps": [
+        "28-buried-treasure-dig"
+      ]
     },
     {
       "id": "grind-trees",
       "name": "The Lumberjack",
       "desc": "Cut down 500 trees",
-      "steps": []
+      "steps": [
+        "106-forester-fell"
+      ]
     },
     {
       "id": "kill-all-creatures",
       "name": "The Hunter",
       "desc": "Kill every creature",
-      "steps": []
+      "steps": [
+        "101-hunter-round-rest"
+      ]
     },
     {
       "id": "kill-all-creatures-hard",
       "name": "The Master Hunter",
       "desc": "Kill every creature with combat set to Hard or Very Hard",
-      "steps": []
+      "steps": [
+        "101-hunter-round-rest"
+      ]
     },
     {
       "id": "kings-queens",
       "name": "Kings and Queens of Valheim",
       "desc": "Earn The Viking, The Hunter, The Artisan, The Master Chef, The Carpenter and The Explorer",
-      "steps": []
+      "excluded": "Needs The Carpenter, which is excluded"
     },
     {
       "id": "multiplayer-boss",
@@ -310,13 +406,17 @@
       "id": "sail-edge",
       "name": "The Legends Are True",
       "desc": "Go over the edge of the world",
-      "steps": []
+      "steps": [
+        "77-voyage-three-edge"
+      ]
     },
     {
       "id": "solo-boss",
       "name": "Lone Wolf",
       "desc": "Kill a boss while playing alone",
-      "steps": []
+      "steps": [
+        "04-eikthyr-boss"
+      ]
     }
   ],
   "collectibles": []

@@ -11,8 +11,8 @@ Status: answered 2026-12-31, except the mod choice (after the survey) and cover 
   - Game-native undo/rewind mechanic: none known
   - Save-file restores to undo outcomes: **no** (owner, 2026-12-31). Backups for data safety only
 - **Solo or co-op:** fully solo (owner, 2026-12-31). Stronger Together (co-op boss kill) is excluded. The Most Worthy, named in the question, is not one of the 53 on Steam (research/data.md)
-- **Replayable, build-driven:** *proposed* no: one character can use every weapon type
-- **100% scope:** *proposed* every Steam achievement except the one excluded above (52 of 53), plus every boss, mini-boss and best gear. The achievements already include every trophy, fish, dish, craftable item and build piece
+- **Replayable, build-driven:** no (owner, 2026-12-31): one character can use every weapon type
+- **100% scope:** (owner, 2026-12-31) 50 of 53 Steam achievements: Stronger Together (co-op) is excluded, and so are The Carpenter and Kings and Queens, because the owner does not want the seasonal building pieces (2026-12-31), plus every boss, mini-boss and best gear. The achievements already include every trophy, fish, dish and craftable item. Placing the other 387 building pieces is not required
 - **Grind types to de-prioritise:** not stated
 - **Exploit policy:** standard
 - **Prior experience:** context only; local saves exist from an earlier version
